@@ -1,12 +1,12 @@
 # Haiti Connect • Central de reunião familiar
-Abra index.html em navegador com JavaScript. O arquivo reúne os dados e todos os índices. As seis pastas contêm entradas alternativas. A consulta é local, os atalhos externos exigem internet. Não há armazenamento de cadastros nem credenciais. Cada troca de perfil ou recarga limpa a marcação. Pesquisa pública de 17/12/2026, sem inspeção da área privada. Confirme qualquer ato, valor ou canal antes de executar. Simulações são fictícias. Relatos públicos DPU e ACNUR ficam em Dificuldades.
+Abra index.html em navegador com JavaScript. O arquivo reúne os dados e todos os índices. Os subdiretórios mantêm entradas alternativas. A consulta é local, os atalhos externos exigem internet. Não há armazenamento de cadastros nem credenciais. Cada troca de perfil ou recarga limpa a marcação. Pesquisa pública de 17/12/2026, sem inspeção da área privada. Confirme qualquer ato, valor ou canal antes de executar. Simulações são fictícias. Relatos públicos DPU e ACNUR ficam em Dificuldades.
 
 ## Manutenção
 Edite estrutura.html e dados.json. Rode python build.py. Somente para reimportar as fichas do laboratório completo na pasta fontes, use python prepare.py antes do build. Isso substitui dados.json. Revise fontes e estados de leitura manualmente a cada atualização. Última revisão conferiu links públicos pela busca web, sem testar submissões. Acesso a confirmar inclui páginas dinâmicas e barreiras de verificação. Os guias ou artigos de apoio são rotas alternativas.
 Teste com python run.py (Python 3.12.14, Playwright 1.62.0, Chromium local 156 em /usr/bin/chromium, porta local 8741). Sem publicação ou conexão remota.
 
 ## Edição guiada • 17/12/2026
-O menu Como fazer dá acesso a 127 guias, cada um com preparo, etapas marcáveis, correção e fontes. Serviços diretos reúne 37 atalhos distintos em 7 grupos. Com as orientações, são 75 entradas. O acompanhamento do passaporte aparece em dois grupos. Edite operacoes.csv para atualizar os 22 novos roteiros e operacoes.js para ajustar os atalhos. A seção Conferir arquivos funciona localmente com o navegador. Não mede dpi, não lê o texto e não certifica conformidade. O modo temporário zera as marcações ao mudar perfil ou recarregar. Antes de outro atendimento recarregue.
+O menu Pastas dá acesso a 127 guias, cada um com preparo, etapas marcáveis, correção e fontes. As 32 pastas reúnem 37 atalhos diretos, 38 orientações e 52 fichas documentais. Edite pastas.js para organizar os assuntos. Edite operacoes.csv para atualizar os 22 novos roteiros e operacoes.js para ajustar os atalhos. A seção Conferir arquivos funciona localmente com o navegador. Não mede dpi, não lê o texto e não certifica conformidade. O modo temporário zera as marcações ao mudar perfil ou recarregar. Antes de outro atendimento recarregue.
 
 Conteúdo adicional em haiti.json, brasil.json, portais.json e servicos.txt. Estes arquivos usam a sequência preparo, etapas separadas por barra vertical, erro e solução, fonte (nos serviços a fonte é resolvida pela chave). guia.js implementa a navegação detalhada e a checagem local. O build.py combina os arquivos. O JSON dados.json sozinho representa a edição de base. Teste completo com python run.py. Servidor de teste local e temporário. Biblioteca de pesquisa pública sem login, Playwright, Chromium, Python e Git local. Sem plugins externos novos ou pagamento. Consulte META.md para o protocolo de evolução.
 
@@ -31,3 +31,9 @@ Repositório público. Não anexe documentos pessoais, credenciais, protocolos i
 ## VITEM XI · Dados pessoais
 
 Abra #vitem para revisar os 11 campos de dados e os 20 espaços de anexos na ordem das seis capturas fornecidas. A fonte é uma tela específica de Porto Príncipe. A cor dos campos não comprova obrigatoriedade. O texto de Instruções, formatos, taxas e disponibilidade de agenda aguardam confirmação. Não aplicar automaticamente ao procedimento da Portaria 55. Edite vitem.js e rode python build.py e python run.py. Não inclua capturas ou dados pessoais no repositório.
+
+## Auditoria da navegação
+
+- Antes, guias, links e documentos tinham índices sobrepostos. Agora cada ficha pertence a uma pasta. Atalhos contextuais continuam disponíveis na triagem e no checklist. As rotas #links e #documentos abrem o catálogo e #normas abre Legislação.
+- A busca pelo nome de uma pasta exibe o conteúdo dela. Para abrir a pasta CPF diretamente, use index.html#pasta-cpf.
+- A suíte compara os identificadores das pastas com os 127 guias e verifica URLs repetidas por pasta e por guia. A verificação é local. Não certifica a disponibilidade externa nem a vigência das regras.

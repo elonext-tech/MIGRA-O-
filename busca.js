@@ -45,12 +45,26 @@ function searchAll(value){
  const matches=issues.filter(x=>match(splitWords(x).join(' ')))
  const examples=cases.filter(x=>match(splitWords(Object.values(x)).join(' ')))
  let html='<div class="row"><h2>Busca em todo o acervo</h2><button id="resetSearch">Limpar busca</button></div>'
+ const exact=folders.find(([key,title])=>norm(title)===value||key===value)
+ if(exact){
+  out.innerHTML=html+shelf(exact,true)
+  el('resetSearch').onclick=()=>{q.value='';draw();q.focus()}
+  return
+ }
  if(terms.some(w=>['reuniao','familiar','familia','vitem'].includes(w)))html+='<div class="fast"><a href="#roteiro" id="matchRoute">Reunião familiar • conferir o meu caso →</a>'+quick('mw ec acom')+'</div>'
  const xiHits=xiFields.filter(row=>match(splitWords(['vitem xi econsular reuniao familiar',...row.slice(0,2)]).join(' ')))
  if(xiHits.length)html+='<div class="fast"><a id="xiGo" href="#vitem">VITEM XI · '+esc(xiHits.length===31?'Conferir 31 campos':xiHits[0][0])+' →</a></div>'
- if(hits.length)html+='<p>'+hits.length+' guias e atalhos</p><div class="grid">'+hits.map(({id,title,url,sub})=>'<div class="result"><h3>'+esc(title)+'</h3><p>'+esc(sub.slice(0,130))+(sub.length>130?'…':'')+'</p><div class="links">'+guided(id,'Ver passos')+anchor(direct.has(id)?'Abrir serviço':registry[id]?'Consultar referência':kindOf(id),url)+ (actions[id]&&!direct.has(id)?quick(actions[id]):'')+'</div><small>'+esc(new URL(url).hostname||url.slice(7))+'</small></div>').join('')+'</div>'
- if(matches.length)html+='<h2>Dificuldades</h2>'+matches.map(x=>entry(...x)).join('')
- if(examples.length)html+='<h2>Simulações</h2>'+examples.map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,r.risco].join('. '),'p12 faqpf')).join('')
+ const specificCPF=terms.includes('cpf')&&hits.some(x=>owner[x.id]===owner.cpf)&&!terms.some(w=>['gov','conta','senha','consular','econsular','sismigra','pf'].includes(w))
+ const grouped=new Map()
+ for(const {id} of hits){
+  if(specificCPF&&owner[id]!==owner.cpf)continue
+  const row=owner[id]
+  if(!grouped.has(row))grouped.set(row,[])
+  grouped.get(row).push(id)
+ }
+ for(const [[key,title],list] of grouped)html+='<h2><a href="#pasta-'+key+'">'+title+' →</a></h2>'+shelfItems(list)
+ if(!specificCPF&&matches.length)html+='<h2>Dificuldades</h2>'+matches.map(x=>entry(...x)).join('')
+ if(!specificCPF&&examples.length)html+='<h2>Simulações</h2>'+examples.map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,r.risco].join('. '),'p12 faqpf')).join('')
  if(!xiHits.length&&!hits.length&&!matches.length&&!examples.length)html+='<p>Nada encontrado. Tente menos palavras ou um dos temas abaixo.</p>'+more('mw ec die agenda')
  out.innerHTML=html
  if(el('xiGo'))el('xiGo').onclick=()=>{q.value='';if(location.hash==='#vitem')draw()}

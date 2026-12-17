@@ -22,9 +22,18 @@ with sync_playwright() as w:
      for item in ['origin','old','grant','invite']:t.select_option('#'+item,index=1)
    t.check('#c0');assert t.locator('progress').evaluate('e=>e.value')==1
    t.click('#clear');check()
-  for page,n in [('links',38),('documentos',52),('problemas',12),('casos',100),('normas',6)]:
+  for page,n in [('problemas',12),('casos',100)]:
    t.click('nav a[href="#'+page+'"]');t.wait_for_timeout(90);check()
-   assert t.locator('#out '+('a' if page in ['links','normas'] else 'details')).count()==n,page
+   assert t.locator('#out '+'details').count()==n,page
+  t.click('nav a[href="#guias"]')
+  t.wait_for_selector('.folder')
+  assert t.evaluate("JSON.stringify(folders.flatMap(r=>ids(r[3])).sort())===JSON.stringify(Object.keys(guides).sort())")
+  for key in t.evaluate("folders.map(r=>r[0])"):
+   t.evaluate("k=>{history.replaceState({},'', '#pasta-'+k);draw()}",key)
+   check()
+   assert t.evaluate("(()=>{const a=[...out.querySelectorAll('a[target]')].map(x=>x.href);return a.length===new Set(a).size})()"),key
+  t.fill('#q','CPF')
+  assert t.locator('.shelfRow').count()==7
   for term in ['RNM','paspò','cpf','senha','guarda']:
    t.fill('#q',term);check();assert t.locator('#out h2').count()
   t.goto('http://127.0.0.1:8741/links/index.html');t.wait_for_timeout(180);assert t.url.endswith('#links')

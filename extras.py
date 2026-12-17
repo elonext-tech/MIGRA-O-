@@ -11,6 +11,7 @@ with sync_playwright() as w:
  for k in keys:
   t.evaluate("k=>{history.replaceState({},'', '#guia-'+k);draw()}",k)
   assert t.evaluate("document.body.scrollWidth<=innerWidth && document.querySelectorAll('[data-item]').length>0 && document.querySelectorAll('.guide a').length>0"),k
+  assert t.evaluate("(()=>{const a=[...out.querySelectorAll('.guide a[target]')].map(x=>x.href);return a.length===new Set(a).size})()"),k
   t.evaluate("document.querySelector('[data-item]').click()")
   assert t.locator('#measure').evaluate('e=>e.value')==1,k
  t.goto('http://127.0.0.1:8741/index.html#roteiro')
