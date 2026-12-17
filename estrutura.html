@@ -13,11 +13,11 @@ button.how{font-size:13px;line-height:1.35;text-align:left;padding:9px 12px;back
 <path fill="var(--fg)" transform="translate(241 116) rotate(34)" d="M0 0l13-2-8-14h4L23-2h9q8 3 0 5h-9L9 18H5l8-15L0 2l-4 5h-2l1-7-1-6h2z"/>
 <g fill="#3265d9" stroke="#cee2ff" stroke-width="2"><circle cx="127" cy="109" r="6"/><circle cx="326" cy="222" r="6"/></g><g stroke="var(--blue)" fill="none"><path d="M34 96h58l28 12M334 224l26 15h70"/></g><g font-family="monospace" font-size="14" fill="currentColor"><text x="34" y="86">HAITI</text><text x="379" y="229">BRASIL</text></g></svg></section>
 <nav aria-label="Seções" id="tabs"></nav><div id="out"></div>
-<footer>ELONEX LAB • Pesquisa pública de 17/12/2026. Guia independente em revisão. Confirme requisitos atuais com o órgão competente. O painel privado não foi inspecionado. Nenhuma solicitação é enviada aqui. Não digite dados pessoais na busca.</footer></main>
+<footer>ELONEX LAB • Pesquisa pública de 17/12/2026. Guia independente em revisão. Confirme requisitos atuais com o órgão competente. O VITEM XI foi mapeado por capturas. Instruções internas e agenda aguardam confirmação. Nenhuma solicitação é enviada aqui. Não digite dados pessoais na busca.</footer></main>
 <script type="application/octet-stream" id="pdf-core">__CORE__</script><script type="application/octet-stream" id="pdf-worker">__WORKER__</script><script>
 const data=__DATA__;
 const {urls,docs,cases}=data, el=id=>document.getElementById(id),out=el('out'),q=el('q')
-const pages={roteiro:'Meu roteiro',vitem:'VITEM XI',guias:'Pastas',conferir:'Conferir arquivos',problemas:'Dificuldades',casos:'100 simulações'}
+const pages={roteiro:'Meu roteiro',vitem:'VITEM XI',guias:'Pastas',conferir:'Conferir arquivos',problemas:'Termos e dúvidas',casos:'100 simulações'}
 const routes=['Novo pedido no Haiti','Pedido antigo da 38','Aprovado sem visto • 55','Já no Brasil • residência','Cheguei com visto temporário']
 const kin=['Casamento','União estável','Filho ou filha','Pai ou mãe','Irmão ou irmã','Enteado ou enteada','Avós ou netos','Tutela, guarda ou curatela','Outro vínculo']
 let mode=0,k=0,minor=0,profile=0,checks=new Set()
@@ -108,11 +108,13 @@ function draw(){
  if(!query&&page==='conferir')return files()
  if(!query&&page==='roteiro')return route()
  let html='',section=(title,items)=>{if(items)html+='<h2>'+title+'</h2>'+items}
+ if(page==='problemas')html+='<h2>Termos do processo</h2>'+glossary.map(([term,def])=>'<details class="term"><summary>'+term+'</summary><p>'+def+'</p></details>').join('')
  if(query||page==='problemas')section('Dúvidas e dificuldades',issues.filter(has).map(i=>entry(...i)).join(''))
  if(query||page==='casos')section('Exercícios fictícios • triagem',cases.filter(r=>has(Object.values(r))).map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,'Conferir '+r.documentos,'Risco — '+r.risco,'Encaminhar se houver '+r.juridico].join('. '),'p12 faqpf dpu')).join(''))
  out.innerHTML=html.includes('<h2>')?html:'<p>Nenhum resultado. Tente CPF, passaporte ou casamento.</p>'
 }
 __VITEM__
+__REVISAO__
 __GUIA__
 __PASTAS__
 el('theme').onclick=()=>{const light=document.documentElement.classList.toggle('light');el('theme').textContent=light?'☾　Escuro':'☼　Claro'}

@@ -45,6 +45,8 @@ function searchAll(value){
  const matches=issues.filter(x=>match(splitWords(x).join(' ')))
  const examples=cases.filter(x=>match(splitWords(Object.values(x)).join(' ')))
  let html='<div class="row"><h2>Busca em todo o acervo</h2><button id="resetSearch">Limpar busca</button></div>'
+ const definitions=glossary.filter(([name])=>match(splitWords(name).join(' ')))
+ if(definitions.length)html+=definitions.map(([name,desc])=>'<details class="term"><summary>'+name+'</summary><p>'+desc+'</p></details>').join('')
  const exact=folders.find(([key,title])=>norm(title)===value||key===value)
  if(exact){
   out.innerHTML=html+shelf(exact,true)
@@ -65,7 +67,7 @@ function searchAll(value){
  for(const [[key,title],list] of grouped)html+='<h2><a href="#pasta-'+key+'">'+title+' →</a></h2>'+shelfItems(list)
  if(!specificCPF&&matches.length)html+='<h2>Dificuldades</h2>'+matches.map(x=>entry(...x)).join('')
  if(!specificCPF&&examples.length)html+='<h2>Simulações</h2>'+examples.map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,r.risco].join('. '),'p12 faqpf')).join('')
- if(!xiHits.length&&!hits.length&&!matches.length&&!examples.length)html+='<p>Nada encontrado. Tente menos palavras ou um dos temas abaixo.</p>'+more('mw ec die agenda')
+ if(!definitions.length&&!xiHits.length&&!hits.length&&!matches.length&&!examples.length)html+='<p>Nada encontrado. Tente menos palavras ou um dos temas abaixo.</p>'+more('mw ec die agenda')
  out.innerHTML=html
  if(el('xiGo'))el('xiGo').onclick=()=>{q.value='';if(location.hash==='#vitem')draw()}
  if(el('matchRoute'))el('matchRoute').onclick=()=>{q.value='';if(location.hash==='#roteiro')draw()}

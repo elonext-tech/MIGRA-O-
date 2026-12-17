@@ -5,6 +5,7 @@ with sync_playwright() as w:
  for width in (390,1280):
   t=b.new_page(viewport={'width':width,'height':870})
   t.set_default_timeout(2000)
+  t.on('dialog',lambda d:d.accept())
   err=[];t.on('pageerror',lambda e:err.append(str(e)))
   t.goto('http://127.0.0.1:8741/index.html')
   def check():
@@ -22,7 +23,7 @@ with sync_playwright() as w:
      for item in ['origin','old','grant','invite']:t.select_option('#'+item,index=1)
    t.check('#c0');assert t.locator('progress').evaluate('e=>e.value')==1
    t.click('#clear');check()
-  for page,n in [('problemas',12),('casos',100)]:
+  for page,n in [('problemas',25),('casos',100)]:
    t.click('nav a[href="#'+page+'"]');t.wait_for_timeout(90);check()
    assert t.locator('#out '+'details').count()==n,page
   t.click('nav a[href="#guias"]')

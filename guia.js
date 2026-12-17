@@ -57,21 +57,22 @@ function kit(evidence=[]){
  add('Registro','Requerimento de registro de visto temporário','form')
  add('Identificação','Documento de viagem ou equivalente aceito','registro')
  add('Visto','Formulário original do visto. Confirmar equivalente da via eletrônica','registro')
- add('Reunião familiar','Documento de identificação do chamante','rn')
+ add('Reunião familiar','Documento de identificação do chamante','registro')
  add('Se aplicável','Confirmar isenção ou comprovante da taxa 140120','p55')
  add('Se solicitado','Foto 3×4 em caso de indisponibilidade biométrica ou certidões atualizadas em caso de dúvida','registro')
  }else{
  add('Requerimento',mode===0?'Formulário indicado pelo posto após confirmar canal aberto':'Formulário de autorização de residência na PF',mode===0?'visto':'res')
- add('Identificação',mode===0?'Documento de viagem válido':'Identidade ou documento de viagem. Conferir filiação e certidão se faltar','die')
- add('Chamante','Identidade e verificação da residência ou nacionalidade','rn')
+ add('Identificação',mode===0?'Documento de viagem válido':'Identidade ou documento de viagem. Conferir filiação e certidão se faltar',mode===0?'die':'res')
+ add('Chamante','Identidade e verificação da residência ou nacionalidade',mode===0?'p12':'res')
  add('Declaração',mode===0?'Residência atual ou futura no Brasil':'Residência atual no Brasil',mode===0?'p12':'casa')
  add('Vínculo',proofs[k],['HT-007','HT-019','HT-005','HT-005','HT-006','HT-005','HT-006','HT-011','p12'][k])
  if(k<2)add('Casal','Declaração conjunta de continuidade da união e convivência. Modelo PF apenas para a via compatível',mode===0?'p12':'casal')
 
  if(minor)add('Menor','Verificar representação, autorização aplicável, situação dos dois responsáveis e eventual decisão de guarda','HT-011')
  if(!mode){
- add('Entrada','Comprovante de transporte aceito pelo posto','p12')
- add('Antecedentes','Atestado de origem ou equivalente aceito. Confirmar tratamento de menores e exceções para refugiados','HT-013')
+ add('Transporte','A tela pede reservas de bilhetes aéreos. Confirme o que o posto aceita antes de comprar.','p12')
+ add('Porto Príncipe','Conferir foto OACI, Acte de Naissance, recibo RER e carta-convite com firma reconhecida no checklist VITEM XI.','ec')
+ add('Antecedentes','Para a tela VITEM XI de Porto Príncipe, confira o casier judiciaire. O campo rejeita Certificat de Bonne Vie et Mœurs. Confirmar tratamento de menores e exceções para refugiados','p12')
  add('Se aplicável','Imunização exigida pela Anvisa e comprovante de emolumentos se devidos','visto')
  }else{
  add('Antecedentes','Certidões ou equivalente judicial dos locais de residência nos últimos cinco anos. Verificar exceções','p12')
@@ -79,5 +80,5 @@ function kit(evidence=[]){
  add('Conferência PF','Verificar fotos 3×4, tradução, legalização e taxas ou isenção conforme lista atual','trad')
  }}
  rows.push(...evidence)
- return '<details><summary>Conferir a pasta • '+rows.length+' verificações</summary><p>Triagem para a rota escolhida. Confirme elegibilidade e exceções primeiro. Marque os itens condicionais depois de verificar se se aplicam.</p>'+rows.map(([a,b,c],i)=>'<div class="task"><input type="checkbox" data-pack="'+i+'" id="pack'+i+'"><span><label for="pack'+i+'"><b>'+a+'</b> · '+b+'</label><br>'+gotoGuide(c)+(direct.has(c)?quick(c):actions[c]?quick(actions[c]):'')+'</span></div>').join('')+'</details>'
+ return '<details id="pack"><summary>Conferir a pasta · <span id="packStatus" aria-live="polite"></span></summary><label class="pending"><input type="checkbox" id="pending"> Mostrar só o que falta revisar</label>'+(!mode?'<p><a href="#vitem">Ver os 31 campos observados em Porto Príncipe →</a></p>':'')+'<p>Triagem para a rota escolhida. Confirme elegibilidade e exceções primeiro. Marque os itens condicionais depois de verificar se se aplicam.</p>'+rows.map(([a,b,c],i)=>'<div class="task"><input type="checkbox" data-pack="'+i+'" id="pack'+i+'"><span><label for="pack'+i+'"><b>'+a+'</b> · '+b+'</label><br>'+gotoGuide(c)+(direct.has(c)?quick(c):actions[c]?quick(actions[c]):'')+'</span></div>').join('')+'</details>'
 }

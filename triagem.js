@@ -58,9 +58,9 @@ function renderRoute(){
  const controls='<div class="row"><h2>Monte seu roteiro</h2><div><button id="clear">Reiniciar</button> <button id="print">Imprimir</button></div></div><div class="bar">'+inputs+questions.join('')+'</div>'
  const stepsList=blocked.length?[]:steps()
  let body=blocked.length?'<section class="stop"><b>Antes de montar a pasta</b><ul>'+blocked.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>'+links(ref)+'</section>':
- '<p class="fine">Triagem preliminar. A autoridade decide o pedido. '+warnings.join(' ')+'</p>'+kit(evidence)+'<div class="row"><h2>Passo a passo <small id="count"></small></h2></div><progress id="prog" max="'+stepsList.length+'"></progress><small>Marcação temporária. Alterar respostas ou recarregar limpa as marcações.</small>'+stepsList.map(([t,p,s],i)=>'<article><input type="checkbox" id="c'+i+'"><div><span class="num">ETAPA 0'+(i+1)+'</span><h3><label for="c'+i+'">'+t+'</label></h3><p>'+p+'</p>'+links(s)+'</div></article>').join('')
+ '<p class="fine">Triagem preliminar. A autoridade decide o pedido. '+warnings.join(' ')+'</p>'+kit(evidence)+fees(mode)+'<div class="row"><h2>Passo a passo <small id="count"></small></h2></div><progress id="prog" max="'+stepsList.length+'"></progress><small>Marcação temporária. Alterar respostas ou recarregar limpa as marcações.</small>'+stepsList.map(([t,p,s],i)=>'<article><input type="checkbox" id="c'+i+'"><div><span class="num">ETAPA 0'+(i+1)+'</span><h3><label for="c'+i+'">'+t+'</label></h3><p>'+p+'</p>'+links(s)+'</div></article>').join('')
  out.innerHTML='<section class="fast"><div class="row"><b>Consultas rápidas</b><a href="#guias">Todas as pastas →</a></div>'+quick(['mw acom ec passht suivi','mw contamw externo','mw acom','loginpf agenda statuspf valrnm','loginpf agenda statuspf mov'][mode])+'</section>'+controls+body+'<div class="note">'+notice+'</div><h3>Consultar orientações</h3>'+more('ec mw manual sci55 loginpf die arq pol')
- function reset(){xiChecked.clear();checks.clear();done.clear()}
+ function reset(){packOpen=false;xiChecked.clear();checks.clear();done.clear()}
  out.querySelectorAll('.bar select,.bar input').forEach(x=>x.onchange=()=>{
    let i=x.selectedIndex
    if(['mode','profile','kin','age'].includes(x.id))answers={}
@@ -72,10 +72,10 @@ function renderRoute(){
    else answers[x.id]=i
    reset();renderRoute()
  })
- el('clear').onclick=()=>{reset();answers={};mode=k=profile=minor=0;renderRoute()}
- el('print').onclick=()=>window.print()
- if(blocked.length)return
- out.querySelectorAll('[data-pack]').forEach(node=>{let id='pack'+node.dataset.pack;node.checked=done.has(id);node.onchange=()=>done[node.checked?'add':'delete'](id)})
+ el('clear').onclick=()=>{if((done.size||xiChecked.size||checks.size)&&!confirm('Limpar todas as marcações desta sessão e reiniciar a triagem?'))return;reset();answers={};mode=k=profile=minor=0;renderRoute()}
+ el('print').onclick=printReview
+ if(blocked.length){el('print').disabled=true;return}
+ reviewPack()
  function update(){el('prog').value=checks.size;el('count').textContent=checks.size+' de '+stepsList.length+' concluídas'}
  stepsList.forEach((_,i)=>{let c=el('c'+i);c.checked=checks.has(i);c.parentElement.classList.toggle('done',c.checked);c.onchange=()=>{checks[c.checked?'add':'delete'](i);c.parentElement.classList.toggle('done',c.checked);update()}})
  update()

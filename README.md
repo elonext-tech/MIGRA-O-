@@ -37,3 +37,5 @@ Abra #vitem para revisar os 11 campos de dados e os 20 espaços de anexos na ord
 - Antes, guias, links e documentos tinham índices sobrepostos. Agora cada ficha pertence a uma pasta. Atalhos contextuais continuam disponíveis na triagem e no checklist. As rotas #links e #documentos abrem o catálogo e #normas abre Legislação.
 - A busca pelo nome de uma pasta exibe o conteúdo dela. Para abrir a pasta CPF diretamente, use index.html#pasta-cpf.
 - A suíte compara os identificadores das pastas com os 127 guias e verifica URLs repetidas por pasta e por guia. A verificação é local. Não certifica a disponibilidade externa nem a vigência das regras.
+
+Consulte a [revisão dos checklists e dos termos](REVISAO.md) para resultados, fontes e limitações.
