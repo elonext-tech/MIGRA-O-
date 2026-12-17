@@ -12,12 +12,26 @@ for row in P('servicos.txt').read_text().splitlines():
  k,*v=row.split(';')
  fichas[k]=v+[urls[k][1]]
 fichas['sci']=['Formulário geral somente se o posto indicar. Separe documento de viagem válido, prova do vínculo e dados de quem chama.','Confirme primeiro canal de protocolo e jurisdição|Escolha a solicitação de visto indicada pelo posto|Transcreva os dados do passaporte sem adaptar grafia. Confira nascimento e nacionalidade|Revise o tipo de visto, finalidade e contato no Brasil|Siga o checklist exibido e guarde o recibo. Confirme entrega, assinatura e originais com o posto','Para a via 55, use exclusivamente o link individual. Etapas gerais orientativas, sem conferência da tela interna.',urls['visto'][1]]
+import csv
+data['types']={'mw':'Consulta pública','contamw':'Login MJSP','externo':'Login SEI','agenda':'Agendamento','loginpf':'Login PF','acom':'Consulta SCI','sci':'Início do visto geral','ec':'Entrada do posto','cad':'Cadastro','rec':'Recuperação','cpf':'Consulta Receita','gru':'Guia se devida','mail':'E-mail','iom':'Histórico','acnur':'Prazo encerrado','sci55':'FAQ • convite privado'}
+for key in ['casa','casal','penal']:
+ assert urls[key][1].endswith('.pdf/view')
+ urls[key][1]=urls[key][1][:-4]+'%40%40download/file'
+ data['types'][key]='PDF oficial'
+urls['sci'][1]='https://formulario-mre.serpro.gov.br/sci/pages/web/ui/#/instrucoes-iniciais-visto'
+with open('operacoes.csv') as file:
+ for r in csv.DictReader(file,delimiter=';'):
+  key=r['id']
+  assert key not in urls and r['url'].startswith('https://') and None not in r
+  urls[key]=[r['titulo'],r['url']]
+  data['types'][key]=r['tipo']
+  fichas[key]=[r[k] for k in ['preparo','passos','alerta','origem']]
 assert set(fichas)==set(urls)|{r[0] for r in data['docs']}
 for k,v in fichas.items():
  assert len(v)==4 and all(isinstance(s,str) and s.strip() for s in v) and v[3].startswith('https://'),(k,v)
 data['guias']=fichas
 page=P('estrutura.html').read_text()
-for tag,file in [('GUIA','guia.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
+for tag,file in [('GUIA','guia.js'),('OPERACOES','operacoes.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
  page=page.replace('__'+tag+'__',P(file).read_text())
 for tag,file in [('CORE','pdf.min.mjs'),('WORKER','pdf.worker.min.mjs'),('FONT','manrope.woff2')]:
  page=page.replace('__'+tag+'__',base64.b64encode(P('vendor',file).read_bytes()).decode())

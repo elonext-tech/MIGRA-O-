@@ -29,6 +29,12 @@ with sync_playwright() as w:
   t.fill('#q',term)
   assert t.locator('.result [data-open="'+key+'"]').count(),term
   assert t.evaluate("document.body.scrollWidth<=innerWidth"),term
+ assert t.evaluate("direct.size===37 && [...direct].every(k=>urls[k][1].startsWith('https://') && guides[k])")
+ for term,key in [('ver se minha carteira está pronta','statuspf'),('autenticar protocolo','valrnm'),('CPF estrangeiro','cpfext'),('consultar andamento do meu visto','acom'),('passaporte haitiano','passht')]:
+  t.fill('#q',term)
+  first=t.locator('.result').first
+  assert first.locator('[data-open]').first.get_attribute('data-open')==key,(term,first.inner_text())
+  assert first.locator('a').first.get_attribute('href')==t.evaluate('k=>urls[k][1]',key)
  t.fill('#q','')
  t.click('#theme')
  assert t.evaluate("document.documentElement.classList.contains('light')")

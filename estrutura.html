@@ -17,7 +17,7 @@ button.how{font-size:13px;line-height:1.35;text-align:left;padding:9px 12px;back
 <script type="application/octet-stream" id="pdf-core">__CORE__</script><script type="application/octet-stream" id="pdf-worker">__WORKER__</script><script>
 const data=__DATA__;
 const {urls,docs,cases}=data, el=id=>document.getElementById(id),out=el('out'),q=el('q')
-const pages={roteiro:'Meu roteiro',guias:'Como fazer',conferir:'Conferir arquivos',links:'Links diretos',documentos:'Documentos',problemas:'Dificuldades',casos:'100 simulações',normas:'Normas'}
+const pages={roteiro:'Meu roteiro',guias:'Como fazer',conferir:'Conferir arquivos',links:'Serviços diretos',documentos:'Documentos',problemas:'Dificuldades',casos:'100 simulações',normas:'Normas'}
 const routes=['Novo pedido no Haiti','Pedido antigo da 38','Aprovado sem visto • 55','Já no Brasil • residência','Cheguei com visto temporário']
 const kin=['Casamento','União estável','Filho ou filha','Pai ou mãe','Irmão ou irmã','Enteado ou enteada','Avós ou netos','Tutela, guarda ou curatela','Outro vínculo']
 let mode=0,k=0,minor=0,profile=0,checks=new Set()
@@ -25,9 +25,10 @@ const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const anchor=(t,u,c='')=>'<a target="_blank" rel="noopener noreferrer" class="'+c+'" href="'+esc(u)+'">'+t+' <span class="arrow">↗</span></a>'
 const ids=s=>s.split(' ').filter(Boolean)
+__OPERACOES__
 const links=s=>'<div class="links">'+ids(s).map(i=>'<span class="pair">'+anchor(...urls[i])+guided(i,'Passos')+'</span>').join('')+'</div>'
-const tiles=s=>'<div class="grid">'+ids(s).map(i=>{let [t,u]=urls[i];return '<div class="box">'+anchor('<div>'+t+'<small>'+(new URL(u).hostname||'E-mail do MRE')+' · '+(data.status[i]||'Fonte oficial')+'</small></div>',u,'tile')+guided(i,'Como fazer　→')+'</div>'}).join('')+'</div>'
-const groups=[['Acesso, CPF e registro migratório','gov senha ins cpf rn pf'],['Formulários, agenda e acompanhamento da PF','loginpf form res sis guia agenda consulta faqpf registro trad unidade gru'],['Declarações oficiais para a PF','casa casal penal modelos'],['Consulado e pedido de visto','emba ec cad rec visto sci acom'],['Processos anteriores • sem novo protocolo da 38','mw contamw manual sei externo faq mail sci55'],['Documentos no Haiti','die kids arq pol mae legal'],['Ajuda, relatos e arquivos históricos','dpu noticia acnur iom'],['Legislação e alterações','p12 p38 p55 p59 p67 ato']]
+const tiles=s=>'<div class="grid">'+ids(s).map(i=>{let [t,u]=urls[i];return '<div class="box">'+anchor('<div>'+t+'<small>'+(new URL(u).hostname||'E-mail do MRE')+' · '+(kindOf(i))+'</small></div>',u,'tile')+guided(i,'Como fazer　→')+'</div>'}).join('')+'</div>'
+const groups=[['Solicitações, consultas e certidões',Object.keys(urls).filter(k=>data.types[k]&&!['mw','contamw','externo','agenda','loginpf','acom','sci','ec','cad','rec','cpf','gru','mail','iom','acnur','sci55','casa','casal','penal'].includes(k)).join(' ')],['Acesso, CPF e registro migratório','gov senha ins cpf rn pf'],['Formulários, agenda e acompanhamento da PF','loginpf form res sis guia agenda consulta faqpf registro trad unidade gru'],['Declarações oficiais para a PF','casa casal penal modelos'],['Consulado e pedido de visto','emba ec cad rec visto sci acom'],['Processos anteriores • sem novo protocolo da 38','mw contamw manual sei externo faq mail sci55'],['Documentos no Haiti','die kids arq pol mae legal'],['Ajuda, relatos e arquivos históricos','dpu noticia acnur iom'],['Legislação e alterações','p12 p38 p55 p59 p67 ato']]
 const entry=(t,p,s='')=>'<details><summary>'+esc(t)+'</summary><p>'+linked(p)+'</p>'+links(s)+'</details>'
 const issues=[
 ['Não há opção para iniciar VITEM XI','A DPU documentou famílias sem acesso ao fluxo no Haiti. Peça confirmação escrita do canal ao posto, guarde a resposta e procure a DPU se necessário. Não selecione serviço incompatível.','noticia emba dpu'],
@@ -65,28 +66,28 @@ function steps(){
  add('Validar autorização antiga','A 38 precisa estar deferida sem visto emitido. Confirmar chamado haitiano ou apátrida residente no Haiti, chamante haitiano com residência humanitária e vínculo previsto no art. 2º da 55. A 59 retirou o anexo obrigatório do comprovante MigranteWeb. Guarde a decisão.','mw p55 p59 p67')
  if(profile!==2||k===8){add('Confirmar o enquadramento com o MRE','Não avance automaticamente neste perfil. Naturalização posterior, alteração do título ou vínculo fora do rol exigem análise individual.','mail emba dpu');return a}
  add('Rever o vínculo • '+kin[k],'Confira se a decisão contempla esta pessoa e o vínculo previsto no art. 2º. Não transfira a lista geral de documentos do VITEM XI para o convite eletrônico.','p55 p59');add('Acessar o convite do SCI','Somente pelo link pessoal recebido. Não existe link público de início. Para e-mail alterado consulte o canal do FAQ.','sci55 faq mail')
- add('Preparar os arquivos','Identificação do passaporte válido, JPEG preferido ou PDF. Foto OACI entre 413 × 531 e 6000 × 6000 pixels, até 3 MB. Total de todos os arquivos até 10 MB.','die faq')
+ add('Preparar os arquivos','Identificação do passaporte válido, JPEG preferido ou PDF. Foto OACI entre 413 × 531 e 6000 × 6000 pixels, até 3 MB. Total de todos os arquivos até 10 MB.','passht suivi die faq')
  if(minor)add('Autorização para o visto do menor','Genitores ou responsáveis legais autorizam a emissão com firmas reconhecidas. A autorização de viagem é separada.','p55 kids')
  add('Revisar e acompanhar','Confronte os dados com o passaporte. O titular envia pelo convite. Corrija anexo respondendo à notificação verificada. PDF com QR chega por e-mail. Visto gratuito de entrada única, válido um ano, sem reemissão por expiração. Após o ingresso selecione o roteiro de chegada.','acom faq')
  return a}
  if(mode!==4){
  add('Confirmar quem pode chamar','Confira identidade e fundamento da residência de quem recebe a família. A residência por reunião familiar e a provisória impedem chamar na via geral. RNM é o número, CRNM é a carteira.','p12 rn '+(mode===0?'noticia emba':'res'))
  if([4,5].includes(profile)||k===8){add('Interromper a preparação automática','O perfil precisa de avaliação individual. Evite pagamentos antes de verificar alternativas legais.','p12 dpu');return a}
- add('Comprovar o vínculo • '+kin[k],proofs[k]+' Se exigida dependência, reúna provas reais. Modelos PF são para a etapa brasileira.','arq p12 '+(k<2?'casal':'modelos'))
- add('Organizar os documentos de quem chama','Identidade brasileira ou documento de residente. Declaração de que reside '+(mode===0?'ou passará a residir no Brasil.':'no Brasil.')+' Confirme formato, assinatura e autenticação aceitos.','casa rn cpf')
+ add('Comprovar o vínculo • '+kin[k],proofs[k]+' Se exigida dependência, reúna provas reais. Modelos PF são para a etapa brasileira.','arq cartorio p12 '+(k<2?'casal':'modelos'))
+ add('Organizar os documentos de quem chama','Identidade brasileira ou documento de residente. Declaração de que reside '+(mode===0?'ou passará a residir no Brasil.':'no Brasil.')+' Confirme formato, assinatura e autenticação aceitos.','casa rn cpf valrnm')
  if(minor)add('Conferir a representação do menor','Separar nascimento, identidade dos responsáveis e, conforme o caso, autorização, guarda judicial e óbito. Confirmar modelo e assinaturas antes de ir ao cartório.','kids arq emba')
  }
  if(mode===0){
- add('Preparar a pasta no Haiti','Documento de viagem válido e antecedentes do país de origem ou equivalente aceito pelo posto. Consulte regras para menores. Confira a cadeia de legalização de cada certidão. A lista OIM é histórica.','die pol arq mae legal iom')
- add('Confirmar o formulário correto','Pergunte ao posto se recebe novos VITEM XI e por qual canal. Se indicado, preencha o SCI com dados do passaporte. O e-Consular tem cadastro separado. Não pague com base em instruções antigas.','emba visto sci ec cad')
+ add('Preparar a pasta no Haiti','Documento de viagem válido e antecedentes do país de origem ou equivalente aceito pelo posto. Consulte regras para menores. Confira a cadeia de legalização de cada certidão. A lista OIM é histórica.','passht suivi oni die pol arq mae legal iom')
+ add('Confirmar o formulário correto','Pergunte ao posto se recebe novos VITEM XI e por qual canal. Se indicado, preencha o SCI com dados do passaporte. O e-Consular tem cadastro separado. Não pague com base em instruções antigas.','sci ec cad emba visto')
  add('Revisar antes do envio','Art. 3º da 12. Conferir formulário, vínculo, identidade, declarações, comprovante do transporte de entrada, imunização e emolumentos se aplicáveis. Confirme a prova de transporte aceita antes de comprar. Presencial na Embaixada exige agenda.','p12 ec')
  add('Acompanhar o protocolo','Guardar recibo, acompanhar e-mail, corrigir exigências pelo canal indicado. Verificar nome, validade e entradas no visto antes de viajar. Após ingresso, selecione o roteiro de chegada.','acom emba')
  }else{
- add(mode===4?'Registrar o visto temporário':'Pedir autorização de residência',''+(mode===4?'Até 90 dias do ingresso. Conferir documento de viagem, formulário original do visto e identificação do chamante. Foto 3×4 se a PF solicitar na indisponibilidade biométrica. Revalidar isenção. Pela 55, verificar art. 8º antes de emitir guia.':'Art. 7º da 12. Conferir identificação, fotos, certidão se faltar filiação, antecedentes das residências dos últimos cinco anos e declaração criminal, provas de vínculo e eventuais taxas. Confirmar tradução e legalização.') ,mode===4?'registro pf form p55':'res p12 penal modelos trad')
- add('Entrar no SISMIGRA','Com CPF use GOV.BR. Sem CPF, Estrangeiros → Cadastre-se. Nome, sobrenome, e-mail exclusivo por titular inclusive crianças, senha e confirmação.','loginpf gov senha ins guia')
- add('Preencher o requerimento','Abra o menu à esquerda e escolha o serviço. Envie identificação PDF de 300 a 500 dpi segundo guia de 30/11/2026. Um formulário por tipo por pessoa. Salve o protocolo.','guia '+(mode===4?'form pf':'res'))
+ add(mode===4?'Registrar o visto temporário':'Pedir autorização de residência',''+(mode===4?'Até 90 dias do ingresso. Conferir documento de viagem, formulário original do visto e identificação do chamante. Foto 3×4 se a PF solicitar na indisponibilidade biométrica. Revalidar isenção. Pela 55, verificar art. 8º antes de emitir guia.':'Art. 7º da 12. Conferir identificação, fotos, certidão se faltar filiação, antecedentes das residências dos últimos cinco anos e declaração criminal, provas de vínculo e eventuais taxas. Confirmar tradução e legalização.') ,mode===4?'registro pf form p55':'res p12 penal modelos trad hipo')
+ add('Entrar no SISMIGRA','Com CPF use GOV.BR. Sem CPF, Estrangeiros → Cadastre-se. Nome, sobrenome, e-mail exclusivo por titular inclusive crianças, senha e confirmação.','loginpf gov senha cpfext ins guia')
+ add('Preencher o requerimento','Abra o menu à esquerda e escolha o serviço. Envie identificação PDF de 300 a 500 dpi segundo guia de 30/11/2026. Um formulário por tipo por pessoa. Salve o protocolo.','loginpf guia '+(mode===4?'form pf':'res'))
  add('Agendar e comparecer','Use o link emitido com o protocolo ou Agenda Web. Leve os documentos exigidos à unidade escolhida. O protocolo não equivale a deferimento.','agenda faqpf')
- add('Consultar e retirar a CRNM','Consulte o andamento e só vá retirar quando o sistema confirmar disponibilidade. Confira exigência de agendamento da unidade.','consulta agenda rn')
+ add('Consultar e retirar a CRNM','Consulte o andamento e só vá retirar quando o sistema confirmar disponibilidade. Confira exigência de agendamento da unidade.','statuspf loginpf agenda consulta rn')
  }
  return a
 }
@@ -101,6 +102,7 @@ function draw(){
  document.body.classList.toggle('searching',Boolean(query))
  if(query)return searchAll(query)
  if(!query&&location.hash.startsWith('#guia-')&&Object.hasOwn(guides,location.hash.slice(6)))return showGuide(location.hash.slice(6))
+ if(!query&&page==='links')return station()
  if(!query&&page==='guias'){out.innerHTML=intro();return}
  if(!query&&page==='conferir')return files()
  if(!query&&page==='roteiro')return route()

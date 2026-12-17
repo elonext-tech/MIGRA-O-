@@ -5,7 +5,18 @@ function linked(s){
   return anchor(esc(url),url.startsWith('http')?url:'mailto:'+url)+esc(x.slice(url.length))
  }).join('')
 }
-const aliases={contamw:'login entrar migrante web acesso conta',externo:'login entrar sei externo mjsp',
+const aliases={
+ passht:'paspo paspoort passeport haiti haitiano renovar pedir fazer agendamento primeira via delidoc demanda',
+ suivi:'suivi demande consultar acompanhar andamento rastrear passaporte haitiano paspo passeport haiti',
+ statuspf:'verificar consultar acompanhar consultar protocolo carteira pronta rnm rne crnm migracao andamento retirada consulta pf',
+ valrnm:'verificar autenticidade registro migratorio protocolo rnm pf certidao',
+ mov:'comprovante movimentacao historico movimentos migratorios entrada saida viagem pf',
+ cpfext:'cpf haitiano estrangeiro inscricao emitir solicitar cadastrar formulario primeira via',
+ cpffora:'cpf exterior haiti estrangeiro residente exterior',cpfstatus:'andamento consulta protocolo cpf',
+ cac:'antecedentes criminais certidao policia federal pf emitir nada consta brasil',valcac:'validar antecedentes criminais pf',
+ nat:'naturalizado naturalizacao brasileira positiva negativa',oni:'cin kat idantite carteira identidade haitiana oni haiti',
+ cartorio:'segunda via certidao nascimento casamento obito brasileira registro civil',
+ hipo:'nao tenho dinheiro isencao taxas pf hipossuficiencia declaracao',contamw:'login entrar migrante web acesso conta',externo:'login entrar sei externo mjsp',
  mw:'migrante web processo pesquisar andamento consulta protocolo exigencia',
  manual:'migrante web cumprir exigencia reenviar documento nok',
  ec:'econsular e consular entrar consulado porto principe agendar novo servico',
@@ -17,27 +28,29 @@ const aliases={contamw:'login entrar migrante web acesso conta',externo:'login e
  pol:'policia certificado dcpj antecedentes criminais haiti',senha:'esqueci senha govbr gov br',cpf:'imprimir comprovante cpf',gov:'govbr criar conta',pf:'crnm rne rnm registro primeira via',p55:'portaria visto eletronico',acom:'acompanhar visto sci andamento'
 }
 function splitWords(s){
- return norm(s).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!['da','do','de','dos','das','o','a','e','como','para','um','uma','no','na','fazer','quero','meu','minha','onde','tirar'].includes(w))
+ return norm(s).replace(/\u00ad/g,'').replace(/\b(autenticar|validacao|autenticidade|validar|verificar)\b/g,'validar').replace(/\b(consulta|consultar|consulte)\b/g,'consulta').replace(/\b(emitir|emissao|pedir|solicitar|solicitacao)\b/g,'pedir').replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!['da','do','de','dos','das','o','a','e','como','para','um','uma','no','na','fazer','quero','meu','minha','ver','se','esta','ja','qual','preciso','gostaria','posso','pra','pelo','por','online','onde','tirar'].includes(w))
 }
 function searchAll(value){
  const terms=splitWords(value.replace(/migrante\s*web/ig,'migrante web').replace(/e[- ]consular/ig,'econsular')),match=text=>terms.every(w=>text.includes(w))
  if(!terms.length){out.innerHTML='<p>Digite o nome de um documento, órgão ou serviço.</p>';return}
  const hits=[]
  for(const [id,v] of Object.entries(guides)){
-  const d=registry[id],title=docName(id),name=splitWords([title,id,d?.[2],d?.[3]]).join(' '),tags=name+' '+(aliases[id]||'')
+  const d=registry[id],title=docName(id),name=splitWords([title,id,d?.[2],d?.[3]]).join(' '),tags=name+' '+splitWords(aliases[id]||'').join(' ')
   const text=tags+' '+splitWords([v.slice(0,3),d?.[4],d?.[5]]).join(' ')
   if(!match(text))continue
-  const score=(name.startsWith(terms.join(' '))?80:0)+(match(name)?50:0)+(match(tags)?35:0)+(urls[id]?4:0)+terms.filter(x=>name.includes(x)).length*5
+  const score=(direct.has(id)?155:0)+(name.startsWith(terms.join(' '))?80:0)+(match(name)?50:0)+(match(tags)?35:0)+(urls[id]?4:0)+terms.filter(x=>name.includes(x)).length*5
   hits.push({id,title,score,url:urls[id]?.[1]||v[3],sub:d?d[2]+' · '+d[3]:v[0]})
  }
  hits.sort((a,b)=>b.score-a.score)
  const matches=issues.filter(x=>match(splitWords(x).join(' ')))
  const examples=cases.filter(x=>match(splitWords(Object.values(x)).join(' ')))
  let html='<div class="row"><h2>Busca em todo o acervo</h2><button id="resetSearch">Limpar busca</button></div>'
- if(hits.length)html+='<p>'+hits.length+' guias e atalhos</p><div class="grid">'+hits.map(({id,title,url,sub})=>'<div class="result"><h3>'+esc(title)+'</h3><p>'+esc(sub.slice(0,130))+(sub.length>130?'…':'')+'</p><div class="links">'+guided(id,'Ver passos')+anchor(registry[id]?'Fonte oficial':id==='mail'?'E-mail':'Abrir destino',url)+'</div><small>'+esc(new URL(url).hostname||url.slice(7))+'</small></div>').join('')+'</div>'
+ if(terms.some(w=>['reuniao','familiar','familia','vitem'].includes(w)))html+='<div class="fast"><a href="#roteiro" id="matchRoute">Reunião familiar • conferir o meu caso →</a>'+quick('mw ec acom')+'</div>'
+ if(hits.length)html+='<p>'+hits.length+' guias e atalhos</p><div class="grid">'+hits.map(({id,title,url,sub})=>'<div class="result"><h3>'+esc(title)+'</h3><p>'+esc(sub.slice(0,130))+(sub.length>130?'…':'')+'</p><div class="links">'+guided(id,'Ver passos')+anchor(direct.has(id)?'Abrir serviço':registry[id]?'Consultar referência':kindOf(id),url)+ (actions[id]&&!direct.has(id)?quick(actions[id]):'')+'</div><small>'+esc(new URL(url).hostname||url.slice(7))+'</small></div>').join('')+'</div>'
  if(matches.length)html+='<h2>Dificuldades</h2>'+matches.map(x=>entry(...x)).join('')
  if(examples.length)html+='<h2>Simulações</h2>'+examples.map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,r.risco].join('. '),'p12 faqpf')).join('')
  if(!hits.length&&!matches.length&&!examples.length)html+='<p>Nada encontrado. Tente menos palavras ou um dos temas abaixo.</p>'+more('mw ec die agenda')
  out.innerHTML=html
+ if(el('matchRoute'))el('matchRoute').onclick=()=>{q.value='';if(location.hash==='#roteiro')draw()}
  el('resetSearch').onclick=()=>{q.value='';draw();q.focus()}
 }
