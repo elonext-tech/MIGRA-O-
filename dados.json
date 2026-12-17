@@ -1,0 +1,2188 @@
+{
+ "urls": {
+  "gov": [
+   "Criar conta GOV.BR",
+   "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br"
+  ],
+  "senha": [
+   "Recuperar senha GOV.BR",
+   "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br"
+  ],
+  "cpf": [
+   "Consultar e imprimir CPF",
+   "https://solucoes.receita.fazenda.gov.br/Servicos/cpf/ConsultaSituacao/ConsultaPublica.asp"
+  ],
+  "ins": [
+   "Fazer inscrição no CPF",
+   "https://www.gov.br/pt-br/servicos/inscrever-no-cpf"
+  ],
+  "rn": [
+   "Certidão de registro • RNM",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/servicos-disponiveis-e-atendimento/certidao-de-registro-migratorio"
+  ],
+  "pf": [
+   "Registro e primeira CRNM",
+   "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+  ],
+  "res": [
+   "Pedir residência no Brasil",
+   "https://www.gov.br/pt-br/servicos/obter-autorizacao-de-residencia-e-carteira-de-registro-migratorio"
+  ],
+  "agenda": [
+   "Agendar ou reagendar na PF",
+   "https://servicos.pf.gov.br/agenda-web/acessar"
+  ],
+  "consulta": [
+   "Consultar requerimento PF",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/outras-informacoes/consultar-requerimento"
+  ],
+  "guia": [
+   "Tutorial SISMIGRA • PDF",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/pt/nacionalidade/tutorial-sismigra-para-requerentes-1.pdf"
+  ],
+  "modelos": [
+   "Todos os modelos da PF",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/declaracoes-e-formularios/"
+  ],
+  "casal": [
+   "Declaração de união e convivência",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/declaracoes-e-formularios/declaracao-conjunta-de-ambos-os-conjuges-ou-companheiros-sob-as-penas-da-lei-a-respeito-da-continuidade-de-efetiva-uniao-e-convivencia.pdf/view"
+  ],
+  "casa": [
+   "Residência do chamante",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/declaracoes-e-formularios/declaracao-sob-as-penas-da-lei-de-que-o-familiar-chamante-reside-no-brasil2.pdf/view"
+  ],
+  "penal": [
+   "Declaração criminal • 5 anos",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/declaracoes-e-formularios/declaracao-sob-as-penas-da-lei-de-ausencia-de-antecedentes-internacionais-penais-ou-policiais-nos-cinco-anos-anteriores-a-data-da-solicitacao.pdf/view"
+  ],
+  "faqpf": [
+   "Perguntas da Polícia Federal",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/pt/duvidas"
+  ],
+  "visto": [
+   "Pedido de visto • instruções",
+   "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil"
+  ],
+  "sci": [
+   "Formulário geral SCI",
+   "https://formulario-mre.serpro.gov.br/"
+  ],
+  "ec": [
+   "Entrar no e-Consular",
+   "https://ec-portoprincipe.itamaraty.gov.br/login"
+  ],
+  "cad": [
+   "Criar conta e-Consular",
+   "https://ec-portoprincipe.itamaraty.gov.br/renew-pass?new=1"
+  ],
+  "rec": [
+   "Recuperar acesso e-Consular",
+   "https://ec-portoprincipe.itamaraty.gov.br/renew-pass"
+  ],
+  "emba": [
+   "Embaixada em Porto Príncipe",
+   "https://www.gov.br/mre/pt-br/embaixada-porto-principe"
+  ],
+  "mw": [
+   "MigranteWeb • consultar",
+   "https://migrante.mj.gov.br/consulta-publica"
+  ],
+  "manual": [
+   "Manual MigranteWeb",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/migranteweb-1/manual"
+  ],
+  "dpu": [
+   "Localizar Defensoria Pública",
+   "https://direitoshumanos.dpu.def.br/onde-nos-encontrar/"
+  ],
+  "noticia": [
+   "DPU • relatos de famílias",
+   "https://direitoshumanos.dpu.def.br/haitianos-enfrentam-impasse-para-reunir-familias-no-brasil-apos-fim-de-norma-especifica/"
+  ],
+  "acnur": [
+   "ACNUR • aviso encerrado",
+   "https://help.unhcr.org/brazil/2026/07/29/announcement-4/"
+  ],
+  "ato": [
+   "Portarias de 2026",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/normas-migratorias-1/portarias/portarias-interministeriais/2026/2026"
+  ],
+  "iom": [
+   "OIM • lista de 2025 FR / HT",
+   "https://haiti.iom.int/sites/g/files/tmzbdl1091/files/documents/2025-01/documents-requis-pour-la-demande-de-visa-humanitaire-vitem-xi_update_2025.pdf#page=1"
+  ],
+  "acom": [
+   "Consultar andamento do visto",
+   "https://formulario-mre.serpro.gov.br/sci/pages/web/ui/#/consultar-situacao"
+  ],
+  "faq": [
+   "Perguntas da 55 • PDF",
+   "https://portaldeimigracao.mj.gov.br/images/portarias/2025/Perguntas_Frequentes.pdf"
+  ],
+  "mail": [
+   "dim.haiti@itamaraty.gov.br",
+   "mailto:dim.haiti@itamaraty.gov.br"
+  ],
+  "sis": [
+   "Acesso ao SISMIGRA • guia",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/pt/nacionalidade/nacionalidade"
+  ],
+  "die": [
+   "Passaporte haitiano",
+   "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+  ],
+  "kids": [
+   "Passaporte de menor",
+   "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+  ],
+  "arq": [
+   "Arquivos Nacionais • extratos",
+   "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil"
+  ],
+  "pol": [
+   "Antecedentes • DCPJ",
+   "https://dcpj.gouv.ht/services/"
+  ],
+  "mae": [
+   "Legalização • MAEC",
+   "https://mae.gouv.ht/services/legalisation"
+  ],
+  "legal": [
+   "Legalização • Embaixada",
+   "https://www.gov.br/mre/pt-br/embaixada-porto-principe/porto-principe-arquivos/portugues/servicos-consulares/apostilamento-e-legalizacao-de-documentos/legalizacao-de-documentos-haitianos"
+  ],
+  "p59": [
+   "Portaria 59/2025",
+   "https://bibliotecadigital.mj.gov.br/bitstream/1/16478/1/PRI_MJSP_MRE_2025_59.html"
+  ],
+  "form": [
+   "Formulários de registro PF",
+   "https://www.gov.br/pf/pt-br/assuntos/imigracao/registrar-se-como-estrangeiro-no-brasil/formularios/capa"
+  ],
+  "sei": [
+   "SEI • orientação de acesso",
+   "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/cooperacao-internacional/peticionamento-eletronico-por-usuario-externo/passo-a-passo"
+  ],
+  "p12": [
+   "Portaria 12/2018",
+   "https://bibliotecadigital.mj.gov.br/bitstream/1/888/2/PRI_GM_2018_12.html"
+  ],
+  "p38": [
+   "Portaria 38/2023",
+   "https://bibliotecadigital.mj.gov.br/bitstream/1/9591/2/PRI_GM_2023_38.html"
+  ],
+  "p55": [
+   "Portaria 55/2025",
+   "https://bibliotecadigital.mj.gov.br/bitstream/1/15633/2/PRI_GM_2025_55.pdf#page=1"
+  ],
+  "p67": [
+   "Portaria 67/2026",
+   "https://bibliotecadigital.mj.gov.br/bitstream/1/17421/1/PRI_GM_2026_67.html"
+  ],
+  "loginpf": [
+   "Entrar no SISMIGRA 3",
+   "https://servicos.pf.gov.br/sismigra3-internet-web/"
+  ]
+ },
+ "docs": [
+  [
+   "BR01",
+   "CPF — inscrição",
+   "Numéro fiscal brésilien",
+   "Nimewo fiskal Brezil",
+   "Receita Federal",
+   "Brasileiros e estrangeiros, residentes ou não. Gratuito, exceto R$ 7,00 em conveniadas. Selecione inscrição de estrangeiro quando aplicável. Transcreva identificação com foto. Complete naturalidade, filiação e nascimento ausentes com certidão ou equivalente. Para menor, reúna prova do vínculo, identificação do responsável e título de guarda se pertinente. Se gerar protocolo, apresente-o com documentos à Receita ou ao consulado para residentes no exterior. Protocolo pendente não comprova inscrição concluída. Se já tem número, procurar atualização cadastral. Não abrir nova inscrição.",
+   [
+    "https://www.gov.br/pt-br/servicos/inscrever-no-cpf"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR02",
+   "RNM — Registro Nacional Migratório",
+   "Numéro de registre migratoire",
+   "Nimewo anrejistreman migratwa",
+   "Polícia Federal",
+   "Registro biográfico e biométrico. Visto temporário gera prazo de 90 dias após entrada. Autorização publicada no DOU gera prazo de 30 dias após publicação. Separe passaporte, prova de entrada e visto ou ato publicado conforme o caso. Abra a lista da modalidade, complete os demais itens, preencha o requerimento, agende e compareça para identificação. Conferir número atribuído no registro. Se faltar vaga, documentar tentativas e consultar a unidade imediatamente. Não presumir prorrogação.",
+   [
+    "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR03",
+   "CRNM — Carteira de Registro Nacional Migratório",
+   "Carte de registre migratoire",
+   "Kat anrejistreman migratwa",
+   "Polícia Federal",
+   "Documento físico vinculado ao RNM. Emissão com receita STN 140120, R$ 204,77 na ficha geral. Na primeira emissão siga BR02, confira eventual isenção antes de gerar GRU, guarde comprovante e protocolo, acompanhe disponibilidade e siga a unidade para retirada. Confira grafia, filiação e vencimento. Em caso de erro solicite orientação à unidade emissora. Perda de cartão não justifica novo registro inicial.",
+   [
+    "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR04",
+   "Passaporte comum brasileiro",
+   "Passeport brésilien",
+   "Paspò brezilyen",
+   "PF no Brasil",
+   "Taxa comum R$ 257,25. Total de R$ 334,42 na urgência ou emergência e R$ 514,50 na hipótese indicada de perda de passaporte válido. Brasileiro deve conferir lista individual, identidade, alterações de nome, documento anterior e autorização de menor. Preencher formulário, pagar pelo canal oficial, agendar, apresentar originais e acompanhar entrega no mesmo posto. Estimativa geral de 6 a 10 dias úteis após atendimento. Observar limite de retirada de 90 dias corridos e risco de cancelamento. Não aplicar ao passaporte haitiano ou à tabela consular.",
+   [
+    "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR05",
+   "Certidão de Antecedentes Criminais — CAC",
+   "Certificat d’antécédents judiciaires",
+   "Sètifika antesedan jidisyè",
+   "PF",
+   "Gratuita, validade de 90 dias. Cobertura estadual incompleta no SINIC. Preencher dados do titular na emissão web. Salvar a certidão e conferir o identificador. Se houver protocolo para análise presencial, titular ou procurador leva protocolo e originais à PF. Nesse fluxo a página prevê até 15 dias. Falha de emissão não comprova condenação. Checar homônimos e se o destinatário também exige certidões estaduais ou estrangeiras.",
+   [
+    "https://www.gov.br/pt-br/servicos/emitir-certidao-de-antecedentes-criminais"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR06",
+   "Carteira de Trabalho Digital",
+   "Livret de travail numérique",
+   "Kat travay dijital",
+   "Ministério do Trabalho e Emprego",
+   "Acesso gratuito com CPF e conta autenticada gov.br. A via física é excepcional para vínculos antigos. Titular entra no aplicativo ou canal web indicado, consulta contratos e separa o vínculo pertinente. Compare empregador, admissão e desligamento com contrato. Questione divergência junto ao empregador e ao atendimento do trabalho antes de usar como prova atual.",
+   [
+    "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR07",
+   "Certidão positiva ou negativa de naturalização",
+   "Certificat de naturalisation",
+   "Sètifika natiralizasyon",
+   "MJSP",
+   "Consulta de registro próprio ou de terceiro. Positiva documenta aquisição, negativa indica ausência de registro localizado. Inicie a consulta no serviço de certidões do MJSP. Reúna grafias anteriores, nascimento e filiação para individualizar a pesquisa. Preserve o resultado eletrônico. Se houver ato de naturalização e resultado negativo, confronte dados com o DOU e peça análise ao MJSP. Não conclua perda de nacionalidade.",
+   [
+    "https://www.gov.br/pt-br/servicos/obter-certidao-positiva-de-naturalizacao"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR08",
+   "Certidão de nascimento",
+   "Acte de naissance",
+   "Batistè",
+   "Registro Civil das Pessoas Naturais",
+   "Registro de nascimento e primeira certidão gratuitos. Outras vias têm regime próprio de emolumentos e gratuidade. Para segunda via identifique serventia, matrícula ou livro, folha e termo. Informe nome ao nascer, pais, município e data. Confirme se basta breve relato ou se exigem inteiro teor, sujeito a controles de acesso. Compare filiação com passaporte e certidões dos ascendentes. Se a via reproduz erro do assento, peça orientação de retificação ao cartório antes de reemitir.",
+   [
+    "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR09",
+   "Certidão de casamento",
+   "Acte de mariage",
+   "Ak maryaj",
+   "Registro Civil das Pessoas Naturais",
+   "O registro serve de base à emissão de certidão. Solicite ao cartório do assento com nomes anteriores, data e matrícula. Indique necessidade de averbações e consulte tabela estadual. Para casamento ocorrido fora do país, confirme primeiro se existe traslado brasileiro. Divórcio ausente exige apurar averbação. Uma segunda via do mesmo assento incompleto pode repetir a omissão.",
+   [
+    "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR10",
+   "Declaração de residência",
+   "Déclaration de domicile",
+   "Deklarasyon adrès",
+   "Interessado ou procurador com poderes",
+   "Presunção de veracidade com responsabilidade expressa. Há ressalva para prova penal. Se admitido texto livre, usar “Eu, [nome], declaro sob as penas da lei que resido em [endereço completo] e assumo responsabilidade pela veracidade desta informação. [Local, data e assinatura]”. Confirmar se a repartição pede conta recente, declaração do anfitrião ou formulário próprio.",
+   [
+    "https://www.planalto.gov.br/ccivil_03/leis/l7115.htm"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR11",
+   "Dependência econômica",
+   "Déclaration de dépendance économique",
+   "Deklarasyon depandans ekonomik",
+   "Declarante",
+   "Na prova de subsistência do dependente legal, juntar prova de subsistência do responsável. Descrever quem depende de quem, parentesco, despesas cobertas e período. Assumir responsabilidade expressa sob as penas da lei, datar e assinar. Organizar comprovantes por mês. A dependência material isolada não estabelece categoria migratória. Conferir vínculo elegível.",
+   [
+    "https://www.planalto.gov.br/ccivil_03/leis/l7115.htm",
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR12",
+   "Manutenção e sustento",
+   "Engagement de prise en charge",
+   "Angajman pou pran swen finansye",
+   "Responsável financeiro",
+   "A PF prevê declaração de meios lícitos e suficientes no contexto de subsistência. Identificar responsável e beneficiários, recursos lícitos, despesas e período. Se exigido, usar modelo do órgão e juntar comprovantes de renda. Distinguir compromisso futuro de dependência já existente. Não extrapolar aceitação para visto no Haiti.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR13",
+   "Comprovantes de renda",
+   "Justificatifs de revenus",
+   "Prèv revni",
+   "Empregador ou contribuinte",
+   "Exemplos incluem contrato vigente, demonstrativo de vencimentos e ajuste anual do imposto de renda. Solicitar ao RH demonstrativos do período pedido. Autônomo deve conferir alternativas como contrato de serviços e declaração fiscal. Separar faturamento de renda pessoal. Verificar titular, competência e continuidade. Solicitar correção à fonte pagadora.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR14",
+   "Prova de união estável",
+   "Preuve d’union de fait",
+   "Prèv plasaj",
+   "Autoridade competente e declarantes",
+   "Há via judicial e alternativa documental cumulativa. Na alternativa reúna certidão ou similar do registro civil, declaração de duas pessoas sob as penas da lei e ao menos uma prova adicional prevista, como dependência fiscal. Consultar a lista integral para alternativas. Não entregar apenas declarações. Conferir cronologia, nomes e eventuais impedimentos com profissional habilitado.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-comprovar-o-vinculo-de"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR15",
+   "Autorização de residência",
+   "Autorisation de séjour",
+   "Otorizasyon rezidans",
+   "Autoridade migratória conforme fundamento",
+   "Pedido e registro são etapas distintas. MJSP separa fundamentos, incluindo reunião familiar. Identificar fundamento e órgão indicado. Preparar identidade, filiação, prova específica e antecedentes conforme lista aplicável. Protocolar no canal da modalidade e acompanhar exigências. Se publicada no DOU, aplicar BR02. Distinguir comprovante de protocolo, deferimento e documento de viagem. Não inferir emissão de visto.",
+   [
+    "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/autorizacao-de-residencia",
+    "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR16",
+   "Procuração",
+   "Procuration",
+   "Pwokirasyon",
+   "Outorgante ou tabelionato",
+   "A forma depende do ato. O terceiro pode exigir reconhecimento de firma em instrumento particular. Qualificar ambas as partes, indicar local, data, finalidade, extensão dos poderes e assinatura. Confirmar se exige instrumento público e poderes especiais. Limitar ao ato necessário. Não incluir senhas nem presumir substituição de biometria.",
+   [
+    "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR17",
+   "Atestado consular de residência",
+   "Attestation consulaire de résidence",
+   "Atestasyon rezidans konsila",
+   "Posto brasileiro competente",
+   "O MRE documenta essa espécie de atestado em outra jurisdição. Oferta em Porto Príncipe NC. Identificar período e finalidade. Consultar o posto competente sobre provas de endereço, identidade, taxa e canal antes de solicitar. Não transferir regras de Manama para o Haiti. Se o destinatário pede outra declaração consular, obter a denominação exata.",
+   [
+    "https://www.gov.br/mre/pt-br/embaixada-manama/setor-consular/servicos/atestados-e-declaracoes/atestado-de-residencia",
+    "https://ec-portoprincipe.itamaraty.gov.br/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "BR18",
+   "Extrato de contribuição CNIS",
+   "Relevé de cotisations",
+   "Relve kotizasyon",
+   "INSS",
+   "Informa vínculos, remunerações e contribuições registrados. No Meu INSS pesquisar extrato de contribuição e escolher a versão com remunerações quando necessário. Guardar o arquivo original. Confrontar lacunas com CTPS e recibos. Solicitar acerto ao INSS. Aceitação como prova migratória isolada NC.",
+   [
+    "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-001",
+   "Passaporte haitiano",
+   "Passeport haïtien",
+   "Paspò ayisyen",
+   "Direction de l’Immigration et de l’Émigration (DIE), 171 Avenue John Brown, Lalue, Port-au-Prince",
+   "Comprovar nacionalidade e comparecer à DIE. Para homem adulto de origem haitiana solteiro ou casado e mulher adulta casada de origem haitiana, separar extrato de nascimento, duas fotos coloridas de fundo branco, CIN e aviso fiscal nominal. Para ela acrescentar extrato de casamento. Para adulta solteira de origem haitiana a lista traz extrato de nascimento emitido desde janeiro de 2010, fotos 35 × 45 mm, identificação, matrícula fiscal e aviso nominal. Naturalizados devem consultar a seção própria sobre nascimento, tradução, certificação e publicação do ato. Perda exige relatório policial, declaração notarial, impressões, duas fotos e aviso nominal.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-002",
+   "Passaporte de menor",
+   "Passeport pour mineur",
+   "Paspò pou timoun",
+   "DIE",
+   "Lista geral de 1 a 17 anos inclui extrato de nascimento, autorização parental notarial, duas fotos coloridas em fundo branco, aviso em nome do pai e da mãe e identidade do pai ou da mãe. Para nascido no exterior com genitor haitiano, a DIE lista ato ou certificado de nascimento, extrato ou ato, atestado de assinatura se necessário, fotos, autorização notarial, aviso e identidade do pai ou da mãe. Confirmar a quem pertence cada ato. Não extrapolar para bebê menor de um ano.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-003",
+   "Autorização parental",
+   "Autorisation parentale notariée",
+   "Otorizasyon paran devan notè",
+   "Notário e MJSP",
+   "Para passaporte de menor a DIE indica procurar notário, apresentar duas cópias ao Ministério e recibo DGI de 9,50 HTG. Não confundir com consentimento para viagem ou visto. Se apenas um genitor puder assinar, confirmar a hipótese de ausência antes de preparar a peça.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-004",
+   "Procuração",
+   "Mandat notarié ou consulaire",
+   "Manda devan notè oswa konsila",
+   "Notário ou consulado",
+   "Na ausência de pai ou mãe a DIE lista mandato notarial ou consular, autorizações consular e notarial, identidade e aviso do mandatário, extrato de nascimento e duas fotos. Confirmar se as autorizações são cumulativas. Para adotante ausente especifica mandato consular, autorização parental notarial, extrato, fotos, identidade e aviso do mandatário.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/",
+    "https://dgi.gouv.ht/dgi_sev/la-legalisation-des-pieces/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-005",
+   "Registro de nascimento",
+   "Acte de naissance",
+   "Ak nesans",
+   "? Registro civil da comuna do assento",
+   "Localizar comuna, ano, livro e número. Pedir conferência da filiação e da data de declaração separada da data de nascimento. A ONI aceita o ato na identificação. A DIE pede extrato em vários perfis. Primeira inscrição não verificada.",
+   [
+    "https://oni.gouv.ht/les-pieces-requises-au-moment-de-produire-la-demande-de-cin/",
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-006",
+   "Extrato dos Arquivos Nacionais",
+   "Extrait des Archives Nationales",
+   "Ekstrè Achiv Nasyonal",
+   "Archives Nationales d’Haïti",
+   "Para ato civil, o catálogo indica agente autorizado ou atendimento na Cité de l’Exposition. Cita cópia do ato, certificado de batismo ou ato de notoriedade em redação ambígua e 700 HTG. Confirmar peça aplicável. Obter número do processo, consultar CIANAH em 28117338 ou 28117339 e retirar no local no prazo informado. Comparar o extrato com o assento antes de legalizar.",
+   [
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil",
+    "https://mjsp.gouv.ht/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-007",
+   "Casamento",
+   "Acte de mariage",
+   "Ak maryaj",
+   "? Registro civil do casamento",
+   "Recuperar referências de ambos os cônjuges e verificar nomes anteriores. Para extrato usar HT-006. MJSP menciona legalização do ato e DIE exige extrato para mulher casada de origem haitiana. Não substituir por declaração informal.",
+   [
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil",
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://mjsp.gouv.ht/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-008",
+   "Divórcio",
+   "Acte de divorce",
+   "Ak divòs",
+   "? Registro civil e juízo de origem",
+   "Distinguir decisão judicial, registro e extrato. Solicitar confirmação da referência do casamento dissolvido e da eficácia da decisão. A fonte genérica de extratos não comprova que determinada sentença esteja registrada.",
+   [
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil",
+    "https://mae.gouv.ht/services/legalisation"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-009",
+   "Óbito",
+   "Acte de décès",
+   "Ak lanmò",
+   "? Registro civil do óbito",
+   "Para passaporte quando ambos os pais morreram separar os dois atos e cruzar cada nome com o nascimento do menor. Confirmar se o destinatário aceita extrato. A hipótese de apenas um falecido não está resolvida por essa lista.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/",
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-010",
+   "Ata do conselho de família",
+   "Procès-verbal du conseil de famille",
+   "Pwosè vèbal konsèy fanmi an",
+   "Conselho de família, formalização a confirmar",
+   "Com ambos os genitores falecidos a DIE pede tutor designado, ata, dois óbitos, extrato de nascimento, autorização notarial, duas fotos, identidade e aviso fiscal do tutor. Confirmar poderes e vigência da designação.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-011",
+   "Guarda",
+   "Jugement de garde",
+   "Desizyon sou gad timoun",
+   "? Juízo responsável",
+   "Pedir cópia integral e decisões posteriores. Conferir poderes para representar, viajar e fixar residência separadamente. A ata prevista na hipótese de orfandade não resolve guarda litigiosa. Encaminhar conflito a advogado.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/",
+    "https://mae.gouv.ht/services/legalisation"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-012",
+   "Adoção",
+   "Acte d’adoption",
+   "Ak adopsyon",
+   "? Autoridade que formalizou a adoção",
+   "ONI lista ato de adoção para identificação. Conferir filiação posterior e eventual mudança de nome. Para passaporte na ausência do adotante consultar HT-004. Não inferir reconhecimento internacional.",
+   [
+    "https://oni.gouv.ht/les-pieces-requises-au-moment-de-produire-la-demande-de-cin/",
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-013",
+   "Certificado de polícia judiciária",
+   "Certificat de Police Judiciaire",
+   "Sètifika polis jidisyè",
+   "Direction Centrale de la Police Judiciaire",
+   "A DCPJ lista cópias da primeira página do passaporte, do extrato ou ato de nascimento e da identidade nacional, recibo da DGI, formulário preenchido e duas fotos recentes. Residente no exterior deve acrescentar impressões digitais. Confirmar coletor autorizado e canal de envio. Prazo conforme disponibilidade. O botão de formulário foi identificado no índice, sem validação do arquivo.",
+   [
+    "https://dcpj.gouv.ht/services/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-014",
+   "Antecedentes criminais",
+   "Casier judiciaire",
+   "Dosye jidisyè",
+   "? Confirmar com destinatário e autoridade judiciária",
+   "Transcrever a exigência, país e período de residência. A categoria Casier Judiciaire et jugement do MAEC trata de legalização. Não demonstra equivalência com HT-013. Obter confirmação escrita antes de encomendar certidão.",
+   [
+    "https://mae.gouv.ht/services/legalisation",
+    "https://dcpj.gouv.ht/services/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-015",
+   "Certificado de boa conduta",
+   "Certificat de bonne vie et mœurs",
+   "Sètifika bon vi ak mès",
+   "? Emissor local a confirmar",
+   "Solicitar nome literal da autoridade e abrangência territorial. A página DCPJ consultada comprova outro título. Não usar como substituto automático do certificado policial. Fluxo de emissão não confirmado.",
+   [
+    "https://dcpj.gouv.ht/services/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-016",
+   "Carteira nacional de identificação",
+   "Carte d’identification nationale",
+   "Kat idantifikasyon nasyonal",
+   "Office National d’Identification",
+   "Comparecer ao registro ONI com roupa com gola para coleta biográfica e biométrica. Levar uma peça válida entre ato de nascimento, adoção, extrato, certificado de batismo autenticado e legalizado ou cópia do Moniteur para naturalizados. Catálogo também menciona passaporte e habilitação, ausentes na lista ONI. Confirmar antes de depender dessas alternativas.",
+   [
+    "https://oni.gouv.ht/les-pieces-requises-au-moment-de-produire-la-demande-de-cin/",
+    "https://servicespublics.gouv.ht/site/rsservice/identification_des_citoyens_"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-017",
+   "Número fiscal e cartão",
+   "Numéro d’Immatriculation Fiscale",
+   "Nimewo idantifikasyon fiskal",
+   "Direction Générale des Impôts, +509 2262 1000",
+   "Para contribuinte haitiano apresentar CIN e preencher formulário gratuito da DGI. A orientação baseada em decretos de 2005 distingue número permanente de cartão e validação. Cita 50 HTG para emissão ou reemissão por perda, após declaração em unidade equipada. Reconfirmar legislação e valores antes de usar.",
+   [
+    "https://dgi.gouv.ht/ht/dgi_sev/la-matricule-fiscale/?phrase=2026&trp-form-language=ht"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-018",
+   "Certificado de residência",
+   "Certificat de résidence",
+   "Sètifika rezidans",
+   "Prefeitura da comuna",
+   "No procedimento de mudança de endereço na CIN, obter certificado municipal aprovado pelo juiz de paz da jurisdição, apresentar ao ONI e recolher ficha de agendamento para retirada. Confirmar provas de endereço aceitas pela prefeitura. Não generalizar para visto.",
+   [
+    "https://www.servicespublics.gouv.ht/site/rsservice/changement_dadresse_cin"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-019",
+   "Prova de união estável",
+   "Attestation d’union stable",
+   "Atestasyon inyon estab",
+   "? Autoridade competente ou juízo equivalente",
+   "PF brasileira, página publicada em 09/03/2021 e atualizada em 15/10/2024, admite atestado de autoridade competente do país de procedência ou comprovação judicial equivalente. Na impossibilidade, combinar documento de registro civil ou equivalente, declaração de duas pessoas sob penas legais e ao menos uma prova adicional, como conta conjunta, contrato de locação em ambos os nomes ou certidão de filho estrangeiro comum. Não transferir automaticamente a regra PF ao consulado.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/organizar/duvidas-frequentes2/como-comprovar-o-vinculo-de-uniao-estavel-entre-o-requerente-e-o-brasileiro-ou-imigrante-beneficiario-de-autorizacao-de-residencia"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-020",
+   "Dependência econômica",
+   "Déclaration de dépendance économique",
+   "Deklarasyon depandans ekonomik",
+   "? Declarante ou órgão fiscal conforme exigência",
+   "Distinguir declaração particular de prova emitida por autoridade fiscal. A PF cita a segunda como elemento complementar de união estável. Organizar valores, periodicidade, remetente e destinatário. Critérios de dependência para outras relações não confirmados.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/organizar/duvidas-frequentes2/como-comprovar-o-vinculo-de-uniao-estavel-entre-o-requerente-e-o-brasileiro-ou-imigrante-beneficiario-de-autorizacao-de-residencia"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-021",
+   "Histórico escolar",
+   "Relevé de notes",
+   "Relve nòt",
+   "? Secretaria escolar",
+   "Pedir períodos cursados, disciplinas, escala de notas e identificação do signatário. Perguntar à Educação se há validação prévia antes do MAEC. O catálogo confirma possível participação ministerial, sem definir a sequência por escola.",
+   [
+    "https://www.servicespublics.gouv.ht/site/rsservice/legalisation_de_documents_actes_delivres_en_haiti",
+    "https://mae.gouv.ht/services/legalisation"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-022",
+   "Diploma",
+   "Diplôme",
+   "Diplòm",
+   "? Instituição de ensino",
+   "Solicitar via com referência de registro e conferir curso, conclusão e nome vigente na emissão. O MAEC separa diplomas e atestados de estudo. Verificar instância educacional competente antes de legalizar. Reconhecimento acadêmico no Brasil não examinado.",
+   [
+    "https://mae.gouv.ht/services/legalisation",
+    "https://www.servicespublics.gouv.ht/site/rsservice/legalisation_de_documents_actes_delivres_en_haiti"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-023",
+   "Atestado médico",
+   "Certificat médical",
+   "Sètifika medikal",
+   "? Profissional ou estabelecimento responsável",
+   "Confirmar modelo e prazo do destinatário antes da consulta. Conferir identificação profissional e data sem coletar diagnóstico desnecessário. Catálogo menciona Saúde entre possíveis autoridades prévias. Não estabelece exigência universal.",
+   [
+    "https://www.servicespublics.gouv.ht/site/rsservice/legalisation_de_documents_actes_delivres_en_haiti"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-024",
+   "Comprovante financeiro",
+   "Relevé bancaire",
+   "Relve labank",
+   "? Banco titular da conta",
+   "Solicitar extrato verificável com titular, período e moeda. Confirmar período exigido e assinatura digital admitida. A PF menciona conta conjunta para vínculo afetivo, sem estabelecer renda mínima nessa página.",
+   [
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/organizar/duvidas-frequentes2/como-comprovar-o-vinculo-de-uniao-estavel-entre-o-requerente-e-o-brasileiro-ou-imigrante-beneficiario-de-autorizacao-de-residencia"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-025",
+   "Comprovante de emprego",
+   "Attestation de travail",
+   "Atestasyon travay",
+   "? Empregador",
+   "Solicitar ao RH cargo, datas, remuneração se necessária e contato para confirmação. A DCPJ aponta emprego como finalidade do certificado policial, sem regulamentar a carta patronal. Formato consular não confirmado.",
+   [
+    "https://dcpj.gouv.ht/services/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-026",
+   "Registro tardio",
+   "Déclaration tardive de naissance",
+   "Deklarasyon nesans anreta",
+   "? Registro civil e Arquivos Nacionais",
+   "Para passaporte a DIE agrupa certificado de batismo legalizado ou ato de notoriedade ou ato de nascimento sem registro, extrato negativo, declaração tardia, atestado de assinatura dos Arquivos, duas fotos coloridas em fundo branco, identidade e aviso nominal. Não presumir que isso regulariza o assento.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-027",
+   "Extrato negativo",
+   "Extrait des archives négatif",
+   "Ekstrè negatif achiv yo",
+   "Arquivos Nacionais",
+   "Na ausência de registro, confirmar escopo da busca, grafias e anos consultados. A DIE lista resultado negativo junto com declaração tardia. Não equivale a extrato positivo.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-028",
+   "Atestado de assinatura",
+   "Attestation de signature",
+   "Atestasyon siyati",
+   "Arquivos Nacionais no caso tardio",
+   "Identificar o signatário e o documento a que a confirmação se refere. DIE lista na declaração tardia e condicionalmente em nascimento no exterior. Confirmar necessidade antes de pagar.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-029",
+   "Certidão de batismo",
+   "Certificat de baptême",
+   "Sètifika batèm",
+   "? Entidade religiosa",
+   "Solicitar referência do livro e distinguir nascimento de batismo. ONI menciona autenticação e legalização. DIE menciona legalização na hipótese tardia. Não estender a dispensa de ato civil a outros processos.",
+   [
+    "https://oni.gouv.ht/les-pieces-requises-au-moment-de-produire-la-demande-de-cin/",
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-030",
+   "Ato de notoriedade",
+   "Acte de notoriété",
+   "Ak notoryete",
+   "? Autoridade competente a confirmar",
+   "Confirmar finalidade e referência da pessoa. Figura entre alternativas no caso tardio da DIE. Não substituir por declaração privada nem dispensar o extrato negativo.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://servicespublics.gouv.ht/site/rsservice/demande_dextrait_de_tous_types_dactes_detat_civil"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-031",
+   "Relatório policial de perda",
+   "Rapport de police",
+   "Rapò lapolis",
+   "Polícia",
+   "Para perda de passaporte identificar documento e circunstâncias e conferir número da ocorrência. DIE também pede declaração notarial e impressões. Não confundir com antecedentes.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-032",
+   "Declaração de perda",
+   "Déclaration de perte notariée",
+   "Deklarasyon pèt devan notè",
+   "Notário",
+   "Conferir data e local com o relatório policial antes de assinar. Para passaporte perdido a lista inclui ambos. Confirmar documentação do notário antes de comparecer.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/"
+   ],
+   "Parcialmente verificado"
+  ],
+  [
+   "HT-033",
+   "Aviso fiscal",
+   "Avis de cotisation",
+   "Avi kotizasyon",
+   "? Confirmar com DGI e DIE",
+   "Antes da emissão identificar o perfil que define o nome no aviso. No caso de tutor ou mandatário a DIE pede o respectivo representante. Não trocar pelo recibo de legalização.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/demande-de-passeport/",
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/"
+   ],
+   "Em investigação"
+  ],
+  [
+   "HT-034",
+   "Recibo fiscal",
+   "Récépissé de la DGI",
+   "Resi DGI",
+   "DGI",
+   "Identificar o serviço antes de recolher. Conferir número, data e finalidade. DCPJ, autorização de menor e legalização citam recibos em contextos distintos. Não reutilizar valores de uma categoria em outra.",
+   [
+    "https://immigration.mict.gouv.ht/informations-utiles/passeport-pour-mineur/",
+    "https://dcpj.gouv.ht/services/",
+    "https://dgi.gouv.ht/dgi_sev/la-legalisation-des-pieces/"
+   ],
+   "Parcialmente verificado"
+  ]
+ ],
+ "cases": [
+  {
+   "id": "S001",
+   "ficha": "E01",
+   "caso": "VITEM usado há 80 dias",
+   "diagnostico": "Registro e prazo",
+   "falta": "data efetiva de ingresso",
+   "documentos": "passaporte e comprovante de entrada",
+   "risco": "Confundir o evento inicial pode gerar atraso e penalidade",
+   "procedimento": "Priorizar registro dentro dos 90 dias",
+   "solucao": "Confirmar a modalidade com a PF e solicitar registro pelo serviço R",
+   "juridico": "prazo vencido ou disputa sobre o marco inicial",
+   "base": "R"
+  },
+  {
+   "id": "S002",
+   "ficha": "E01",
+   "caso": "Residência publicada há 25 dias",
+   "diagnostico": "Registro e prazo",
+   "falta": "dia da publicação",
+   "documentos": "ato no DOU",
+   "risco": "Confundir o evento inicial pode gerar atraso e penalidade",
+   "procedimento": "Contar 30 dias da publicação e verificar agenda hoje",
+   "solucao": "Confirmar a modalidade com a PF e solicitar registro pelo serviço R",
+   "juridico": "prazo vencido ou disputa sobre o marco inicial",
+   "base": "R"
+  },
+  {
+   "id": "S003",
+   "ficha": "E01",
+   "caso": "Autorização comunicada por mensagem",
+   "diagnostico": "Registro e prazo",
+   "falta": "existência de publicação",
+   "documentos": "mensagem e ato integral",
+   "risco": "Confundir o evento inicial pode gerar atraso e penalidade",
+   "procedimento": "Localizar o ato antes de iniciar contagem",
+   "solucao": "Confirmar a modalidade com a PF e solicitar registro pelo serviço R",
+   "juridico": "prazo vencido ou disputa sobre o marco inicial",
+   "base": "R"
+  },
+  {
+   "id": "S004",
+   "ficha": "E01",
+   "caso": "Refugiado reconhecido sem carteira",
+   "diagnostico": "Registro e prazo",
+   "falta": "data e natureza da decisão",
+   "documentos": "decisão de reconhecimento",
+   "risco": "Confundir o evento inicial pode gerar atraso e penalidade",
+   "procedimento": "Confirmar fluxo específico sem importar prazo de VITEM",
+   "solucao": "Confirmar a modalidade com a PF e solicitar registro pelo serviço R",
+   "juridico": "prazo vencido ou disputa sobre o marco inicial",
+   "base": "R"
+  },
+  {
+   "id": "S005",
+   "ficha": "E01",
+   "caso": "Visitante pede CRNM automática",
+   "diagnostico": "Registro e prazo",
+   "falta": "fundamento de residência",
+   "documentos": "visto e registro de entrada",
+   "risco": "Confundir o evento inicial pode gerar atraso e penalidade",
+   "procedimento": "Verificar hipótese de residência pelo serviço F",
+   "solucao": "Confirmar a modalidade com a PF e solicitar registro pelo serviço R",
+   "juridico": "prazo vencido ou disputa sobre o marco inicial",
+   "base": "R"
+  },
+  {
+   "id": "S006",
+   "ficha": "E02",
+   "caso": "Agenda disponível só em outro estado",
+   "diagnostico": "Agendamento da PF",
+   "falta": "domicílio atual",
+   "documentos": "comprovante de endereço",
+   "risco": "Escolha errada pode causar perda da viagem",
+   "procedimento": "Consultar competência antes de viajar",
+   "solucao": "Usar consulta ou reagendamento da PF e verificar exceção do art. 67 com a unidade",
+   "juridico": "recusa de atendimento próxima ao prazo",
+   "base": "R"
+  },
+  {
+   "id": "S007",
+   "ficha": "E02",
+   "caso": "Mudança após marcar horário",
+   "diagnostico": "Agendamento da PF",
+   "falta": "nova circunscrição",
+   "documentos": "recibo e endereço novo",
+   "risco": "Escolha errada pode causar perda da viagem",
+   "procedimento": "Confirmar transferência com as unidades",
+   "solucao": "Usar consulta ou reagendamento da PF e verificar exceção do art. 67 com a unidade",
+   "juridico": "recusa de atendimento próxima ao prazo",
+   "base": "R"
+  },
+  {
+   "id": "S008",
+   "ficha": "E02",
+   "caso": "Confirmação automática perdida",
+   "diagnostico": "Agendamento da PF",
+   "falta": "situação da reserva",
+   "documentos": "protocolo",
+   "risco": "Escolha errada pode causar perda da viagem",
+   "procedimento": "Consultar agenda antes de repetir pedido",
+   "solucao": "Usar consulta ou reagendamento da PF e verificar exceção do art. 67 com a unidade",
+   "juridico": "recusa de atendimento próxima ao prazo",
+   "base": "R"
+  },
+  {
+   "id": "S009",
+   "ficha": "E02",
+   "caso": "Intermediário vende horário",
+   "diagnostico": "Agendamento da PF",
+   "falta": "origem da cobrança",
+   "documentos": "oferta anonimizada",
+   "risco": "Escolha errada pode causar perda da viagem",
+   "procedimento": "Recusar compra e acessar agendamento gratuito",
+   "solucao": "Usar consulta ou reagendamento da PF e verificar exceção do art. 67 com a unidade",
+   "juridico": "recusa de atendimento próxima ao prazo",
+   "base": "R"
+  },
+  {
+   "id": "S010",
+   "ficha": "E02",
+   "caso": "Portal fora do ar no último dia",
+   "diagnostico": "Agendamento da PF",
+   "falta": "hora da falha",
+   "documentos": "captura sem identificadores",
+   "risco": "Escolha errada pode causar perda da viagem",
+   "procedimento": "Contatar imediatamente migração da PF estadual sem presumir prorrogação",
+   "solucao": "Usar consulta ou reagendamento da PF e verificar exceção do art. 67 com a unidade",
+   "juridico": "recusa de atendimento próxima ao prazo",
+   "base": "R"
+  },
+  {
+   "id": "S011",
+   "ficha": "E03",
+   "caso": "Cobrança de análise no simples registro",
+   "diagnostico": "Cobrança e serviço",
+   "falta": "tipo de pedido",
+   "documentos": "GRU 140066",
+   "risco": "Misturar etapas gera pagamento indevido",
+   "procedimento": "Verificar se existe pedido de autorização separado",
+   "solucao": "Confrontar GRU com a descrição oficial e consultar PF antes de repetir pagamento",
+   "juridico": "cobrança contestada ou impedimento por pobreza",
+   "base": "R e F"
+  },
+  {
+   "id": "S012",
+   "ficha": "E03",
+   "caso": "Emissão confundida com análise",
+   "diagnostico": "Cobrança e serviço",
+   "falta": "serviço pago",
+   "documentos": "GRU 140120",
+   "risco": "Misturar etapas gera pagamento indevido",
+   "procedimento": "Identificar emissão da carteira no recibo",
+   "solucao": "Confrontar GRU com a descrição oficial e consultar PF antes de repetir pagamento",
+   "juridico": "cobrança contestada ou impedimento por pobreza",
+   "base": "R e F"
+  },
+  {
+   "id": "S013",
+   "ficha": "E03",
+   "caso": "Pagamento duplicado",
+   "diagnostico": "Cobrança e serviço",
+   "falta": "liquidação das guias",
+   "documentos": "dois recibos",
+   "risco": "Misturar etapas gera pagamento indevido",
+   "procedimento": "Pedir orientação de restituição sem compensar sozinho",
+   "solucao": "Confrontar GRU com a descrição oficial e consultar PF antes de repetir pagamento",
+   "juridico": "cobrança contestada ou impedimento por pobreza",
+   "base": "R e F"
+  },
+  {
+   "id": "S014",
+   "ficha": "E03",
+   "caso": "Família sem recursos para taxa",
+   "diagnostico": "Cobrança e serviço",
+   "falta": "hipótese de dispensa",
+   "documentos": "relato financeiro",
+   "risco": "Misturar etapas gera pagamento indevido",
+   "procedimento": "Pedir à PF instrução de isenção aplicável",
+   "solucao": "Confrontar GRU com a descrição oficial e consultar PF antes de repetir pagamento",
+   "juridico": "cobrança contestada ou impedimento por pobreza",
+   "base": "R e F"
+  },
+  {
+   "id": "S015",
+   "ficha": "E03",
+   "caso": "Guia em nome de outro familiar",
+   "diagnostico": "Cobrança e serviço",
+   "falta": "titular correto",
+   "documentos": "guia e identificação",
+   "risco": "Misturar etapas gera pagamento indevido",
+   "procedimento": "Suspender pagamento e validar reemissão",
+   "solucao": "Confrontar GRU com a descrição oficial e consultar PF antes de repetir pagamento",
+   "juridico": "cobrança contestada ou impedimento por pobreza",
+   "base": "R e F"
+  },
+  {
+   "id": "S016",
+   "ficha": "E04",
+   "caso": "Protocolo sem carteira pronta",
+   "diagnostico": "Entrega e identificação",
+   "falta": "estado da confecção",
+   "documentos": "protocolo",
+   "risco": "Confundir registro com entrega deixa a carteira pendente",
+   "procedimento": "Acompanhar antes de ir à unidade",
+   "solucao": "Consultar situação e seguir formulário de entrega quando liberado",
+   "juridico": "erro cadastral com prejuízo de direitos",
+   "base": "R"
+  },
+  {
+   "id": "S017",
+   "ficha": "E04",
+   "caso": "Carteira pronta sem agenda para entrega",
+   "diagnostico": "Entrega e identificação",
+   "falta": "dispensa local",
+   "documentos": "aviso do sistema",
+   "risco": "Confundir registro com entrega deixa a carteira pendente",
+   "procedimento": "Confirmar retirada sem hora marcada com a unidade",
+   "solucao": "Consultar situação e seguir formulário de entrega quando liberado",
+   "juridico": "erro cadastral com prejuízo de direitos",
+   "base": "R"
+  },
+  {
+   "id": "S018",
+   "ficha": "E04",
+   "caso": "RNM informado como senha",
+   "diagnostico": "Entrega e identificação",
+   "falta": "identificador solicitado",
+   "documentos": "instrução da tela",
+   "risco": "Confundir registro com entrega deixa a carteira pendente",
+   "procedimento": "Usar cada identificador apenas na função indicada",
+   "solucao": "Consultar situação e seguir formulário de entrega quando liberado",
+   "juridico": "erro cadastral com prejuízo de direitos",
+   "base": "R"
+  },
+  {
+   "id": "S019",
+   "ficha": "E04",
+   "caso": "Titular pretende enviar amigo para biometria",
+   "diagnostico": "Entrega e identificação",
+   "falta": "possibilidade de comparecer",
+   "documentos": "convocação",
+   "risco": "Confundir registro com entrega deixa a carteira pendente",
+   "procedimento": "Consultar atendimento especial sem substituir titular",
+   "solucao": "Consultar situação e seguir formulário de entrega quando liberado",
+   "juridico": "erro cadastral com prejuízo de direitos",
+   "base": "R"
+  },
+  {
+   "id": "S020",
+   "ficha": "E04",
+   "caso": "Carteira pronta em cidade anterior",
+   "diagnostico": "Entrega e identificação",
+   "falta": "local de entrega",
+   "documentos": "aviso de retirada",
+   "risco": "Confundir registro com entrega deixa a carteira pendente",
+   "procedimento": "Solicitar instrução à unidade indicada antes de deslocamento",
+   "solucao": "Consultar situação e seguir formulário de entrega quando liberado",
+   "juridico": "erro cadastral com prejuízo de direitos",
+   "base": "R"
+  },
+  {
+   "id": "S021",
+   "ficha": "E05",
+   "caso": "Filha de 32 anos",
+   "diagnostico": "Parentesco direto",
+   "falta": "filiação",
+   "documentos": "registro civil",
+   "risco": "Aplicar limite de idade errado exclui familiares",
+   "procedimento": "Examinar inciso II sem exigir matrícula por idade",
+   "solucao": "Conferir vínculo e situação do chamante perante autoridade consular",
+   "juridico": "filiação contestada",
+   "base": "P art. 2º"
+  },
+  {
+   "id": "S022",
+   "ficha": "E05",
+   "caso": "Avó materna",
+   "diagnostico": "Parentesco direto",
+   "falta": "elo intermediário",
+   "documentos": "duas certidões",
+   "risco": "Aplicar limite de idade errado exclui familiares",
+   "procedimento": "Reconstruir segundo grau ascendente",
+   "solucao": "Conferir vínculo e situação do chamante perante autoridade consular",
+   "juridico": "filiação contestada",
+   "base": "P art. 2º"
+  },
+  {
+   "id": "S023",
+   "ficha": "E05",
+   "caso": "Neto adotivo",
+   "diagnostico": "Parentesco direto",
+   "falta": "efeitos da adoção",
+   "documentos": "decisão e assento",
+   "risco": "Aplicar limite de idade errado exclui familiares",
+   "procedimento": "Validar filiação antes de contar graus",
+   "solucao": "Conferir vínculo e situação do chamante perante autoridade consular",
+   "juridico": "filiação contestada",
+   "base": "P art. 2º"
+  },
+  {
+   "id": "S024",
+   "ficha": "E05",
+   "caso": "Bisavô",
+   "diagnostico": "Parentesco direto",
+   "falta": "outro fundamento",
+   "documentos": "árvore documentada",
+   "risco": "Aplicar limite de idade errado exclui familiares",
+   "procedimento": "Reconhecer que terceiro grau excede o limite",
+   "solucao": "Conferir vínculo e situação do chamante perante autoridade consular",
+   "juridico": "filiação contestada",
+   "base": "P art. 2º"
+  },
+  {
+   "id": "S025",
+   "ficha": "E05",
+   "caso": "Pai de criança brasileira",
+   "diagnostico": "Parentesco direto",
+   "falta": "nacionalidade da criança",
+   "documentos": "certidão brasileira",
+   "risco": "Aplicar limite de idade errado exclui familiares",
+   "procedimento": "Examinar inciso IV",
+   "solucao": "Conferir vínculo e situação do chamante perante autoridade consular",
+   "juridico": "filiação contestada",
+   "base": "P art. 2º"
+  },
+  {
+   "id": "S026",
+   "ficha": "E06",
+   "caso": "Irmã de 17 anos",
+   "diagnostico": "Irmãos e enteados",
+   "falta": "genitor comum",
+   "documentos": "certidões dos irmãos",
+   "risco": "Ignorar condições alternativas gera exclusão indevida",
+   "procedimento": "Verificar menoridade",
+   "solucao": "Apresentar prova da hipótese pertinente ao consulado",
+   "juridico": "idade limítrofe ou dependência controversa",
+   "base": "P art. 2º III e VIII"
+  },
+  {
+   "id": "S027",
+   "ficha": "E06",
+   "caso": "Enteado de 23 universitário",
+   "diagnostico": "Irmãos e enteados",
+   "falta": "matrícula ativa",
+   "documentos": "declaração escolar e vínculo",
+   "risco": "Ignorar condições alternativas gera exclusão indevida",
+   "procedimento": "Demonstrar estudo",
+   "solucao": "Apresentar prova da hipótese pertinente ao consulado",
+   "juridico": "idade limítrofe ou dependência controversa",
+   "base": "P art. 2º III e VIII"
+  },
+  {
+   "id": "S028",
+   "ficha": "E06",
+   "caso": "Irmão estudante de 25",
+   "diagnostico": "Irmãos e enteados",
+   "falta": "dependência real",
+   "documentos": "histórico de manutenção",
+   "risco": "Ignorar condições alternativas gera exclusão indevida",
+   "procedimento": "Não confiar apenas na matrícula",
+   "solucao": "Apresentar prova da hipótese pertinente ao consulado",
+   "juridico": "idade limítrofe ou dependência controversa",
+   "base": "P art. 2º III e VIII"
+  },
+  {
+   "id": "S029",
+   "ficha": "E06",
+   "caso": "Enteada adulta sem renda formal",
+   "diagnostico": "Irmãos e enteados",
+   "falta": "quem sustenta",
+   "documentos": "despesas pagas",
+   "risco": "Ignorar condições alternativas gera exclusão indevida",
+   "procedimento": "Documentar dependência efetiva",
+   "solucao": "Apresentar prova da hipótese pertinente ao consulado",
+   "juridico": "idade limítrofe ou dependência controversa",
+   "base": "P art. 2º III e VIII"
+  },
+  {
+   "id": "S030",
+   "ficha": "E06",
+   "caso": "Meio-irmão de 24 anos",
+   "diagnostico": "Irmãos e enteados",
+   "falta": "data de aniversário",
+   "documentos": "assentos e matrícula",
+   "risco": "Ignorar condições alternativas gera exclusão indevida",
+   "procedimento": "Confirmar avaliação da idade na tramitação",
+   "solucao": "Apresentar prova da hipótese pertinente ao consulado",
+   "juridico": "idade limítrofe ou dependência controversa",
+   "base": "P art. 2º III e VIII"
+  },
+  {
+   "id": "S031",
+   "ficha": "E07",
+   "caso": "Residente por reunião chama mãe",
+   "diagnostico": "Situação do chamante",
+   "falta": "base atual",
+   "documentos": "ato de residência",
+   "risco": "Confundir protocolo com concessão compromete o pedido",
+   "procedimento": "Identificar vedação da cadeia familiar",
+   "solucao": "Conferir impedimentos do §3º e precedência da concessão ao chamante",
+   "juridico": "fundamento migratório incerto",
+   "base": "P art. 2º §§1–3"
+  },
+  {
+   "id": "S032",
+   "ficha": "E07",
+   "caso": "Autorização provisória do marido",
+   "diagnostico": "Situação do chamante",
+   "falta": "natureza jurídica",
+   "documentos": "decisão",
+   "risco": "Confundir protocolo com concessão compromete o pedido",
+   "procedimento": "Verificar impedimento expresso",
+   "solucao": "Conferir impedimentos do §3º e precedência da concessão ao chamante",
+   "juridico": "fundamento migratório incerto",
+   "base": "P art. 2º §§1–3"
+  },
+  {
+   "id": "S033",
+   "ficha": "E07",
+   "caso": "Casal pede vistos simultâneos",
+   "diagnostico": "Situação do chamante",
+   "falta": "pedido principal",
+   "documentos": "dois protocolos",
+   "risco": "Confundir protocolo com concessão compromete o pedido",
+   "procedimento": "Vincular análises sem presumir aprovação conjunta",
+   "solucao": "Conferir impedimentos do §3º e precedência da concessão ao chamante",
+   "juridico": "fundamento migratório incerto",
+   "base": "P art. 2º §§1–3"
+  },
+  {
+   "id": "S034",
+   "ficha": "E07",
+   "caso": "Naturalizado usa CRNM antiga",
+   "diagnostico": "Situação do chamante",
+   "falta": "nacionalidade atual",
+   "documentos": "prova de naturalização",
+   "risco": "Confundir protocolo com concessão compromete o pedido",
+   "procedimento": "Atualizar identificação brasileira",
+   "solucao": "Conferir impedimentos do §3º e precedência da concessão ao chamante",
+   "juridico": "fundamento migratório incerto",
+   "base": "P art. 2º §§1–3"
+  },
+  {
+   "id": "S035",
+   "ficha": "E07",
+   "caso": "Chamante humanitário",
+   "diagnostico": "Situação do chamante",
+   "falta": "tipo de residência",
+   "documentos": "ato concessório",
+   "risco": "Confundir protocolo com concessão compromete o pedido",
+   "procedimento": "Distinguir residência concedida de solicitação pendente",
+   "solucao": "Conferir impedimentos do §3º e precedência da concessão ao chamante",
+   "juridico": "fundamento migratório incerto",
+   "base": "P art. 2º §§1–3"
+  },
+  {
+   "id": "S036",
+   "ficha": "E08",
+   "caso": "Casamento por procuração",
+   "diagnostico": "Relação conjugal",
+   "falta": "forma de celebração",
+   "documentos": "inteiro teor",
+   "risco": "Vínculo formal pode não demonstrar convivência atual",
+   "procedimento": "Aplicar restrição do art. 2º §4º ao visto conjugal",
+   "solucao": "Conferir prova do vínculo e declaração conjunta quando cabível",
+   "juridico": "separação litigiosa ou casamento por procuração",
+   "base": "P arts. 2º e 3º"
+  },
+  {
+   "id": "S037",
+   "ficha": "E08",
+   "caso": "Casamento religioso sem registro civil",
+   "diagnostico": "Relação conjugal",
+   "falta": "união estável demonstrável",
+   "documentos": "certidão religiosa",
+   "risco": "Vínculo formal pode não demonstrar convivência atual",
+   "procedimento": "Avaliar como elemento complementar do §2º",
+   "solucao": "Conferir prova do vínculo e declaração conjunta quando cabível",
+   "juridico": "separação litigiosa ou casamento por procuração",
+   "base": "P arts. 2º e 3º"
+  },
+  {
+   "id": "S038",
+   "ficha": "E08",
+   "caso": "Cônjuges separados de fato",
+   "diagnostico": "Relação conjugal",
+   "falta": "continuidade real",
+   "documentos": "relato individual",
+   "risco": "Vínculo formal pode não demonstrar convivência atual",
+   "procedimento": "Não assinar declaração incompatível",
+   "solucao": "Conferir prova do vínculo e declaração conjunta quando cabível",
+   "juridico": "separação litigiosa ou casamento por procuração",
+   "base": "P arts. 2º e 3º"
+  },
+  {
+   "id": "S039",
+   "ficha": "E08",
+   "caso": "Declaração só do marido",
+   "diagnostico": "Relação conjugal",
+   "falta": "participação da esposa",
+   "documentos": "minuta",
+   "risco": "Vínculo formal pode não demonstrar convivência atual",
+   "procedimento": "Providenciar manifestação conjunta verdadeira",
+   "solucao": "Conferir prova do vínculo e declaração conjunta quando cabível",
+   "juridico": "separação litigiosa ou casamento por procuração",
+   "base": "P arts. 2º e 3º"
+  },
+  {
+   "id": "S040",
+   "ficha": "E08",
+   "caso": "Casal do mesmo sexo",
+   "diagnostico": "Relação conjugal",
+   "falta": "prova da relação",
+   "documentos": "certidão",
+   "risco": "Vínculo formal pode não demonstrar convivência atual",
+   "procedimento": "Aplicar inciso I sem discriminação",
+   "solucao": "Conferir prova do vínculo e declaração conjunta quando cabível",
+   "juridico": "separação litigiosa ou casamento por procuração",
+   "base": "P arts. 2º e 3º"
+  },
+  {
+   "id": "S041",
+   "ficha": "E09",
+   "caso": "Conta conjunta recente",
+   "diagnostico": "União estável",
+   "falta": "titularidade",
+   "documentos": "extrato reduzido",
+   "risco": "Prova complementar isolada pode ser insuficiente",
+   "procedimento": "Confirmar ambos os titulares",
+   "solucao": "Na impossibilidade, reunir documento registral equivalente, declaração de duas pessoas e ao menos uma prova adicional prevista",
+   "juridico": "impossibilidade de formar conjunto probatório",
+   "base": "P art. 3º §§1–2"
+  },
+  {
+   "id": "S042",
+   "ficha": "E09",
+   "caso": "Seguro só em nome do parceiro",
+   "diagnostico": "União estável",
+   "falta": "beneficiário",
+   "documentos": "apólice",
+   "risco": "Prova complementar isolada pode ser insuficiente",
+   "procedimento": "Verificar designação do outro",
+   "solucao": "Na impossibilidade, reunir documento registral equivalente, declaração de duas pessoas e ao menos uma prova adicional prevista",
+   "juridico": "impossibilidade de formar conjunto probatório",
+   "base": "P art. 3º §§1–2"
+  },
+  {
+   "id": "S043",
+   "ficha": "E09",
+   "caso": "Aluguel assinado por um",
+   "diagnostico": "União estável",
+   "falta": "locatários",
+   "documentos": "contrato",
+   "risco": "Prova complementar isolada pode ser insuficiente",
+   "procedimento": "Buscar prova diversa se faltar segundo locatário",
+   "solucao": "Na impossibilidade, reunir documento registral equivalente, declaração de duas pessoas e ao menos uma prova adicional prevista",
+   "juridico": "impossibilidade de formar conjunto probatório",
+   "base": "P art. 3º §§1–2"
+  },
+  {
+   "id": "S044",
+   "ficha": "E09",
+   "caso": "Filho estrangeiro comum",
+   "diagnostico": "União estável",
+   "falta": "filiação dupla",
+   "documentos": "certidão do filho",
+   "risco": "Prova complementar isolada pode ser insuficiente",
+   "procedimento": "Examinar alínea g",
+   "solucao": "Na impossibilidade, reunir documento registral equivalente, declaração de duas pessoas e ao menos uma prova adicional prevista",
+   "juridico": "impossibilidade de formar conjunto probatório",
+   "base": "P art. 3º §§1–2"
+  },
+  {
+   "id": "S045",
+   "ficha": "E09",
+   "caso": "Só uma testemunha",
+   "diagnostico": "União estável",
+   "falta": "segunda pessoa idônea",
+   "documentos": "declaração",
+   "risco": "Prova complementar isolada pode ser insuficiente",
+   "procedimento": "Completar prova testemunhal sem simular fatos",
+   "solucao": "Na impossibilidade, reunir documento registral equivalente, declaração de duas pessoas e ao menos uma prova adicional prevista",
+   "juridico": "impossibilidade de formar conjunto probatório",
+   "base": "P art. 3º §§1–2"
+  },
+  {
+   "id": "S046",
+   "ficha": "E10",
+   "caso": "Passaporte vencido",
+   "diagnostico": "Identidade e formulário",
+   "falta": "renovação possível",
+   "documentos": "passaporte anterior",
+   "risco": "Divergências podem impedir vinculação",
+   "procedimento": "Obter documento válido antes do pedido",
+   "solucao": "Solicitar instrução ao emissor ou consulado antes de alterar dados já enviados",
+   "juridico": "identidade disputada ou suspeita de fraude",
+   "base": "P art. 3º I e IV"
+  },
+  {
+   "id": "S047",
+   "ficha": "E10",
+   "caso": "Passaporte perdido",
+   "diagnostico": "Identidade e formulário",
+   "falta": "número vinculado",
+   "documentos": "recibo anterior",
+   "risco": "Divergências podem impedir vinculação",
+   "procedimento": "Consultar emissor sobre substituição",
+   "solucao": "Solicitar instrução ao emissor ou consulado antes de alterar dados já enviados",
+   "juridico": "identidade disputada ou suspeita de fraude",
+   "base": "P art. 3º I e IV"
+  },
+  {
+   "id": "S048",
+   "ficha": "E10",
+   "caso": "Passaporte renovado após protocolo",
+   "diagnostico": "Identidade e formulário",
+   "falta": "fase atual",
+   "documentos": "ambas as páginas biográficas",
+   "risco": "Divergências podem impedir vinculação",
+   "procedimento": "Pedir atualização vinculada ao protocolo",
+   "solucao": "Solicitar instrução ao emissor ou consulado antes de alterar dados já enviados",
+   "juridico": "identidade disputada ou suspeita de fraude",
+   "base": "P art. 3º I e IV"
+  },
+  {
+   "id": "S049",
+   "ficha": "E10",
+   "caso": "Nome composto truncado",
+   "diagnostico": "Identidade e formulário",
+   "falta": "limite real do campo",
+   "documentos": "formulário e passaporte",
+   "risco": "Divergências podem impedir vinculação",
+   "procedimento": "Evitar abreviação arbitrária",
+   "solucao": "Solicitar instrução ao emissor ou consulado antes de alterar dados já enviados",
+   "juridico": "identidade disputada ou suspeita de fraude",
+   "base": "P art. 3º I e IV"
+  },
+  {
+   "id": "S050",
+   "ficha": "E10",
+   "caso": "Nascimento com dia invertido",
+   "diagnostico": "Identidade e formulário",
+   "falta": "formato da data",
+   "documentos": "assento e passaporte",
+   "risco": "Divergências podem impedir vinculação",
+   "procedimento": "Distinguir erro de leitura de erro registral",
+   "solucao": "Solicitar instrução ao emissor ou consulado antes de alterar dados já enviados",
+   "juridico": "identidade disputada ou suspeita de fraude",
+   "base": "P art. 3º I e IV"
+  },
+  {
+   "id": "S051",
+   "ficha": "E11",
+   "caso": "Sobrenome mudou no casamento",
+   "diagnostico": "Cadeia de identificação",
+   "falta": "nome anterior",
+   "documentos": "certidão de casamento",
+   "risco": "Provas desconexas ocultam parentesco",
+   "procedimento": "Ligar os dois nomes",
+   "solucao": "Buscar prova hábil do vínculo e identidade do chamante sem editar originais",
+   "juridico": "necessidade de retificação judicial",
+   "base": "P art. 3º VII e X"
+  },
+  {
+   "id": "S052",
+   "ficha": "E11",
+   "caso": "Nome da mãe divergente",
+   "diagnostico": "Cadeia de identificação",
+   "falta": "registro de origem",
+   "documentos": "assentos de mãe e filho",
+   "risco": "Provas desconexas ocultam parentesco",
+   "procedimento": "Pedir conferência ao registro civil",
+   "solucao": "Buscar prova hábil do vínculo e identidade do chamante sem editar originais",
+   "juridico": "necessidade de retificação judicial",
+   "base": "P art. 3º VII e X"
+  },
+  {
+   "id": "S053",
+   "ficha": "E11",
+   "caso": "Pai omitido no assento",
+   "diagnostico": "Cadeia de identificação",
+   "falta": "reconhecimento posterior",
+   "documentos": "averbação",
+   "risco": "Provas desconexas ocultam parentesco",
+   "procedimento": "Verificar filiação formalizada",
+   "solucao": "Buscar prova hábil do vínculo e identidade do chamante sem editar originais",
+   "juridico": "necessidade de retificação judicial",
+   "base": "P art. 3º VII e X"
+  },
+  {
+   "id": "S054",
+   "ficha": "E11",
+   "caso": "Certidão ilegível no verso",
+   "diagnostico": "Cadeia de identificação",
+   "falta": "anotações omitidas",
+   "documentos": "original completo",
+   "risco": "Provas desconexas ocultam parentesco",
+   "procedimento": "Redigitalizar ambas as faces",
+   "solucao": "Buscar prova hábil do vínculo e identidade do chamante sem editar originais",
+   "juridico": "necessidade de retificação judicial",
+   "base": "P art. 3º VII e X"
+  },
+  {
+   "id": "S055",
+   "ficha": "E11",
+   "caso": "Documento do chamado duplicado",
+   "diagnostico": "Cadeia de identificação",
+   "falta": "identidade do chamante",
+   "documentos": "índice dos anexos",
+   "risco": "Provas desconexas ocultam parentesco",
+   "procedimento": "Substituir duplicata antes de enviar",
+   "solucao": "Buscar prova hábil do vínculo e identidade do chamante sem editar originais",
+   "juridico": "necessidade de retificação judicial",
+   "base": "P art. 3º VII e X"
+  },
+  {
+   "id": "S056",
+   "ficha": "E12",
+   "caso": "Menor com um responsável",
+   "diagnostico": "Proteção de menores",
+   "falta": "consentimento exigível",
+   "documentos": "decisão parental",
+   "risco": "Confundir cuidado informal com representação expõe a criança",
+   "procedimento": "Consultar autoridade de viagem antes de embarque",
+   "solucao": "Comprovar tutela, curatela ou guarda quando invocada e verificar viagem separadamente",
+   "juridico": "conflito parental ou risco ao menor",
+   "base": "P arts. 2º IX e 3º XIII"
+  },
+  {
+   "id": "S057",
+   "ficha": "E12",
+   "caso": "Tia cuida de sobrinho brasileiro",
+   "diagnostico": "Proteção de menores",
+   "falta": "guarda formal",
+   "documentos": "termo existente",
+   "risco": "Confundir cuidado informal com representação expõe a criança",
+   "procedimento": "Não inferir guarda pela convivência",
+   "solucao": "Comprovar tutela, curatela ou guarda quando invocada e verificar viagem separadamente",
+   "juridico": "conflito parental ou risco ao menor",
+   "base": "P arts. 2º IX e 3º XIII"
+  },
+  {
+   "id": "S058",
+   "ficha": "E12",
+   "caso": "Guardião de menor haitiano",
+   "diagnostico": "Proteção de menores",
+   "falta": "nacionalidade do tutelado",
+   "documentos": "identidade infantil",
+   "risco": "Confundir cuidado informal com representação expõe a criança",
+   "procedimento": "Não aplicar automaticamente inciso IX",
+   "solucao": "Comprovar tutela, curatela ou guarda quando invocada e verificar viagem separadamente",
+   "juridico": "conflito parental ou risco ao menor",
+   "base": "P arts. 2º IX e 3º XIII"
+  },
+  {
+   "id": "S059",
+   "ficha": "E12",
+   "caso": "Curatela de adulto brasileiro",
+   "diagnostico": "Proteção de menores",
+   "falta": "alcance da decisão",
+   "documentos": "sentença",
+   "risco": "Confundir cuidado informal com representação expõe a criança",
+   "procedimento": "Conferir poderes e vigência",
+   "solucao": "Comprovar tutela, curatela ou guarda quando invocada e verificar viagem separadamente",
+   "juridico": "conflito parental ou risco ao menor",
+   "base": "P arts. 2º IX e 3º XIII"
+  },
+  {
+   "id": "S060",
+   "ficha": "E12",
+   "caso": "Guarda provisória vencida",
+   "diagnostico": "Proteção de menores",
+   "falta": "prorrogação",
+   "documentos": "última ordem",
+   "risco": "Confundir cuidado informal com representação expõe a criança",
+   "procedimento": "Buscar decisão atual",
+   "solucao": "Comprovar tutela, curatela ou guarda quando invocada e verificar viagem separadamente",
+   "juridico": "conflito parental ou risco ao menor",
+   "base": "P arts. 2º IX e 3º XIII"
+  },
+  {
+   "id": "S061",
+   "ficha": "E13",
+   "caso": "Chamante refugiado teme contato estatal",
+   "diagnostico": "Antecedentes para visto",
+   "falta": "risco concreto",
+   "documentos": "decisão de reconhecimento",
+   "risco": "Dispensa presumida deixa lacuna ou expõe refugiado",
+   "procedimento": "Evitar exposição e solicitar avaliação protegida",
+   "solucao": "Submeter equivalência ao consulado. Para chamante refugiado reconhecido e risco aceito pelo consulado, verificar declaração de ausência em qualquer país nos últimos cinco anos",
+   "juridico": "ameaça ou histórico criminal",
+   "base": "P arts. 3º VI e 11"
+  },
+  {
+   "id": "S062",
+   "ficha": "E13",
+   "caso": "Chamante apenas solicitou refúgio",
+   "diagnostico": "Antecedentes para visto",
+   "falta": "reconhecimento concluído",
+   "documentos": "protocolo de refúgio",
+   "risco": "Dispensa presumida deixa lacuna ou expõe refugiado",
+   "procedimento": "Não presumir exceção do art. 11",
+   "solucao": "Submeter equivalência ao consulado. Para chamante refugiado reconhecido e risco aceito pelo consulado, verificar declaração de ausência em qualquer país nos últimos cinco anos",
+   "juridico": "ameaça ou histórico criminal",
+   "base": "P arts. 3º VI e 11"
+  },
+  {
+   "id": "S063",
+   "ficha": "E13",
+   "caso": "Certificado municipal oferecido",
+   "diagnostico": "Antecedentes para visto",
+   "falta": "equivalência aceita",
+   "documentos": "modelo do certificado",
+   "risco": "Dispensa presumida deixa lacuna ou expõe refugiado",
+   "procedimento": "Consultar autoridade antes de pagar",
+   "solucao": "Submeter equivalência ao consulado. Para chamante refugiado reconhecido e risco aceito pelo consulado, verificar declaração de ausência em qualquer país nos últimos cinco anos",
+   "juridico": "ameaça ou histórico criminal",
+   "base": "P arts. 3º VI e 11"
+  },
+  {
+   "id": "S064",
+   "ficha": "E13",
+   "caso": "Atestado só do país de trânsito",
+   "diagnostico": "Antecedentes para visto",
+   "falta": "país de origem",
+   "documentos": "itinerário",
+   "risco": "Dispensa presumida deixa lacuna ou expõe refugiado",
+   "procedimento": "Verificar documento do país de origem",
+   "solucao": "Submeter equivalência ao consulado. Para chamante refugiado reconhecido e risco aceito pelo consulado, verificar declaração de ausência em qualquer país nos últimos cinco anos",
+   "juridico": "ameaça ou histórico criminal",
+   "base": "P arts. 3º VI e 11"
+  },
+  {
+   "id": "S065",
+   "ficha": "E13",
+   "caso": "Declaração limitada ao Haiti",
+   "diagnostico": "Antecedentes para visto",
+   "falta": "outros países",
+   "documentos": "minuta sem assinatura",
+   "risco": "Dispensa presumida deixa lacuna ou expõe refugiado",
+   "procedimento": "Conferir abrangência mundial se substituição autorizada",
+   "solucao": "Submeter equivalência ao consulado. Para chamante refugiado reconhecido e risco aceito pelo consulado, verificar declaração de ausência em qualquer país nos últimos cinco anos",
+   "juridico": "ameaça ou histórico criminal",
+   "base": "P arts. 3º VI e 11"
+  },
+  {
+   "id": "S066",
+   "ficha": "E14",
+   "caso": "Residência alternada em dois países",
+   "diagnostico": "Antecedentes para residência",
+   "falta": "períodos",
+   "documentos": "cronologia residencial",
+   "risco": "Omissão de país compromete declaração",
+   "procedimento": "Cobrir ambos os locais",
+   "solucao": "Conferir certidões ou equivalentes dos locais de residência e declaração separada perante PF",
+   "juridico": "condenação ou dúvida sobre declaração verdadeira",
+   "base": "P art. 7º VI–VII"
+  },
+  {
+   "id": "S067",
+   "ficha": "E14",
+   "caso": "Escala aérea tratada como residência",
+   "diagnostico": "Antecedentes para residência",
+   "falta": "domicílio efetivo",
+   "documentos": "itinerário",
+   "risco": "Omissão de país compromete declaração",
+   "procedimento": "Separar trânsito de moradia",
+   "solucao": "Conferir certidões ou equivalentes dos locais de residência e declaração separada perante PF",
+   "juridico": "condenação ou dúvida sobre declaração verdadeira",
+   "base": "P art. 7º VI–VII"
+  },
+  {
+   "id": "S068",
+   "ficha": "E14",
+   "caso": "Certidão sem declaração",
+   "diagnostico": "Antecedentes para residência",
+   "falta": "declaração assinada",
+   "documentos": "índice",
+   "risco": "Omissão de país compromete declaração",
+   "procedimento": "Completar declaração se verdadeira",
+   "solucao": "Conferir certidões ou equivalentes dos locais de residência e declaração separada perante PF",
+   "juridico": "condenação ou dúvida sobre declaração verdadeira",
+   "base": "P art. 7º VI–VII"
+  },
+  {
+   "id": "S069",
+   "ficha": "E14",
+   "caso": "Mudança recente para Brasil",
+   "diagnostico": "Antecedentes para residência",
+   "falta": "residência anterior",
+   "documentos": "endereços anteriores",
+   "risco": "Omissão de país compromete declaração",
+   "procedimento": "Incluir histórico anterior à chegada",
+   "solucao": "Conferir certidões ou equivalentes dos locais de residência e declaração separada perante PF",
+   "juridico": "condenação ou dúvida sobre declaração verdadeira",
+   "base": "P art. 7º VI–VII"
+  },
+  {
+   "id": "S070",
+   "ficha": "E14",
+   "caso": "Registro criminal conhecido",
+   "diagnostico": "Antecedentes para residência",
+   "falta": "natureza da decisão",
+   "documentos": "decisão judicial",
+   "risco": "Omissão de país compromete declaração",
+   "procedimento": "Suspender assinatura e obter orientação jurídica",
+   "solucao": "Conferir certidões ou equivalentes dos locais de residência e declaração separada perante PF",
+   "juridico": "condenação ou dúvida sobre declaração verdadeira",
+   "base": "P art. 7º VI–VII"
+  },
+  {
+   "id": "S071",
+   "ficha": "E15",
+   "caso": "Visitante casada no Brasil",
+   "diagnostico": "Residência no Brasil",
+   "falta": "local atual",
+   "documentos": "entrada e casamento",
+   "risco": "Confundir pedido interno e visto muda as provas",
+   "procedimento": "Examinar pedido interno pelo art. 5º",
+   "solucao": "Consultar PF sobre autorização familiar em território brasileiro",
+   "juridico": "permanência vencida ou decisão negativa",
+   "base": "P arts. 5–7"
+  },
+  {
+   "id": "S072",
+   "ficha": "E15",
+   "caso": "Chamado ainda no Haiti",
+   "diagnostico": "Residência no Brasil",
+   "falta": "local do beneficiário",
+   "documentos": "viagem prevista",
+   "risco": "Confundir pedido interno e visto muda as provas",
+   "procedimento": "Direcionar consulta de visto ao consulado",
+   "solucao": "Consultar PF sobre autorização familiar em território brasileiro",
+   "juridico": "permanência vencida ou decisão negativa",
+   "base": "P arts. 5–7"
+  },
+  {
+   "id": "S073",
+   "ficha": "E15",
+   "caso": "Identidade sem filiação",
+   "diagnostico": "Residência no Brasil",
+   "falta": "assento disponível",
+   "documentos": "identidade",
+   "risco": "Confundir pedido interno e visto muda as provas",
+   "procedimento": "Examinar certidão de nascimento, casamento ou consular",
+   "solucao": "Consultar PF sobre autorização familiar em território brasileiro",
+   "juridico": "permanência vencida ou decisão negativa",
+   "base": "P arts. 5–7"
+  },
+  {
+   "id": "S074",
+   "ficha": "E15",
+   "caso": "Chamante ainda mora fora",
+   "diagnostico": "Residência no Brasil",
+   "falta": "residência efetiva",
+   "documentos": "declaração proposta",
+   "risco": "Confundir pedido interno e visto muda as provas",
+   "procedimento": "Distinguir residência futura do art. 3º da atual do art. 7º",
+   "solucao": "Consultar PF sobre autorização familiar em território brasileiro",
+   "juridico": "permanência vencida ou decisão negativa",
+   "base": "P arts. 5–7"
+  },
+  {
+   "id": "S075",
+   "ficha": "E15",
+   "caso": "Residente sem passaporte válido",
+   "diagnostico": "Residência no Brasil",
+   "falta": "identidade oficial alternativa",
+   "documentos": "carteira oficial",
+   "risco": "Confundir pedido interno e visto muda as provas",
+   "procedimento": "Conferir alternativa do art. 7º III somente no pedido interno",
+   "solucao": "Consultar PF sobre autorização familiar em território brasileiro",
+   "juridico": "permanência vencida ou decisão negativa",
+   "base": "P arts. 5–7"
+  },
+  {
+   "id": "S076",
+   "ficha": "E16",
+   "caso": "Visto emitido por seis meses",
+   "diagnostico": "Validade e dependência",
+   "falta": "data impressa",
+   "documentos": "visto",
+   "risco": "Confundir visto e residência induz permanência irregular",
+   "procedimento": "Não transformar máximo de um ano em garantia",
+   "solucao": "Conferir título efetivo e vencimento com PF ou consulado conforme etapa",
+   "juridico": "vencimento iminente sem solução",
+   "base": "P arts. 4º e 6º"
+  },
+  {
+   "id": "S077",
+   "ficha": "E16",
+   "caso": "Chamante com residência por mais três meses",
+   "diagnostico": "Validade e dependência",
+   "falta": "vencimento real",
+   "documentos": "ato do chamante",
+   "risco": "Confundir visto e residência induz permanência irregular",
+   "procedimento": "Verificar coincidência de vencimentos pelo art. 6º §2º",
+   "solucao": "Conferir título efetivo e vencimento com PF ou consulado conforme etapa",
+   "juridico": "vencimento iminente sem solução",
+   "base": "P arts. 4º e 6º"
+  },
+  {
+   "id": "S078",
+   "ficha": "E16",
+   "caso": "Pedido familiar antes da decisão principal",
+   "diagnostico": "Validade e dependência",
+   "falta": "resultado principal",
+   "documentos": "protocolos internos",
+   "risco": "Confundir visto e residência induz permanência irregular",
+   "procedimento": "Verificar condição de concessão prévia",
+   "solucao": "Conferir título efetivo e vencimento com PF ou consulado conforme etapa",
+   "juridico": "vencimento iminente sem solução",
+   "base": "P arts. 4º e 6º"
+  },
+  {
+   "id": "S079",
+   "ficha": "E16",
+   "caso": "Chamante passou a prazo indeterminado",
+   "diagnostico": "Validade e dependência",
+   "falta": "alteração formal",
+   "documentos": "novo ato",
+   "risco": "Confundir visto e residência induz permanência irregular",
+   "procedimento": "Consultar alteração do familiar sem presumir automatismo",
+   "solucao": "Conferir título efetivo e vencimento com PF ou consulado conforme etapa",
+   "juridico": "vencimento iminente sem solução",
+   "base": "P arts. 4º e 6º"
+  },
+  {
+   "id": "S080",
+   "ficha": "E16",
+   "caso": "Visto expirou antes da viagem",
+   "diagnostico": "Validade e dependência",
+   "falta": "data possível de ingresso",
+   "documentos": "itinerário e visto",
+   "risco": "Confundir visto e residência induz permanência irregular",
+   "procedimento": "Consultar consulado antes de embarcar",
+   "solucao": "Conferir título efetivo e vencimento com PF ou consulado conforme etapa",
+   "juridico": "vencimento iminente sem solução",
+   "base": "P arts. 4º e 6º"
+  },
+  {
+   "id": "S081",
+   "ficha": "E17",
+   "caso": "Vacina exigida por intermediário",
+   "diagnostico": "Instrução consular",
+   "falta": "exigência Anvisa",
+   "documentos": "instrução sanitária",
+   "risco": "Pressupor exigências fixas gera despesa",
+   "procedimento": "Validar condição do inciso II",
+   "solucao": "Solicitar confirmação consular sobre prova ou entrevista sem presumir aceitação",
+   "juridico": "coação ou recusa de prova essencial",
+   "base": "P arts. 3º e 10"
+  },
+  {
+   "id": "S082",
+   "ficha": "E17",
+   "caso": "Cobrança consular sem referência",
+   "diagnostico": "Instrução consular",
+   "falta": "aplicabilidade",
+   "documentos": "tabela vigente",
+   "risco": "Pressupor exigências fixas gera despesa",
+   "procedimento": "Verificar emolumentos antes de pagar",
+   "solucao": "Solicitar confirmação consular sobre prova ou entrevista sem presumir aceitação",
+   "juridico": "coação ou recusa de prova essencial",
+   "base": "P arts. 3º e 10"
+  },
+  {
+   "id": "S083",
+   "ficha": "E17",
+   "caso": "Transporte sem bilhete definitivo",
+   "diagnostico": "Instrução consular",
+   "falta": "prova admitida",
+   "documentos": "reserva disponível",
+   "risco": "Pressupor exigências fixas gera despesa",
+   "procedimento": "Consultar comprovação do inciso V antes de compra irreversível",
+   "solucao": "Solicitar confirmação consular sobre prova ou entrevista sem presumir aceitação",
+   "juridico": "coação ou recusa de prova essencial",
+   "base": "P arts. 3º e 10"
+  },
+  {
+   "id": "S084",
+   "ficha": "E17",
+   "caso": "Entrevista em ambiente exposto",
+   "diagnostico": "Instrução consular",
+   "falta": "privacidade disponível",
+   "documentos": "convocação",
+   "risco": "Pressupor exigências fixas gera despesa",
+   "procedimento": "Solicitar ambiente adequado",
+   "solucao": "Solicitar confirmação consular sobre prova ou entrevista sem presumir aceitação",
+   "juridico": "coação ou recusa de prova essencial",
+   "base": "P arts. 3º e 10"
+  },
+  {
+   "id": "S085",
+   "ficha": "E17",
+   "caso": "Registro destruído em desastre",
+   "diagnostico": "Instrução consular",
+   "falta": "prova substitutiva",
+   "documentos": "evidência do dano",
+   "risco": "Pressupor exigências fixas gera despesa",
+   "procedimento": "Propor outras formas de comprovar vínculo",
+   "solucao": "Solicitar confirmação consular sobre prova ou entrevista sem presumir aceitação",
+   "juridico": "coação ou recusa de prova essencial",
+   "base": "P arts. 3º e 10"
+  },
+  {
+   "id": "S086",
+   "ficha": "E18",
+   "caso": "Primeiro pedido pela 38 em dezembro de 2026",
+   "diagnostico": "Transição da Portaria 38",
+   "falta": "protocolo anterior",
+   "documentos": "histórico",
+   "risco": "Prorrogação da 55 pode ser confundida com reabertura",
+   "procedimento": "Excluir reabertura e investigar regime geral",
+   "solucao": "Conferir despacho individual com órgão emissor. A 67 não autoriza novos pedidos pela 38",
+   "juridico": "indeferimento ou perda de prazo",
+   "base": "T arts. 1–2"
+  },
+  {
+   "id": "S087",
+   "ficha": "E18",
+   "caso": "Processo antigo pendente",
+   "diagnostico": "Transição da Portaria 38",
+   "falta": "última movimentação",
+   "documentos": "recibo antigo",
+   "risco": "Prorrogação da 55 pode ser confundida com reabertura",
+   "procedimento": "Consultar andamento sem duplicar",
+   "solucao": "Conferir despacho individual com órgão emissor. A 67 não autoriza novos pedidos pela 38",
+   "juridico": "indeferimento ou perda de prazo",
+   "base": "T arts. 1–2"
+  },
+  {
+   "id": "S088",
+   "ficha": "E18",
+   "caso": "Aprovado sem visto emitido",
+   "diagnostico": "Transição da Portaria 38",
+   "falta": "alcance do deferimento",
+   "documentos": "despacho integral",
+   "risco": "Prorrogação da 55 pode ser confundida com reabertura",
+   "procedimento": "Confirmar corte de 2024 e deferimento da 38 sem visto. Conferir residência no Haiti e requisitos de ambos pelo art. 2º da 55 com MRE",
+   "solucao": "Conferir despacho individual com órgão emissor. A 67 não autoriza novos pedidos pela 38",
+   "juridico": "indeferimento ou perda de prazo",
+   "base": "T arts. 1–2"
+  },
+  {
+   "id": "S089",
+   "ficha": "E18",
+   "caso": "Pedido indeferido ontem",
+   "diagnostico": "Transição da Portaria 38",
+   "falta": "data de ciência",
+   "documentos": "decisão e notificação",
+   "risco": "Prorrogação da 55 pode ser confundida com reabertura",
+   "procedimento": "Identificar órgão e fundamento. Fraude documental na 55 impede novo pedido. Examinar imediatamente prazo e via com advogado",
+   "solucao": "Conferir despacho individual com órgão emissor. A 67 não autoriza novos pedidos pela 38",
+   "juridico": "indeferimento ou perda de prazo",
+   "base": "T arts. 1–2"
+  },
+  {
+   "id": "S090",
+   "ficha": "E18",
+   "caso": "Atendimento previsto para janeiro de 2027",
+   "diagnostico": "Transição da Portaria 38",
+   "falta": "nova norma publicada",
+   "documentos": "ato posterior",
+   "risco": "Prorrogação da 55 pode ser confundida com reabertura",
+   "procedimento": "Revalidar vigência antes de aplicar a 55",
+   "solucao": "Conferir despacho individual com órgão emissor. A 67 não autoriza novos pedidos pela 38",
+   "juridico": "indeferimento ou perda de prazo",
+   "base": "T arts. 1–2"
+  },
+  {
+   "id": "S091",
+   "ficha": "E19",
+   "caso": "E-mail antigo desativado",
+   "diagnostico": "Comunicação e prova",
+   "falta": "órgão que cadastrou",
+   "documentos": "recibo anonimizado",
+   "risco": "Contato desatualizado pode impedir ciência",
+   "procedimento": "Para SCI da 55 consultar dim.haiti@itamaraty.gov.br conforme FAQ. Em outro sistema pedir procedimento próprio",
+   "solucao": "Confirmar canal com órgão responsável. As fontes não definem recuperação de acesso para estes casos",
+   "juridico": "perda de prazo ou exposição de dados",
+   "base": "T art. 1º e P art. 10"
+  },
+  {
+   "id": "S092",
+   "ficha": "E19",
+   "caso": "Link pessoal encaminhado a terceiro",
+   "diagnostico": "Exposição de link",
+   "falta": "acesso indevido",
+   "documentos": "registro do incidente",
+   "risco": "Uso indevido do convite",
+   "procedimento": "Cessar exposição e consultar MRE sem presumir reemissão",
+   "solucao": "Confirmar canal com órgão responsável. As fontes não definem recuperação de acesso para estes casos",
+   "juridico": "perda de prazo ou exposição de dados",
+   "base": "T art. 1º e P art. 10"
+  },
+  {
+   "id": "S093",
+   "ficha": "E19",
+   "caso": "Mensagem pede senha",
+   "diagnostico": "Possível phishing",
+   "falta": "autenticidade",
+   "documentos": "cabeçalho reduzido",
+   "risco": "Roubo de credenciais",
+   "procedimento": "Não responder e confirmar por via independente",
+   "solucao": "Confirmar canal com órgão responsável. As fontes não definem recuperação de acesso para estes casos",
+   "juridico": "perda de prazo ou exposição de dados",
+   "base": "T art. 1º e P art. 10"
+  },
+  {
+   "id": "S094",
+   "ficha": "E19",
+   "caso": "Dois protocolos em mensagens distintas",
+   "diagnostico": "Comunicação e prova",
+   "falta": "titular de cada um",
+   "documentos": "recibos",
+   "risco": "Contato desatualizado pode impedir ciência",
+   "procedimento": "Conciliar referências antes de responder",
+   "solucao": "Confirmar canal com órgão responsável. As fontes não definem recuperação de acesso para estes casos",
+   "juridico": "perda de prazo ou exposição de dados",
+   "base": "T art. 1º e P art. 10"
+  },
+  {
+   "id": "S095",
+   "ficha": "E19",
+   "caso": "Anexo recusado sem motivo",
+   "diagnostico": "Comunicação e prova",
+   "falta": "mensagem exata",
+   "documentos": "captura redigida",
+   "risco": "Contato desatualizado pode impedir ciência",
+   "procedimento": "Conferir formato publicado sem inventar limite",
+   "solucao": "Confirmar canal com órgão responsável. As fontes não definem recuperação de acesso para estes casos",
+   "juridico": "perda de prazo ou exposição de dados",
+   "base": "T art. 1º e P art. 10"
+  },
+  {
+   "id": "S096",
+   "ficha": "E20",
+   "caso": "Cliente desconhece visto necessário",
+   "diagnostico": "Finalidade da viagem",
+   "falta": "intenção de residir",
+   "documentos": "plano de viagem",
+   "risco": "Escolher categoria por conveniência pode produzir declaração inexata",
+   "procedimento": "Separar visita breve de mudança familiar",
+   "solucao": "Confirmar enquadramento com autoridade competente antes de escolher formulário",
+   "juridico": "finalidades conflitantes ou trabalho sem título confirmado",
+   "base": "P arts. 2º, 5º e 9º"
+  },
+  {
+   "id": "S097",
+   "ficha": "E20",
+   "caso": "Turista pretende começar emprego",
+   "diagnostico": "Finalidade da viagem",
+   "falta": "autorização laboral",
+   "documentos": "proposta",
+   "risco": "Escolher categoria por conveniência pode produzir declaração inexata",
+   "procedimento": "Verificar via laboral sem extrapolar art. 9º",
+   "solucao": "Confirmar enquadramento com autoridade competente antes de escolher formulário",
+   "juridico": "finalidades conflitantes ou trabalho sem título confirmado",
+   "base": "P arts. 2º, 5º e 9º"
+  },
+  {
+   "id": "S098",
+   "ficha": "E20",
+   "caso": "Residente familiar recebeu oferta",
+   "diagnostico": "Finalidade da viagem",
+   "falta": "residência concedida",
+   "documentos": "ato e proposta",
+   "risco": "Escolher categoria por conveniência pode produzir declaração inexata",
+   "procedimento": "Confirmar direito a atividade remunerada conforme legislação",
+   "solucao": "Confirmar enquadramento com autoridade competente antes de escolher formulário",
+   "juridico": "finalidades conflitantes ou trabalho sem título confirmado",
+   "base": "P arts. 2º, 5º e 9º"
+  },
+  {
+   "id": "S099",
+   "ficha": "E20",
+   "caso": "Primo depende de remessas",
+   "diagnostico": "Finalidade da viagem",
+   "falta": "outro vínculo elegível",
+   "documentos": "árvore familiar",
+   "risco": "Escolher categoria por conveniência pode produzir declaração inexata",
+   "procedimento": "Não criar categoria geral de primo dependente",
+   "solucao": "Confirmar enquadramento com autoridade competente antes de escolher formulário",
+   "juridico": "finalidades conflitantes ou trabalho sem título confirmado",
+   "base": "P arts. 2º, 5º e 9º"
+  },
+  {
+   "id": "S100",
+   "ficha": "E20",
+   "caso": "Estudante quer acompanhar tia",
+   "diagnostico": "Finalidade da viagem",
+   "falta": "objetivo predominante",
+   "documentos": "admissão escolar",
+   "risco": "Escolher categoria por conveniência pode produzir declaração inexata",
+   "procedimento": "Investigar via de estudo sem pressupor reunião por tia",
+   "solucao": "Confirmar enquadramento com autoridade competente antes de escolher formulário",
+   "juridico": "finalidades conflitantes ou trabalho sem título confirmado",
+   "base": "P arts. 2º, 5º e 9º"
+  }
+ ],
+ "status": {
+  "senha": "Referência localizada",
+  "cpf": "Referência localizada",
+  "gov": "Referência localizada",
+  "ins": "Referência localizada",
+  "agenda": "Acesso a confirmar",
+  "pf": "Referência localizada",
+  "res": "Acesso a confirmar",
+  "rn": "Acesso a confirmar",
+  "casal": "Acesso a confirmar",
+  "consulta": "Referência localizada",
+  "modelos": "Referência localizada",
+  "guia": "Referência localizada",
+  "casa": "Acesso a confirmar",
+  "penal": "Referência localizada",
+  "visto": "Referência localizada",
+  "faqpf": "Referência localizada",
+  "cad": "Referência localizada",
+  "rec": "Referência localizada",
+  "ec": "Referência localizada",
+  "sci": "Acesso a confirmar",
+  "mw": "Acesso a confirmar",
+  "dpu": "Referência localizada",
+  "emba": "Acesso a confirmar",
+  "manual": "Referência localizada",
+  "ato": "Referência localizada",
+  "iom": "Acesso a confirmar",
+  "acnur": "Referência localizada",
+  "noticia": "Referência localizada",
+  "faq": "Acesso a confirmar",
+  "sis": "Referência localizada",
+  "acom": "Acesso a confirmar",
+  "pol": "Acesso a confirmar",
+  "die": "Referência localizada",
+  "kids": "Referência localizada",
+  "arq": "Acesso a confirmar",
+  "mae": "Acesso a confirmar",
+  "legal": "Acesso a confirmar",
+  "p59": "Referência localizada",
+  "form": "Referência localizada",
+  "p55": "Referência localizada",
+  "sei": "Referência localizada",
+  "p12": "Referência localizada",
+  "p38": "Referência localizada",
+  "p67": "Referência localizada",
+  "mail": "Contato do FAQ",
+  "loginpf": "Acesso a confirmar"
+ }
+}

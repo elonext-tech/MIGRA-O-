@@ -1,0 +1,28 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ for width in (390,1280):
+  t=b.new_page(viewport={'width':width,'height':870})
+  t.set_default_timeout(2000)
+  err=[];t.on('pageerror',lambda e:err.append(str(e)))
+  t.goto('http://127.0.0.1:8741/index.html')
+  def check():
+   assert not err,err
+   assert t.evaluate('document.body.scrollWidth<=innerWidth'),t.url
+  for i in range(5):
+   t.select_option('#mode',index=i)
+   if i in (0,2,3):
+    t.select_option('#profile',index=2);t.select_option('#age',index=1)
+    for j in range(9):
+     t.select_option('#kin',index=j);check()
+   t.check('#c0');assert t.locator('progress').evaluate('e=>e.value')==1
+   t.click('#clear');check()
+  for page,n in [('links',51),('documentos',52),('problemas',12),('casos',100),('normas',6)]:
+   t.click('nav a[href="#'+page+'"]');t.wait_for_timeout(90);check()
+   assert t.locator('#out '+('a' if page in ['links','normas'] else 'details')).count()==n,page
+  for term in ['RNM','paspò','cpf','senha','guarda']:
+   t.fill('#q',term);check();assert t.locator('#out h2').count()
+  t.goto('http://127.0.0.1:8741/links/index.html');t.wait_for_timeout(180);assert t.url.endswith('#links')
+  print(width,'ok')
+ b.close()

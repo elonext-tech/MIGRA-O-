@@ -1,0 +1,110 @@
+{
+  "BR01": [
+    "Separe identificação oficial com foto. Se faltarem naturalidade, filiação ou data de nascimento, reúna certidão de nascimento ou casamento ou documento estrangeiro equivalente.",
+    "Confira se já possui CPF|Na página da Receita, identifique o canal correspondente à nacionalidade e à residência, inclusive no exterior|Preencha a inscrição com os dados do documento e siga eventual orientação de atendimento complementar|Guarde o comprovante de inscrição.",
+    "Passaporte sem filiação pode deixar a identificação incompleta. Apresente o documento complementar à Receita sem inventar nomes. Se já possui CPF, procure atualização cadastral.",
+    "https://www.gov.br/pt-br/servicos/inscrever-no-cpf"
+  ],
+  "BR02": [
+    "Identifique o fundamento do registro e a data inicial do prazo. Para visto temporário, conte 90 dias do ingresso. Para residência deferida no Brasil, em regra, 30 dias da publicação do deferimento.",
+    "Selecione o registro correspondente ao visto ou à autorização já concedida|Preencha o formulário eletrônico da PF e reúna a documentação da modalidade|Agende na unidade que atende seu domicílio|Compareça para identificação e biometria e conserve o protocolo para acompanhar o RNM.",
+    "Pedir registro sem decisão de residência ou visto que o permita confunde etapas. Verifique primeiro o fundamento migratório. Se a agenda falhar com tradução automática, retorne ao endereço original da PF.",
+    "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+  ],
+  "BR03": [
+    "Para a primeira carteira, guarde os dados do protocolo do registro e da unidade de atendimento. Confira a incidência da taxa de emissão, código STN 140120, antes de pagar.",
+    "Conclua o registro na PF|Abra Consultar status da carteira|Aguarde a indicação expressa de que a carteira foi confeccionada e está pronta para retirada|Preencha o formulário de entrega disponibilizado e agende se a unidade exigir|Retire na unidade indicada.",
+    "A mensagem de ausência de agenda na etapa de entrega pode indicar que a unidade dispensa marcação. Confira a unidade e as instruções de retirada antes de tentar um novo registro.",
+    "https://www.gov.br/pt-br/servicos/registrar-se-como-estrangeiro-no-brasil"
+  ],
+  "BR04": [
+    "Para brasileiro atendido no Brasil, confira a lista individual de documentos originais da PF, inclusive a situação do passaporte anterior e as autorizações aplicáveis ao menor. Escolha um posto ao qual possa retornar.",
+    "Preencha o formulário e salve o protocolo|Pague a taxa gerada e aguarde compensação|Agende o atendimento presencial|Apresente os originais e faça a coleta biométrica|Consulte o andamento e retire no mesmo posto conforme a orientação recebida.",
+    "Deixar o passaporte pronto sem retirada por 90 dias corridos leva a cancelamento e perda da taxa. Verifique com o posto se a entrega exige agendamento e acompanhe a disponibilidade.",
+    "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+  ],
+  "BR05": [
+    "Confira o nome completo e os demais dados de identificação com o cadastro do CPF. Verifique se o destinatário exige também certidões estaduais, pois a cobertura do SINIC é limitada.",
+    "Abra o serviço de antecedentes da PF|Preencha os dados do titular e solicite a emissão|Permita a abertura da janela do documento|Salve a certidão e confira se os 90 dias de validade cobrem a data de apresentação.",
+    "Falha de emissão pode decorrer de homônimo ou divergência cadastral e não comprova antecedente. Confira o CPF e procure a PF para identificação presencial. Para erro técnico persistente, contate suporte.sinic@pf.gov.br.",
+    "https://www.gov.br/pt-br/servicos/emitir-certidao-de-antecedentes-criminais"
+  ],
+  "BR06": [
+    "Tenha o CPF do trabalhador e acesso pessoal à conta autenticada GOV.BR. Separe a carteira física antiga se precisar conferir anotações anteriores ao modelo digital.",
+    "Escolha o aplicativo oficial Carteira de Trabalho Digital ou o acesso web indicado pelo MTE|Autentique-se com a conta do titular|Confira os dados pessoais e os contratos de interesse|Se houver dificuldade, use a etapa Obter atendimento na página do serviço.",
+    "Um vínculo antigo ausente na tela merece conferência com a carteira física. Preserve as anotações anteriores e peça orientação pelo formulário do MTE antes de solicitar via física excepcional.",
+    "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho"
+  ],
+  "BR07": [
+    "Levante o país de nascimento e até cinco grafias documentadas do nome pesquisado. Para naturalização recente, o MJSP recomenda esperar uma semana após a publicação do deferimento.",
+    "Entre no serviço de certidão com a conta GOV.BR do solicitante|Aceite os termos e a política de privacidade|Informe os dados da pessoa pesquisada, própria ou terceira, e as variantes|Baixe o resultado positivo ou as negativas emitidas por variante.",
+    "Uma negativa com grafia incompleta pode omitir um registro. Confira as variantes e solicite análise complementar ao MJSP se a pesquisa continuar negativa apesar de indícios de naturalização.",
+    "https://www.gov.br/pt-br/servicos/obter-certidao-positiva-de-naturalizacao"
+  ],
+  "BR08": [
+    "Para obter outra via de nascimento já registrado, reúna nome no assento, data e município de nascimento, filiação e, se disponíveis, matrícula ou livro, folha e termo. Pergunte ao destinatário se precisa de resumo ou inteiro teor.",
+    "Localize o cartório do assento ou peça a uma serventia a certidão eletrônica pelo Serp, conforme as regras do CNJ|Indique o tipo de certidão e confirme eventuais emolumentos ou gratuidade|Receba a via autenticada e confira filiação, naturalidade, data de nascimento e data do registro|Preserve o arquivo eletrônico com o recurso de verificação de autenticidade.",
+    "A data do assento pode ser posterior ao nascimento. Use a data do nascimento no campo correspondente. Se a certidão divergir do registro, peça conferência ao cartório. A gratuidade da primeira via não se estende automaticamente às demais.",
+    "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+  ],
+  "BR09": [
+    "Para casamento civil já registrado, reúna os nomes usados antes e depois do casamento, data, município e, se disponível, matrícula. Verifique se o pedido exige averbação de divórcio ou outra alteração posterior.",
+    "Identifique o assento no Registro Civil|Solicite certidão em resumo ou inteiro teor conforme a finalidade e as regras de acesso|Para emissão eletrônica de outra serventia, consulte o atendimento pelo Serp|Confira os nomes, as alterações registradas e o mecanismo de autenticação da via recebida.",
+    "Uma certidão antiga pode omitir alteração posterior. Peça via atualizada e, se o fato ainda não estiver averbado, consulte o cartório sobre o título necessário para averbação. A segunda via apenas reproduz o registro existente.",
+    "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+  ],
+  "BR10": [
+    "Identifique quem efetivamente reside no endereço, o endereço completo e o órgão destinatário. Caso o interessado seja representado, confira se a procuração lhe dá poderes para essa declaração.",
+    "Verifique se o órgão exige modelo próprio|Se admitir texto livre, identifique o interessado e indique o endereço de residência|Declare expressamente a responsabilidade pela veracidade das informações sob as penas da lei|Date e obtenha a assinatura do interessado ou de procurador com poderes suficientes.",
+    "Um texto que apenas lista o endereço omite a responsabilidade expressa exigida pelo art. 3º da Lei 7.115/1983. Corrija e colha nova assinatura. A presunção legal não vale como prova em processo penal.",
+    "https://www.planalto.gov.br/ccivil_03/leis/l7115.htm"
+  ],
+  "BR11": [
+    "Verifique o enquadramento do dependente na orientação financeira da PF. Separe a prova do vínculo e, conforme o caso, de estudo, guarda, tutela ou incapacidade de prover o próprio sustento. Identifique quem paga as despesas.",
+    "Identifique dependente e responsável na declaração|Descreva a relação e o apoio efetivamente prestado|Date e assine a declaração|Anexe comprovante dos meios de subsistência do responsável, como demonstrativo de vencimentos ou prova de aposentadoria|Confira se o processo exige outros documentos.",
+    "A declaração isolada deixa sem prova os meios de quem sustenta o dependente. Junte o comprovante do responsável. Para estudante, documente a condição e confira a regra do ano em que completa 24 anos. Essa orientação financeira não define por si só o direito à reunião familiar.",
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+  ],
+  "BR12": [
+    "Confira se o processo pede a declaração de meios de vida lícitos e suficientes da PF ou compromisso de terceiro. Identifique o declarante, as pessoas efetivamente mantidas e a origem dos recursos.",
+    "Na orientação da PF, abra o modelo do item 14|Confira se o declarante pode afirmar que dispõe de meios lícitos e suficientes para si e sua família no Brasil|Preencha o modelo conforme a situação real e assine sob as penas da lei|Apresente com as provas complementares que a autoridade solicitar.",
+    "A promessa de um terceiro custear despesas não comprova automaticamente os meios próprios do declarante. Se houver dependência legal, confira a alternativa do item 13 e anexe a prova do responsável. A página não confirma modelo universal de patrocínio consular.",
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+  ],
+  "BR13": [
+    "Identifique a fonte atual de renda e o período a demonstrar. A orientação da PF admite diferentes provas e não fixa nessa página um número universal de contracheques nem renda mínima para toda modalidade.",
+    "Se empregado, solicite ao RH demonstrativo de vencimentos ou reúna contrato vigente ou CTPS com vínculo atual|Se prestador, obtenha o contrato de serviços, ou reúna o registro de MEI quando aplicável|Se aposentado, obtenha comprovante de recebimento|Confira titular, datas e coerência com a declaração anual de imposto de renda, se utilizada.",
+    "Contrato encerrado não demonstra emprego atual. Substitua-o por prova da atividade vigente ou documente outra fonte aceita, como investimentos ou bens suficientes. A PF pode solicitar documentação adicional mesmo após a entrega de um comprovante.",
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
+  ],
+  "BR14": [
+    "Verifique se existe atestado emitido por autoridade competente do país de origem ou comprovante de união estável emitido por juízo competente no Brasil ou autoridade no exterior. Identifique a grafia de ambos nos registros.",
+    "Apresente uma das provas principais se disponível|Na impossibilidade, obtenha certidão ou documento similar do registro civil nacional ou equivalente estrangeiro|Nessa via alternativa, junte declaração de duas pessoas que confirmem a união sob as penas da lei, usando a referência da PF|Acrescente pelo menos uma prova complementar, como conta conjunta, contrato de locação em ambos os nomes ou seguro de vida em que um parceiro seja beneficiário do outro.",
+    "Duas testemunhas sozinhas deixam a via alternativa incompleta. Confira os três componentes cumulativos, inclusive o documento do registro civil e a prova adicional. Se o aluguel estiver só em um nome, procure outra prova admitida pela PF.",
+    "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-comprovar-o-vinculo-de"
+  ],
+  "BR15": [
+    "Para o imigrante que já reside no Brasil, verifique se o objetivo é obter autorização, renovar carteira temporária ou registrar decisão já concedida. Para reunião familiar, identifique o vínculo e a situação do chamante antes de selecionar a modalidade.",
+    "Na etapa de documentação da PF, abra a lista correspondente ao fundamento do pedido|Reúna as provas exigidas e confira taxas e eventuais isenções|Preencha o formulário da modalidade e agende o atendimento|Compareça à PF com a documentação|Acompanhe a decisão, o registro e a disponibilidade da CRNM para retirada.",
+    "Quem já tem visto temporário ou autorização concedida deve procurar Registrar-se como estrangeiro. Para extravio sem mudança de dados ou validade, procure a segunda via da CRNM. Esta página não confirma emissão de visto no Haiti.",
+    "https://www.gov.br/pt-br/servicos/obter-autorizacao-de-residencia-e-carteira-de-registro-migratorio"
+  ],
+  "BR16": [
+    "Descreva o ato exato que o representante deverá praticar e confirme com o destinatário se admite representação, qual forma exige e se pede reconhecimento de firma. Reúna os dados de identificação de quem concede e de quem recebe os poderes.",
+    "Verifique a forma legal do ato, conforme art. 657 do Código Civil|Se couber instrumento particular, indique lugar, data, qualificação das partes, objetivo e extensão dos poderes|Especifique o órgão e os atos autorizados e colha a assinatura do outorgante|Providencie reconhecimento de firma se exigido pelo destinatário ou procure tabelionato quando for necessário instrumento público.",
+    "Poderes gerais cobrem apenas administração ordinária. Para atos que a excedam, como alienar ou transigir, obtenha poderes especiais e expressos conforme art. 661. A procuração não dispensa comparecimento pessoal exigido pelo serviço.",
+    "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  ],
+  "BR17": [
+    "Defina o período exato de residência no exterior que precisa comprovar. Como referência, a Embaixada em Manama orienta reunir identificação com foto e originais em ordem cronológica, como contratos de aluguel, contracheques e contas de serviços. A oferta e as regras de Porto Príncipe não foram confirmadas.",
+    "Pergunte ao destinatário qual período precisa constar|Consulte o posto brasileiro da jurisdição onde residiu para confirmar disponibilidade, documentos aceitos, canal, agendamento e custo|Organize as provas por data e identifique intervalos sem cobertura|Se o serviço estiver disponível, siga as instruções locais e confira o período atestado.",
+    "Uma conta recente não demonstra todo o tempo de residência. Complete os intervalos com comprovantes admitidos pelo posto. Se precisar apenas do endereço atual, consulte a possibilidade de declaração de endereço. Não aplique ao Haiti a tabela ou o procedimento de Manama.",
+    "https://www.gov.br/mre/pt-br/embaixada-manama/setor-consular/servicos/atestados-e-declaracoes/atestado-de-residencia"
+  ],
+  "BR18": [
+    "Tenha o CPF e acesso pessoal ao Meu INSS. Defina se precisa comprovar períodos de vínculo, valores mensais de remuneração ou contribuições por ano civil. É necessário cadastro no CNIS.",
+    "Entre no Meu INSS pelo aplicativo ou site oficial|Em Do que você precisa?, digite CNIS|Escolha Extrato de Contribuição e siga as instruções|Selecione Relações Previdenciárias e Remunerações para demonstrar valores ou Relações Previdenciárias para consultar períodos|Salve o extrato e confira os vínculos e as competências pertinentes.",
+    "Se o extrato exibir só períodos, emita novamente a versão com remunerações. A opção Ano Civil apresenta contribuições a partir de novembro de 2019. Para consultar períodos anteriores, escolha o extrato de relações previdenciárias.",
+    "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+  ]
+}

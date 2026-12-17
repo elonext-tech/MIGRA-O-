@@ -1,0 +1,62 @@
+{
+  "mw": [
+    "Para localizar processo existente no MJSP, separe o número integral do recibo ou o nome do imigrante como cadastrado. Para pedido familiar antigo, identifique quem consta como beneficiário.",
+    "Abra Pesquisar Processo na consulta pública|No campo Nº de Processo ou Nome do Imigrante, prefira o número para evitar homônimos|Clique em Pesquisar|Se necessário, use Limpar Filtros e repita com o nome do imigrante|Confira a correspondência com o recibo antes de interpretar o andamento",
+    "Busca vazia pelo nome do chamante não prova indeferimento. Repita pelo número do processo, sem usar protocolo de visto do SCI. Para consultar com a conta vinculada, o manual do MJSP indica https://migrante.mj.gov.br/login. Nenhum resultado individual foi aberto.",
+    "https://migrante.mj.gov.br/consulta-publica"
+  ],
+  "ec": [
+    "Porto Príncipe exige agendamento online prévio para atendimento presencial, salvo emergência de cidadão brasileiro. Confira a descrição do serviço e os documentos antes de escolher. A solicitação eletrônica da 55 usa convite do SCI.",
+    "Leia as orientações locais em português ou crioulo haitiano|Sem CPF, escolha a entrada com e-mail e senha|Como referência apenas, o guia de Madri em https://ec-madri.itamaraty.gov.br/ descreve Meus serviços consulares, Novo serviço, seleção, envio de imagens quando solicitado e validação antes da oferta de horários por e-mail|Em Porto Príncipe siga a instrução de agendamento apresentada no próprio formulário e no serviço escolhido",
+    "O posto avisa que exclui pedidos incompatíveis com os documentos. Não selecione outra categoria para conseguir horário. Para legalização postal consulte o link específico na página inicial. Menus, validação, serviços disponíveis e vagas locais não verificados após login.",
+    "https://ec-portoprincipe.itamaraty.gov.br/"
+  ],
+  "sci": [
+    "SCI da Portaria 55/2025. Separe o convite individual do beneficiário, o documento de viagem válido e a fotografia. A página pública do SCI não substitui o convite.",
+    "Abra o link pessoal e intransferível recebido pelo próprio beneficiário|Confira nome, nascimento e número do documento contra a página biográfica|Anexe os arquivos conforme a questão 5 do FAQ e revise antes de transmitir|Acompanhe a caixa de entrada usada para o convite",
+    "Link de outro familiar ou página genérica aberta por engano. Interrompa o preenchimento e localize o convite individual. Se faltar, consulte dim.haiti@itamaraty.gov.br. Campos privados não verificados.",
+    "https://portaldeimigracao.mj.gov.br/images/portarias/2025/Perguntas_Frequentes.pdf#page=1"
+  ],
+  "acom": [
+    "Consulta da emissão do visto no SCI após a solicitação. Mantenha à mão o recibo consular e o passaporte para conferência. Os campos obrigatórios da consulta dinâmica não foram confirmados.",
+    "Abra no SCI a rota Consultar situação indicada pelo FAQ, https://formulario-mre.serpro.gov.br/sci/pages/web/ui/#/consultar-situacao|Use os identificadores solicitados na tela do próprio requerente|Confira a situação e procure na caixa do convite o PDF do visto com QR Code quando emitido",
+    "O deferimento no MigranteWeb não comprova emissão consular. Se o resultado não aparecer, confira a referência do SCI e consulte dim.haiti@itamaraty.gov.br antes de repetir o pedido.",
+    "https://portaldeimigracao.mj.gov.br/images/portarias/2025/Perguntas_Frequentes.pdf#page=2"
+  ],
+  "manual": [
+    "Manual técnico do MigranteWeb 2.0, área de imigração laboral do MJSP. Para exigência em processo existente, identifique o login que iniciou o pedido, o número e o teor da notificação. Não transponha GRU, resoluções laborais ou abertura de pedido para a reunião familiar da 38.",
+    "Consulte Informações técnicas para o MigranteWeb e Consulta ao processo e Andamentos processuais|Para cumprir exigência, use o mesmo login que iniciou o processo|Prepare os anexos em PDF de até 10 MB, com nomes curtos e sem caracteres especiais, como passaporte.pdf|Confira os dados antes de gravar. Após a numeração e o estado Em Trâmite, o manual informa que a edição fica bloqueada e segue a análise|Acompanhe pelo login federal ou pela consulta pública",
+    "Erro ao gravar. Confira formato, tamanho, nome do arquivo e caracteres especiais nas abas. Preserve a grafia oficial e consulte o suporte se houver incompatibilidade. O guia histórico Como cumprir exigência menciona certificado, mas o manual 2.0 dispensa certificação digital obrigatória. Menus privados atuais não verificados.",
+    "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/migranteweb-1/manual"
+  ],
+  "cad": [
+    "Primeiro acesso por e-mail ao e-Consular de Porto Príncipe. Use uma caixa pessoal acessível ao interessado. A página pública local traz o título Nova conta.",
+    "Na opção sem CPF, abra o cadastro de nova conta|Confira o título Nova conta e preencha E-mail|Revise o endereço e selecione Enviar|Consulte a caixa indicada e siga as instruções recebidas sem compartilhar códigos",
+    "Se aparecer Definir nova senha em vez de Nova conta, confira se abriu a rota com ?new=1. O guia de Madri distingue senha inicial e senha pessoal. Essa sequência, o prazo de validade e os campos posteriores não foram confirmados no Haiti.",
+    "https://ec-portoprincipe.itamaraty.gov.br/renew-pass?new=1"
+  ],
+  "rec": [
+    "Recuperação da senha do e-Consular de Porto Príncipe para conta por e-mail. Confira se ainda controla a caixa usada no cadastro. A tela pública local é Definir nova senha.",
+    "Abra a recuperação sem o parâmetro de nova conta|Informe o endereço de e-mail cadastrado para gerar nova senha|Siga as instruções apresentadas e confira também a pasta de spam|Retorne à entrada por e-mail do mesmo posto",
+    "Sem acesso à caixa antiga, peça orientação ao posto antes de criar conta duplicada. A página não confirma troca de endereço, prazo de entrega ou recuperação por telefone. Para a Portaria 55, a atualização do e-mail do SCI tem canal próprio.",
+    "https://ec-portoprincipe.itamaraty.gov.br/renew-pass"
+  ],
+  "sei": [
+    "Guia de usuário externo do MJSP na área de cooperação internacional. Verifique se a comunicação do órgão indica SEI e se já há número de processo. O guia geral não autoriza iniciar pedido pela Portaria 38.",
+    "Escolha a orientação para usuário novo ou para acesso de usuário cadastrado|Para processo existente, consulte o roteiro de peticionar ou juntar documentos a processo em andamento|Confira o número com a comunicação recebida e siga o manual de acesso externo|Use o item de ajuda se o acesso falhar",
+    "Processo existente confundido com processo novo. Volte ao roteiro de juntada. Se faltar permissão, consulte a unidade responsável. Cadastro externo não comprova acesso aos autos.",
+    "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/cooperacao-internacional/peticionamento-eletronico-por-usuario-externo/passo-a-passo"
+  ],
+  "faq": [
+    "FAQ MJSP de 2025, questões 1 a 7. Confirme autorização prévia deferida pela Portaria 38/2023 e ausência de visto emitido pela Embaixada em Porto Príncipe. A 55 disciplina entrega eletrônica desses casos.",
+    "Confira a foto de 413 × 531 até 6000 × 6000 pixels e no máximo 3 MB|Prepare o passaporte preferencialmente em JPEG ou em PDF, sem dimensão mínima indicada|Confira o limite agregado de 10 MB e a legibilidade de cada arquivo|Compare os dados com o passaporte que será conferido pela autoridade consular",
+    "Se houver erro documental notificado, responda ao próprio e-mail da exigência com as correções pedidas. Limites do FAQ histórico, sem confirmação na tela atual. Não aplicar a outros serviços.",
+    "https://portaldeimigracao.mj.gov.br/images/portarias/2025/Perguntas_Frequentes.pdf#page=1"
+  ],
+  "mail": [
+    "Mudança do e-mail de contato do caso eletrônico da 55. Confirme que o beneficiário controla a nova caixa. O FAQ, questão 4, não traz modelo obrigatório, lista de anexos ou prazo de resposta.",
+    "Confira o endereço no FAQ oficial|Encaminhe a informação do novo e-mail a dim.haiti@itamaraty.gov.br|Guarde o envio e aguarde orientação sobre a vinculação ao processo antes de presumir a alteração",
+    "Redefinir a senha do e-Consular não comprova alteração no SCI. Não encaminhe senha, código ou link individual. Para exigência de documentos, use a mensagem que a originou.",
+    "https://portaldeimigracao.mj.gov.br/images/portarias/2025/Perguntas_Frequentes.pdf#page=1"
+  ]
+}
