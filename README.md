@@ -6,7 +6,7 @@ Edite estrutura.html e dados.json. Rode python build.py. Somente para reimportar
 Teste com python run.py (Python 3.12.14, Playwright 1.62.0, Chromium local 156 em /usr/bin/chromium, porta local 8741). Sem publicação ou conexão remota.
 
 ## Edição guiada • 17/12/2026
-O menu Como fazer dá acesso a 103 guias, cada um com preparo, etapas marcáveis, correção e fontes. A entrada anterior Links diretos tem 51 opções, incluindo caminhos diferentes para o mesmo órgão. A seção Conferir arquivos funciona localmente com o navegador. Não mede dpi, não lê o texto e não certifica conformidade. O modo temporário zera as marcações ao mudar perfil ou recarregar. Antes de outro atendimento recarregue.
+O menu Como fazer dá acesso a 105 guias, cada um com preparo, etapas marcáveis, correção e fontes. A entrada anterior Links diretos tem 53 opções, incluindo caminhos diferentes para o mesmo órgão. A seção Conferir arquivos funciona localmente com o navegador. Não mede dpi, não lê o texto e não certifica conformidade. O modo temporário zera as marcações ao mudar perfil ou recarregar. Antes de outro atendimento recarregue.
 
 Conteúdo adicional em haiti.json, brasil.json, portais.json e servicos.txt. Estes arquivos usam a sequência preparo, etapas separadas por barra vertical, erro e solução, fonte (nos serviços a fonte é resolvida pela chave). guia.js implementa a navegação detalhada e a checagem local. O build.py combina os arquivos. O JSON dados.json sozinho representa a edição de base. Teste completo com python run.py. Servidor de teste local e temporário. Biblioteca de pesquisa pública sem login, Playwright, Chromium, Python e Git local. Sem plugins externos novos ou pagamento. Consulte META.md para o protocolo de evolução.
 
@@ -19,3 +19,11 @@ Baixe o ZIP pelo menu Code no GitHub e extraia. Abra index.html com JavaScript h
 - Leia [os critérios de revisão](META.md) antes de editar. Confira a vigência da Portaria 55 antes de orientar qualquer requerente.
 
 Repositório público. Não anexe documentos pessoais, credenciais, protocolos individuais, fotos ou links de convite em commits, issues ou solicitações de alteração. Contas e formulários oficiais permanecem nos sites de cada órgão.
+
+## Atualização de triagem e interface
+
+- Referência visual [EloNext AI-LABS](https://elonext-tech.github.io/AI-LABS/). Tokens de tema, botões e superfícies em design.css. Modo escuro grafite e alternativa clara. Marca EloNext conforme o portal de referência.
+- triagem.js centraliza as condições antes de abrir a pasta. A falta de respostas, o conflito de idade e os impedimentos previstos interrompem a geração. O bloqueio de preparação é preventivo e não constitui decisão oficial. O prazo da 55 é confrontado com a data UTC do dispositivo. Revalidar a legislação manualmente.
+- busca.js combina termos de diferentes campos e sinônimos. A pesquisa é feita somente na base instalada. Nenhuma senha do Haiti Connect. Links oficiais podem pedir autenticação. A base inclui referências de consulta, listas antigas e serviços sem disponibilidade local confirmada.
+- validar.js incorpora PDF.js 6.5.438 da Mozilla, distribuição npm pdfjs-dist. Abre e renderiza até 30 páginas e alerta para baixa variação de pixels. Arquivos acima de 25 MB ficam fora da análise estrutural. Páginas brancas, contraste e assinatura de arquivo são indicadores sujeitos a erros. DPI, autenticidade e comparação de dados continuam manuais. O navegador precisa permitir módulos locais blob. Sem upload. Não abra arquivos de origem desconhecida.
+- Manrope Latin variável de @fontsource-variable/manrope 5.3.2. Distribuições incorporadas e licenças em vendor. Verificar hashes em vendor/SHA256SUMS. Dependências dos testes em requirements-test.txt. Testes de regressão em regressao.py. As verificações internas não validam o funcionamento de todos os destinos externos.

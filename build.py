@@ -1,9 +1,12 @@
 from pathlib import Path as P
-import json
+import json,base64
 def read(f):return json.loads(P(f+'.json').read_text())
 data=read('dados')
 urls=data['urls']
 urls.update(registro=['Documentos para registrar o visto','https://www.gov.br/pf/pt-br/assuntos/imigracao/registrar-se-como-estrangeiro-no-brasil/registro-de-imigrante-detentor-de-visto/'],trad=['Tradução e legalização • PF','https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/e-necessaria-a-legalizacao-e'],unidade=['Localizar unidade da PF','https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem'],gru=['GRU • conferir isenção primeiro','https://servicos.pf.gov.br/gru2/gru?nac=1&rec=9'],sci55=['SCI • instruções do convite 55',urls['faq'][1]])
+urls['contamw']=['Entrar no MigranteWeb','https://migrante.mj.gov.br/login']
+urls['externo']=['SEI do MJSP • usuário externo','https://sei.mj.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0']
+for key in ['contamw','externo']:data['status'][key]='Autenticação do órgão'
 fichas=read('haiti')|read('brasil')|read('portais')
 for row in P('servicos.txt').read_text().splitlines():
  k,*v=row.split(';')
@@ -13,7 +16,12 @@ assert set(fichas)==set(urls)|{r[0] for r in data['docs']}
 for k,v in fichas.items():
  assert len(v)==4 and all(isinstance(s,str) and s.strip() for s in v) and v[3].startswith('https://'),(k,v)
 data['guias']=fichas
-P('index.html').write_text(P('estrutura.html').read_text().replace('__GUIA__',P('guia.js').read_text()).replace('__DATA__',json.dumps(data,ensure_ascii=False).replace('</','<\\/')))
+page=P('estrutura.html').read_text()
+for tag,file in [('GUIA','guia.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
+ page=page.replace('__'+tag+'__',P(file).read_text())
+for tag,file in [('CORE','pdf.min.mjs'),('WORKER','pdf.worker.min.mjs'),('FONT','manrope.woff2')]:
+ page=page.replace('__'+tag+'__',base64.b64encode(P('vendor',file).read_bytes()).decode())
+P('index.html').write_text(page.replace('__DATA__',json.dumps(data,ensure_ascii=False).replace('</','<\\/')))
 for key in ['roteiro','links','documentos','problemas','casos','normas','guias','conferir']:
  p=P(key);p.mkdir(exist_ok=True)
  (p/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../index.html#{key}"><a href="../index.html#{key}">Abrir {key}</a>')

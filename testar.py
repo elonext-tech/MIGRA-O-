@@ -16,9 +16,13 @@ with sync_playwright() as w:
     t.select_option('#profile',index=2);t.select_option('#age',index=1)
     for j in range(9):
      t.select_option('#kin',index=j);check()
+    t.select_option('#kin',index=2)
+    t.select_option('#parent',index=1)
+    if i==2:
+     for item in ['origin','old','grant','invite']:t.select_option('#'+item,index=1)
    t.check('#c0');assert t.locator('progress').evaluate('e=>e.value')==1
    t.click('#clear');check()
-  for page,n in [('links',51),('documentos',52),('problemas',12),('casos',100),('normas',6)]:
+  for page,n in [('links',53),('documentos',52),('problemas',12),('casos',100),('normas',6)]:
    t.click('nav a[href="#'+page+'"]');t.wait_for_timeout(90);check()
    assert t.locator('#out '+('a' if page in ['links','normas'] else 'details')).count()==n,page
   for term in ['RNM','paspò','cpf','senha','guarda']:

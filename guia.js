@@ -1,6 +1,6 @@
 const guides=data.guias,registry=Object.fromEntries(docs.map(d=>[d[0],d]))
 const done=new Set(), docName=id=>urls[id]?.[0]||registry[id][1]
-const shortcuts={ec:'cad rec emba visto sci55',mw:'manual sei p38 p67',manual:'mw p38',sci55:'faq mail acom p55 p59 p67',sci:'visto emba',loginpf:'guia form registro agenda consulta',pf:'registro loginpf agenda',res:'loginpf casa casal penal',registro:'loginpf trad unidade',die:'HT-006 HT-016 HT-033 HT-031',kids:'HT-003 HT-011 HT-009',arq:'HT-005 HT-007 HT-027',pol:'HT-013 HT-034',mae:'legal trad',faq:'sci55 mail acom',cad:'ec rec'}
+const shortcuts={ec:'cad rec emba visto sci55',mw:'contamw manual sei externo p38 p67',contamw:'mw manual',externo:'sei mw',sei:'externo mw',manual:'mw p38',sci55:'faq mail acom p55 p59 p67',sci:'visto emba',loginpf:'guia form registro agenda consulta',pf:'registro loginpf agenda',res:'loginpf casa casal penal',registro:'loginpf trad unidade',die:'HT-006 HT-016 HT-033 HT-031',kids:'HT-003 HT-011 HT-009',arq:'HT-005 HT-007 HT-027',pol:'HT-013 HT-034',mae:'legal trad',faq:'sci55 mail acom',cad:'ec rec'}
 const gotoGuide=id=>'<button class="how" data-open="'+id+'">'+esc(docName(id))+'　›</button>'
 const more=s=>'<div class="links">'+ids(s).map(gotoGuide).join('')+'</div>'
 const guided=(key,t)=>'<button class="how" data-open="'+key+'">'+esc(t)+'</button>'
@@ -22,7 +22,7 @@ function showGuide(id){
  iom:'Lista histórica. Não efetue nenhum pagamento com base nesta ficha.'}
  const src=[...new Set([url,...(d?.[6]||[]),...(id==='manual'?['https://portaldeimigracao.mj.gov.br/images/manuais/MANUAL_MIGRANTEWEB_Ver._2.pdf#page=25']:[]),...(id==='ec'?['https://ec-madri.itamaraty.gov.br/','https://ec-portoprincipe.itamaraty.gov.br/']:[])])]
  let info=notes[id]||d?.[7]||data.status[id]||'Referência pública'
- out.innerHTML='<div class="row"><button id="return">← Voltar</button><button id="print">Imprimir ficha</button></div><section class="guide"><span class="num">GUIA DE EXECUÇÃO　 /　 '+esc(id.toUpperCase())+'</span><h2>'+esc(title)+'</h2>'+(d?'<p>'+esc(d[2]+' · '+d[3])+'</p><b>'+esc(d[4])+'</b>':'')+'<div class="note">'+esc(info)+' • 17/12/2026</div><h3>Antes de começar</h3><p>'+esc(prep)+'</p>'+(d?'<details><summary>Contexto e requisitos registrados</summary><p>'+esc(d[5])+'</p></details>':'')+'<div class="row"><h3>Checklist de execução</h3><span class="pill" id="score"></span></div><progress id="measure" max="'+list.length+'"></progress>'+list.map((s,i)=>'<label class="task"><input type="checkbox" data-item="'+id+'-'+i+'"><span><b>'+(i+1)+'. </b>'+esc(s)+'</span></label>').join('')+'<div class="note"><b>Erro a evitar e como corrigir</b><br>'+esc(error)+'</div><div class="links">'+(urls[id]?anchor(id==='sci55'?'Ler instruções oficiais':urls[id][0],urls[id][1],'primary'):'')+(id==='manual'?anchor('Acesso à conta vinculada','https://migrante.mj.gov.br/login'):'')+src.map((u,i)=>anchor((i+1)+' · '+esc(new URL(u).hostname),u)).join('')+'</div><small>Fontes de orientação podem não emitir o documento. Confirme o atendimento antes de pagar ou se deslocar. Marcações temporárias.</small></section>'+(shortcuts[id]?'<h3>Guias relacionados</h3>'+more(shortcuts[id]):'')+(['manual','faq','sci55','loginpf','guia'].includes(id)?'<p><a href="#conferir">Conferir arquivos neste dispositivo →</a></p>':'')
+ out.innerHTML='<div class="row"><button id="return">← Voltar</button><button id="print">Imprimir ficha</button></div><section class="guide"><span class="num">GUIA DE EXECUÇÃO　 /　 '+esc(id.toUpperCase())+'</span><h2>'+esc(title)+'</h2>'+(d?'<p>'+esc(d[2]+' · '+d[3])+'</p><b>'+esc(d[4])+'</b>':'')+'<div class="note">'+esc(info)+' • 17/12/2026</div><h3>Antes de começar</h3><p>'+linked(prep)+'</p>'+(d?'<details><summary>Contexto e requisitos registrados</summary><p>'+linked(d[5])+'</p></details>':'')+'<div class="row"><h3>Checklist de execução</h3><span class="pill" id="score"></span></div><progress id="measure" max="'+list.length+'"></progress>'+list.map((s,i)=>'<label class="task"><input type="checkbox" data-item="'+id+'-'+i+'"><span><b>'+(i+1)+'. </b>'+linked(s)+'</span></label>').join('')+'<div class="note"><b>Erro a evitar e como corrigir</b><br>'+linked(error)+'</div><div class="links">'+(urls[id]?anchor(id==='sci55'?'Ler instruções oficiais':urls[id][0],urls[id][1],'primary'):'')+(id==='manual'||id==='mw'?anchor('Acesso à conta vinculada','https://migrante.mj.gov.br/login'):'')+src.map((u,i)=>anchor((i+1)+' · '+esc(new URL(u).hostname),u)).join('')+'</div><small>Fontes de orientação podem não emitir o documento. Confirme o atendimento antes de pagar ou se deslocar. Marcações temporárias.</small></section>'+(shortcuts[id]?'<h3>Guias relacionados</h3>'+more(shortcuts[id]):'')+(['manual','faq','sci55','loginpf','guia'].includes(id)?'<p><a href="#conferir">Conferir arquivos neste dispositivo →</a></p>':'')
  const tasks=[...out.querySelectorAll('[data-item]')]
  function update(){let n=tasks.filter(t=>t.checked).length;el('measure').value=n;el('score').textContent=n+' / '+tasks.length}
  tasks.forEach(t=>{t.checked=done.has(t.dataset.item);t.onchange=()=>{done[t.checked?'add':'delete'](t.dataset.item);update()}});update()
@@ -30,39 +30,10 @@ function showGuide(id){
  el('return').onclick=()=>{if(history.state?.guide)history.back();else location.hash='guias'}
 }
 out.addEventListener('click',e=>{let b=e.target.closest('[data-open]');if(!b)return
- history.replaceState({...history.state,search:q.value,y:scrollY},'')
+ history.replaceState({...history.state,y:scrollY},'')
  history.pushState({guide:true},'','#guia-'+b.dataset.open);q.value='';draw();el('tabs').scrollIntoView()})
-function files(){
- out.innerHTML='<section class="guide"><h2>Conferir arquivos</h2><p>Conferência local opcional. Nenhum arquivo é transmitido ou guardado. Use apenas em dispositivo de confiança. A análise não verifica assinatura, resolução em dpi, autenticidade ou aceitação pelo órgão.</p><select id="kind" aria-label="Sistema"><option>SCI • Portaria 55</option><option>SISMIGRA • identificação</option><option>MigranteWeb • orientação do manual</option></select><div id="inputs"></div><div id="result" role="status"></div><button id="empty">Limpar arquivos</button></section>'
- let counter=0
- function reset(){
- counter++;el('result').innerHTML=''
- el('inputs').innerHTML=(el('kind').selectedIndex?['Identificação ou anexo PDF']:['Foto','Passaporte • JPEG ou PDF','Outros anexos aplicáveis']).map((s,i)=>'<label class="task">'+s+'<input type="file" '+(i===2?'multiple':'')+'></label>').join('')
- }
- el('kind').onchange=el('empty').onclick=reset;reset()
- el('inputs').onchange=async()=>{
- let run=++counter,mode=el('kind').selectedIndex,total=0,alerts=[]
- for(const [i,input] of [...el('inputs').children].entries()){
- let fs=input.querySelector('input').files
- if(!fs.length&&i!==2)alerts.push('Falta selecionar '+input.textContent+'.')
- for(let f of fs){
- total+=f.size
- if(!f.size)alerts.push('Arquivo vazio.')
- let sig=Array.from(new Uint8Array(await f.slice(0,5).arrayBuffer())).join(',')
- let pdf=sig==='37,80,68,70,45',jpeg=sig.startsWith('255,216,255,')
- if(mode&&!pdf)alerts.push('O anexo precisa ser PDF.')
- if(mode===1)alerts.push('Confira manualmente 300 a 500 dpi no digitalizador.')
- if(mode===2&&f.size>1e7)alerts.push('Acima de 10 MB. Confira o limite da tela.')
- if(mode===2&&/[^a-z0-9_.-]/i.test(f.name))alerts.push('Prefira nome curto, sem caracteres especiais.')
- if(!mode&&i===1&&!pdf&&!jpeg)alerts.push('Passaporte fora dos formatos JPEG e PDF.')
- if(!mode&&!i){if(f.size>3e6)alerts.push('Foto acima de 3 MB.')
- else try{let im=await createImageBitmap(f);if(im.width<413||im.height<531||im.width>6000||im.height>6000)alerts.push('Foto fora da faixa de 413 × 531 a 6000 × 6000 px.');im.close()}catch{alerts.push('Não foi possível ler as dimensões da foto.')}}
- }}
- if(!mode&&total>1e7)alerts.push('Conjunto acima de 10 MB.')
- if(run===counter)el('result').innerHTML='<div class="note">'+(total/1e6).toFixed(2)+' MB • '+(alerts.join(' ')||'Nenhum alerta nos itens medidos. Confira visualmente os originais e a tela oficial.')+'</div>'
- }
-}
-function kit(){
+__VALIDAR__
+function kit(evidence=[]){
  let rows=[]
  const add=(id,label,ref='')=>rows.push([id,label,ref])
  if(mode===1){
@@ -89,7 +60,7 @@ function kit(){
  add('Declaração',mode===0?'Residência atual ou futura no Brasil':'Residência atual no Brasil',mode===0?'p12':'casa')
  add('Vínculo',proofs[k],['HT-007','HT-019','HT-005','HT-005','HT-006','HT-005','HT-006','HT-011','p12'][k])
  if(k<2)add('Casal','Declaração conjunta de continuidade da união e convivência. Modelo PF apenas para a via compatível',mode===0?'p12':'casal')
- if(k===4||k===5)add('Se necessário','Comprovação de estudo ou dependência segundo a hipótese','HT-020')
+
  if(minor)add('Menor','Verificar representação, autorização aplicável, situação dos dois responsáveis e eventual decisão de guarda','HT-011')
  if(!mode){
  add('Entrada','Comprovante de transporte aceito pelo posto','p12')
@@ -100,5 +71,6 @@ function kit(){
  add('Declaração','Ausência de antecedentes em qualquer país nos cinco anos anteriores, se verdadeira','penal')
  add('Conferência PF','Verificar fotos 3×4, tradução, legalização e taxas ou isenção conforme lista atual','trad')
  }}
+ rows.push(...evidence)
  return '<details><summary>Conferir a pasta • '+rows.length+' verificações</summary><p>Triagem para a rota escolhida. Confirme elegibilidade e exceções primeiro. Marque os itens condicionais depois de verificar se se aplicam.</p>'+rows.map(([a,b,c],i)=>'<div class="task"><input type="checkbox" data-pack="'+i+'" id="pack'+i+'"><span><label for="pack'+i+'"><b>'+a+'</b> · '+b+'</label><br>'+gotoGuide(c)+'</span></div>').join('')+'</details>'
 }

@@ -7,14 +7,14 @@ with sync_playwright() as w:
  err=[];t.on('pageerror',lambda e:err.append(str(e)))
  t.goto('http://127.0.0.1:8741/index.html#guias')
  keys=t.evaluate('Object.keys(guides)')
- assert len(keys)==103
+ assert len(keys)==105
  for k in keys:
   t.evaluate("k=>{history.replaceState({},'', '#guia-'+k);draw()}",k)
   assert t.evaluate("document.body.scrollWidth<=innerWidth && document.querySelectorAll('[data-item]').length>0 && document.querySelectorAll('.guide a').length>0"),k
   t.evaluate("document.querySelector('[data-item]').click()")
   assert t.locator('#measure').evaluate('e=>e.value')==1,k
  t.goto('http://127.0.0.1:8741/index.html#roteiro')
- t.check('#c0');t.locator('[data-open="mw"]').first.click()
+ t.select_option('#profile',index=1);t.select_option('#kin',index=2);t.check('#c0');t.locator('[data-open="mw"]').first.click()
  t.click('#return');t.wait_for_selector('#c0');assert t.is_checked('#c0')
  t.click('nav a[href="#conferir"]')
  t.locator('input[type=file]').nth(0).set_input_files({'name':'teste.png','mimeType':'image/png','buffer':b'x'*3100000})
@@ -23,5 +23,5 @@ with sync_playwright() as w:
  t.locator('input[type=file]').first.set_input_files({'name':'falso.pdf','mimeType':'application/pdf','buffer':b'not a pdf'})
  t.wait_for_selector('#result .note');assert 'precisa ser PDF' in t.inner_text('#result')
  assert not err,err
- print('103 guias, navegação e anexos ok')
+ print('105 guias, navegação e anexos ok')
  b.close()
