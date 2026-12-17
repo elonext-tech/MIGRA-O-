@@ -17,7 +17,7 @@ button.how{font-size:13px;line-height:1.35;text-align:left;padding:9px 12px;back
 <script type="application/octet-stream" id="pdf-core">__CORE__</script><script type="application/octet-stream" id="pdf-worker">__WORKER__</script><script>
 const data=__DATA__;
 const {urls,docs,cases}=data, el=id=>document.getElementById(id),out=el('out'),q=el('q')
-const pages={roteiro:'Meu roteiro',guias:'Como fazer',conferir:'Conferir arquivos',links:'Serviços diretos',documentos:'Documentos',problemas:'Dificuldades',casos:'100 simulações',normas:'Normas'}
+const pages={roteiro:'Meu roteiro',vitem:'VITEM XI',guias:'Como fazer',conferir:'Conferir arquivos',links:'Serviços diretos',documentos:'Documentos',problemas:'Dificuldades',casos:'100 simulações',normas:'Normas'}
 const routes=['Novo pedido no Haiti','Pedido antigo da 38','Aprovado sem visto • 55','Já no Brasil • residência','Cheguei com visto temporário']
 const kin=['Casamento','União estável','Filho ou filha','Pai ou mãe','Irmão ou irmã','Enteado ou enteada','Avós ou netos','Tutela, guarda ou curatela','Outro vínculo']
 let mode=0,k=0,minor=0,profile=0,checks=new Set()
@@ -101,6 +101,7 @@ function draw(){
  el('tabs').innerHTML=Object.entries(pages).map(([i,t])=>'<a class="'+(!query&&page===i?'active':'')+'" href="#'+i+'">'+t+'</a>').join('')
  document.body.classList.toggle('searching',Boolean(query))
  if(query)return searchAll(query)
+ if(page==='vitem')return xiView()
  if(!query&&location.hash.startsWith('#guia-')&&Object.hasOwn(guides,location.hash.slice(6)))return showGuide(location.hash.slice(6))
  if(!query&&page==='links')return station()
  if(!query&&page==='guias'){out.innerHTML=intro();return}
@@ -117,6 +118,7 @@ function draw(){
  if(query||page==='casos')section('Exercícios fictícios • triagem',cases.filter(r=>has(Object.values(r))).map(r=>entry(r.id+' · '+r.caso,[r.procedimento,r.solucao,'Conferir '+r.documentos,'Risco — '+r.risco,'Encaminhar se houver '+r.juridico].join('. '),'p12 faqpf dpu')).join(''))
  out.innerHTML=html.includes('<h2>')?html:'<p>Nenhum resultado. Tente CPF, passaporte ou casamento.</p>'
 }
+__VITEM__
 __GUIA__
 el('theme').onclick=()=>{const light=document.documentElement.classList.toggle('light');el('theme').textContent=light?'☾　Escuro':'☼　Claro'}
 q.oninput=draw;document.querySelectorAll('.actions a,.brand').forEach(a=>a.addEventListener('click',()=>{q.value='';if(location.hash===a.hash){draw();el('tabs').scrollIntoView()}}));window.onhashchange=()=>{q.value=history.state?.search||'';draw();if(history.state?.y!==undefined)scrollTo(0,history.state.y);else el('tabs').scrollIntoView()};el('tabs').onclick=e=>{if(e.target.hash===location.hash){q.value='';draw()}};draw()

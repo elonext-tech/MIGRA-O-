@@ -41,3 +41,4 @@ input[type=file]{width:100%}
 @media(max-width:540px){.actions a{font-size:14px}.hero svg{height:136px}.bar select{font-size:13px}}
 .fast{padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:12px 0}.fast .links{margin-top:10px}.fast .links a,.task .links a{min-height:42px}.task .links{margin-top:8px}#filters button{font-size:13px}#filters button[aria-pressed=true]{background:var(--action);color:white}.fast .row a{font-size:14px}.result .links .links{display:contents}
 @media print{.fast,#filters{display:none}}
+#xiList{display:grid;gap:12px;margin-top:18px}#xiList input{width:20px;height:20px;vertical-align:middle;accent-color:var(--action)}#xiList article:has(:checked){border-color:var(--blue)}#xiFilter [aria-pressed=true]{background:var(--action);color:white}#xiList h3{overflow-wrap:anywhere}

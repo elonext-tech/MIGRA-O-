@@ -31,11 +31,11 @@ for k,v in fichas.items():
  assert len(v)==4 and all(isinstance(s,str) and s.strip() for s in v) and v[3].startswith('https://'),(k,v)
 data['guias']=fichas
 page=P('estrutura.html').read_text()
-for tag,file in [('GUIA','guia.js'),('OPERACOES','operacoes.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
+for tag,file in [('VITEM','vitem.js'),('GUIA','guia.js'),('OPERACOES','operacoes.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
  page=page.replace('__'+tag+'__',P(file).read_text())
 for tag,file in [('CORE','pdf.min.mjs'),('WORKER','pdf.worker.min.mjs'),('FONT','manrope.woff2')]:
  page=page.replace('__'+tag+'__',base64.b64encode(P('vendor',file).read_bytes()).decode())
 P('index.html').write_text(page.replace('__DATA__',json.dumps(data,ensure_ascii=False).replace('</','<\\/')))
-for key in ['roteiro','links','documentos','problemas','casos','normas','guias','conferir']:
+for key in ['vitem','roteiro','links','documentos','problemas','casos','normas','guias','conferir']:
  p=P(key);p.mkdir(exist_ok=True)
  (p/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../index.html#{key}"><a href="../index.html#{key}">Abrir {key}</a>')
