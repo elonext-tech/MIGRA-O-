@@ -12,8 +12,8 @@ button.how{font-size:13px;line-height:1.35;text-align:left;padding:9px 12px;back
 <path d="M127 109Q236 57 326 222" stroke="var(--blue)" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
 <path fill="var(--fg)" transform="translate(241 116) rotate(34)" d="M0 0l13-2-8-14h4L23-2h9q8 3 0 5h-9L9 18H5l8-15L0 2l-4 5h-2l1-7-1-6h2z"/>
 <g fill="#3265d9" stroke="#cee2ff" stroke-width="2"><circle cx="127" cy="109" r="6"/><circle cx="326" cy="222" r="6"/></g><g stroke="var(--blue)" fill="none"><path d="M34 96h58l28 12M334 224l26 15h70"/></g><g font-family="monospace" font-size="14" fill="currentColor"><text x="34" y="86">HAITI</text><text x="379" y="229">BRASIL</text></g></svg></section>
-<p id="legal">Guia independente, sem vínculo com os governos do Brasil ou do Haiti. As regras podem mudar. Confira as exigências no órgão responsável antes de pagar ou enviar documentos.</p><nav aria-label="Seções" id="tabs"></nav><div id="out"></div>
-</main>
+<p id="legal">Guia independente, sem vínculo com os governos do Brasil ou do Haiti. As regras podem mudar. Confira as exigências no órgão responsável antes de pagar ou enviar documentos.</p><a id="jumpRead" href="#read-pt-BR">Quem pode pedir e quais documentos separar ↓</a><noscript><style>header,.actions,#tabs,#jumpRead{display:none!important}</style><p><a href="#read-pt-BR">Português</a> · <a href="#read-ht">Kreyòl</a> · <a href="#read-fr">Français</a></p></noscript><nav aria-label="Seções" id="tabs"></nav><div id="out"></div>
+__READING__</main>
 <script type="application/octet-stream" id="pdf-core">__CORE__</script><script type="application/octet-stream" id="pdf-worker">__WORKER__</script><script>
 const data=__DATA__;
 const {urls,docs,cases}=data, el=id=>document.getElementById(id),out=el('out'),q=el('q')
@@ -118,6 +118,6 @@ __REVISAO__
 __GUIA__
 __PASTAS__
 el('theme').onclick=()=>{const light=document.documentElement.classList.toggle('light');el('theme').textContent=light?'☾　Escuro':'☼　Claro'}
-q.oninput=draw;document.querySelectorAll('.actions a,.brand').forEach(a=>a.addEventListener('click',()=>{q.value='';if(location.hash===a.hash){draw();el('tabs').scrollIntoView()}}));window.onhashchange=()=>{q.value=history.state?.search||'';draw();if(history.state?.y!==undefined)scrollTo(0,history.state.y);else el('tabs').scrollIntoView()};el('tabs').onclick=e=>{if(e.target.hash===location.hash){q.value='';draw()}};draw()
+q.oninput=draw;document.querySelectorAll('.actions a,.brand').forEach(a=>a.addEventListener('click',()=>{q.value='';if(location.hash===a.hash){draw();el('tabs').scrollIntoView()}}));window.onhashchange=()=>{if(location.hash.startsWith('#read-'))return;q.value=history.state?.search||'';draw();if(history.state?.y!==undefined)scrollTo(0,history.state.y);else el('tabs').scrollIntoView()};el('tabs').onclick=e=>{if(e.target.hash===location.hash){q.value='';draw()}};draw()
 __IDIOMAS__
 </script></html>

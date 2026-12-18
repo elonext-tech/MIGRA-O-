@@ -69,3 +69,11 @@ header:has(#q:focus)+#qHint{display:block}
 @media(max-width:950px){.brand span{display:none}}
 @media(max-width:810px){header input[type=search]{width:100%;order:4}#language{margin-left:auto}}
 @media(max-width:400px){header{gap:6px}.brand{font-size:18px;gap:4px}.brand svg{width:22px}#language,#theme{font-size:13px;padding-inline:6px}}
+.reading{border-top:1px solid var(--line);margin:36px 0;padding:20px 0;scroll-margin-top:12px}
+.readingGrid{display:grid;gap:0 2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.reading p,.reading li{color:var(--soft);line-height:1.65}
+.reading li{margin-bottom:12px}.reading ul{padding-left:20px}
+.readingLinks{display:flex;flex-wrap:wrap;gap:12px 20px}
+#jumpRead,.readingLinks a{color:var(--blue);display:inline-block;padding:8px 0;text-underline-offset:4px}
+.revision{font-size:.86rem}
+@media print{.reading,#jumpRead{display:none}}

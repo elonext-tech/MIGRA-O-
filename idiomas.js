@@ -106,6 +106,10 @@ function translateMenu(root){
 function languageUI(){
  const i=langBox.selectedIndex
  const hero=document.querySelector('.hero')
+ document.querySelectorAll(".reading").forEach(s=>s.hidden=s.lang!==langBox.value)
+ el("jumpRead").href="#read-"+langBox.value
+ el("jumpRead").lang=langBox.value
+ el("jumpRead").textContent=["Quem pode pedir e quais documentos separar ↓","Kiyès ki ka fè demann lan ak ki dokiman pou prepare ↓","Qui peut faire la demande et quelles pièces préparer ↓"][i]
  hero.lang=langBox.value
  hero.querySelector('h1').innerHTML=['Reunião familiar<br>passo a passo.','Reyinyon fanmi<br>etap pa etap.','Regroupement familial<br>étape par étape.'][i]
  hero.querySelector('p').textContent=['Descubra qual procedimento seguir. Cada pasta reúne documentos, instruções e links oficiais por assunto.','Chèche konnen ki demach pou w fè. Chak dosye rasanble dokiman, enstriksyon ak lyen ofisyèl pou yon sijè.','Identifiez la démarche à suivre. Chaque dossier regroupe les documents, les consignes et les liens officiels par thème.'][i]
@@ -120,6 +124,13 @@ function languageUI(){
  q.lang=el('qHint').lang=langBox.value
  el('qHint').textContent=['Pesquise sem inserir dados pessoais.','Pa mete enfòmasyon pèsonèl nan rechèch la.','Ne saisissez aucune donnée personnelle.'][i]
  translateMenu(out);translateMenu(el('tabs'))
+}
+el('jumpRead').onclick=event=>{
+ event.preventDefault()
+ const target=el('read-'+langBox.value)
+ target.tabIndex=-1
+ target.focus({preventScroll:true})
+ target.scrollIntoView()
 }
 langBox.onchange=languageUI
 const menuObserver=new MutationObserver(records=>{

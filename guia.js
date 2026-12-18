@@ -5,14 +5,9 @@ const gotoGuide=id=>'<button class="how" data-open="'+id+'">'+esc(docName(id))+'
 const more=s=>'<div class="links">'+ids(s).map(gotoGuide).join('')+'</div>'
 const guided=(key,t)=>'<button class="how" data-open="'+key+'">'+esc(t)+'</button>'
 let priorScroll=0
-const extra={
- ec:['Meus serviços consulares → Continuar para um pedido existente. Para um novo pedido, use Iniciar Serviço.','Leia o título e as instruções locais. Se o serviço não aparecer, interrompa e consulte a Embaixada.','Nos campos exibidos, use a identidade do beneficiário correto. Confira documento de origem, acentos, sobrenomes e datas antes de avançar.','Se o serviço pedir anexos, confira extensão e limite na própria tela. Digitalize a peça inteira e os versos com selos.','Antes de enviar, confira o resumo. Se houver devolução, volte ao serviço existente, leia o motivo e substitua apenas o que foi pedido. Guarde a confirmação de reenvio.','Se o posto liberar agenda após validação, escolha uma vaga real, guarde a confirmação e prepare os originais. Envio e confirmação de horário são marcos separados.'],
- manual:['Referência técnica do manual, pp. 25–26. No Painel → Acompanhar Processos, localize o número, imigrante e situação EM EXIGÊNCIA.','Na coluna de ações, procure o triângulo Cumprir Exigência. Leia todas as descrições e anote o prazo da notificação.','Quando o controle existir, confira Reenviar Documento? e o item marcado NOK. Escolha Efetuar upload do arquivo no item correspondente.','Selecione o PDF e use Salvar. Confira o nome e use o download para validar o conteúdo salvo. Se estiver errado, corrija antes da conclusão.','Repita por documento. Siga a instrução final da tela e procure recibo ou alteração do andamento. Se continuar pendente, confirme com o MJSP antes do prazo. Salvar um anexo não comprova o cumprimento inteiro.'],
- mw:['Se aparecer exigência, abra o guia Manual MigranteWeb abaixo. Se estiver em análise, acompanhe o mesmo número.','Se houver deferimento, leia o ato e verifique emissão individual. Se houver indeferimento, preserve decisão e data de ciência e procure orientação de recurso.']
-}
 function showGuide(id){
  let [prep,steps,error,url]=guides[id],d=registry[id],title=docName(id)
- const list=[...steps.split('|'),...(extra[id]||[])],notes={
+ const list=steps.split('|'),notes={
  ec:'Consulte os serviços disponíveis e a agenda no e-Consular de Porto Príncipe.',
  manual:'Manual técnico geral. Só siga se o processo existente mostrar essa ação. A Portaria 38 não aceita pedidos novos.',
  sci:'Roteiro de preparação para formulário geral, sem acesso à tela privada. Não use para iniciar a via 55.',

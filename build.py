@@ -30,8 +30,11 @@ with open('operacoes.csv') as file:
 assert set(fichas)==set(urls)|{r[0] for r in data['docs']}
 for k,v in fichas.items():
  assert len(v)==4 and all(isinstance(s,str) and s.strip() for s in v) and v[3].startswith('https://'),(k,v)
+for key,extra in read('etapas').items(): fichas[key][1]+='|'+'|'.join(extra)
 data['guias']=fichas
 page=P('estrutura.html').read_text()
+from leitura import reading
+page=page.replace('__READING__',reading(data))
 for tag,file in [('REVISAO','revisao.js'),('PASTAS','pastas.js'),('VITEM','vitem.js'),('IDIOMAS','idiomas.js'),('GUIA','guia.js'),('OPERACOES','operacoes.js'),('STYLE','design.css'),('BUSCA','busca.js'),('TRIAGEM','triagem.js'),('VALIDAR','validar.js')]:
  page=page.replace('__'+tag+'__',P(file).read_text())
 for tag,file in [('CORE','pdf.min.mjs'),('WORKER','pdf.worker.min.mjs'),('FONT','manrope.woff2')]:
