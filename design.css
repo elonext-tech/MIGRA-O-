@@ -59,3 +59,7 @@ input[type=file]{width:100%}
 .xiGuide details[open]>summary:before{content:"−  "}
 .xiGuide a:hover,.xiGuide summary:hover{background:#537aff22}
 .xiSample{white-space:pre-wrap}
+#xiExtra label{display:flex;align-items:center;gap:10px;min-height:46px;border-top:1px solid #8884;cursor:pointer}
+#xiExtra input{margin:0;flex:none}
+#qHint{display:none;position:absolute;z-index:10;background:#191919;color:white;border-radius:8px;left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;pointer-events:none;margin:auto;padding:4px 16px;font-size:14px}
+header:has(#q:focus)+#qHint{display:block}

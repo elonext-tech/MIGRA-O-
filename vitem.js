@@ -31,17 +31,24 @@ const xiFields=[
 const xiText=new Set([1,2,3,4,5,6,7,8,9,13,19]),xiRed=new Set([2,4,6,10,11,12,14,15,16,17,18,19,20,22])
 const xiChecked=new Set()
 function xiView(){
- out.innerHTML='<small>PORTO PRÍNCIPE · E-CONSULAR</small><h2>VITEM XI · Dados pessoais</h2><p>Para retomar um pedido, abra Meus serviços consulares → Visto temporário XI → Continuar → Instruções. Se recebeu um convite da Portaria 55, siga o link individual.</p>'+quick('ec')+
+ out.innerHTML='<small>PORTO PRÍNCIPE · E-CONSULAR</small><h2>VITEM XI · Dados pessoais</h2><p>Para retomar um pedido, abra Meus serviços consulares → Visto temporário XI → Continuar → Instruções. Se recebeu um convite da Portaria 55, siga o link individual. Use “Salvar e fechar” para pausar. Avançar não reserva vaga.</p>'+quick('ec')+
  '<p>A borda vermelha não determina quais campos são obrigatórios. Consulte as instruções do posto sobre taxas, formatos de arquivo e agendamento.</p>'+
- '<div class="row"><h3 id="xiCount" aria-live="polite"></h3><button id="xiReset">Limpar marcações</button></div><p>Marque os itens revisados. Ao recarregar, as marcações serão apagadas.</p><div class="links" id="xiFilter"></div><div id="xiList"></div><p>No e-Consular, escolha Salvar e fechar para continuar depois ou Próxima etapa para avançar. Isso não reserva uma vaga.</p>'
+ '<div class="row"><h3 id="xiCount" aria-live="polite"></h3><button id="xiReset">Limpar marcações</button></div><p>Marque os itens revisados. Ao recarregar, as marcações serão apagadas.</p><div class="links" id="xiFilter"></div><div id="xiList"></div>'
  const count=()=>el('xiCount').textContent=xiChecked.size+' de 31 itens revisados'
  const filter=k=>{
  el('xiFilter').innerHTML=['Todos','Dados · 11','Anexos · 20','Borda vermelha · 14','A revisar'].map((t,i)=>'<button aria-pressed="'+(i===k)+'" data-x="'+i+'">'+t+'</button>').join('')
- el('xiList').innerHTML=xiFields.map(([name,tip,links],i)=>{
+ const additional=[]
+ const primary=xiFields.map(([name,tip,links],i)=>{
  const n=i+1,d=xiText.has(n),r=xiRed.has(n)
  if(![true,d,!d,r,!xiChecked.has(n)][k])return ''
+ if(n>=27){
+  additional.push('<label id="xi'+n+'"><input type="checkbox" value="'+n+'" '+(xiChecked.has(n)?'checked':'')+'> '+esc(name)+'</label>')
+  return ''
+ }
  return '<article class="box" id="xi'+n+'"><small>'+n+' / 31 · '+(d?'Dado':'Anexo')+(r?' · Borda vermelha':'')+'</small><h3><label><input type="checkbox" value="'+n+'" '+(xiChecked.has(n)?'checked':'')+'> '+esc(name)+'</label></h3>'+(tip?'<p>'+esc(tip)+'</p>':'')+xiGuide(n,links)+'</article>'
- }).join('')||'<p>Todos os itens foram revisados. Confira as instruções oficiais.</p>'
+ }).join('')
+ const group=additional.length?'<article class="box" id="xiExtra"><small>27–31 / 31</small><h3>Documentos adicionais</h3><p>Use estes espaços para os complementos solicitados pelo posto. Evite repetir anexos.</p>'+additional.join('')+quick('ec')+'</article>':''
+ el('xiList').innerHTML=primary+group||'<p>Todos os itens foram revisados. Confira as instruções oficiais.</p>'
  count()
  }
  let mode=0
@@ -53,7 +60,7 @@ function xiView(){
 
 function xiGuide(n,shortcuts){
  const a=data.anexos,i=n-14,card=a.itens[i]
- const route=card?a.routes[i]:n===11?[14,1]:[2,3,5,7,8,12].includes(n)?[7,2]:[9,25,26].includes(n)?[3,11]:n>=27?[2]:[1,2]
+ const route=card?a.routes[i]:n===11?[14,1]:[2,3,5,7,8,12].includes(n)?[7,2]:[9,25,26].includes(n)?[3,11]:[1,2]
  const used=new Set(route.map(k=>a.links[k][1]))
  const more=ids(shortcuts||'').filter(k=>!used.has(urls[k][1])).join(' ')
  const links=route.map(key=>{
@@ -62,6 +69,6 @@ function xiGuide(n,shortcuts){
  }).join('')
  const txt=a.texts[i]
  const model=txt?'<details><summary>'+(n===17?'Carta-convite editável · modelo não oficial':'Mensagem para adaptar')+'</summary><p class="xiSample">'+esc(txt)+'</p><a download="'+(n===17?'carta-convite':'consulta-'+n)+'.txt" href="data:text/plain;charset=utf-8,'+encodeURIComponent(txt)+'">Baixar texto (.txt)</a></details>':''
- const extra=n===27?'Os cinco espaços finais são para complementos. Inclua apenas os documentos pertinentes, sem repetir anexos.':n===25?'Descreva quem sustenta quem, desde quando e quais despesas cobre. Peça o modelo e as regras de assinatura ao posto.':n===26?'Organize remessas ou despesas comprovadas por data, pagador e beneficiário. Confirme os meios de prova aceitos.':''
+ const extra=n===25?'Descreva quem sustenta quem, desde quando e quais despesas cobre. Peça o modelo e as regras de assinatura ao posto.':n===26?'Organize remessas ou despesas comprovadas por data, pagador e beneficiário. Confirme os meios de prova aceitos.':''
  return '<div class="xiGuide">'+(card?'<details><summary>'+esc(a.labels[i])+'</summary><p><b>'+esc(card[1])+'</b></p><p>'+esc(card[2])+'</p><p>'+esc(a.notes[i])+'</p>'+(n===15?'<p>'+esc(a.payment)+'</p>':'')+'</details>':extra?'<p>'+extra+'</p>':'')+model+links+(more?quick(more):'')+'</div>'
 }

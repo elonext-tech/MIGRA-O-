@@ -9,8 +9,17 @@ with sync_playwright() as w:
   t.fill('#q','casier judiciaire')
   t.click('#xiGo')
   t.wait_for_selector('#xiList input')
-  assert t.locator("#xiList .xiGuide").count()==31
-  for j in range(1,32):assert t.locator(f"#xi{j} .xiGuide a[href^=https]").count()>0
+  assert t.locator("#xiList .xiGuide").count()==26
+  for j in range(1,27):assert t.locator(f"#xi{j} .xiGuide a[href^=https]").count()>0
+  assert t.locator("#xiExtra a").count()==1
+  assert t.locator("#xiExtra input").count()==5
+  t.check("#xi27 input")
+  t.click('[data-x="4"]')
+  assert t.locator("#xiExtra input").count()==4
+  assert t.locator("#xiExtra a").count()==1
+  for j in range(28,32):t.click(f"#xi{j} input")
+  assert not t.locator("#xiExtra").count()
+  t.click("#xiReset")
   for j in range(14,25):t.locator(f"#xi{j} .xiGuide summary").first.click()
   assert t.evaluate("document.body.scrollWidth<=innerWidth")
   with t.expect_download() as dl:t.locator("#xi17 a[download]").evaluate("a=>a.click()")
