@@ -54,7 +54,7 @@ function searchAll(value){
   return
  }
  if(terms.some(w=>['reuniao','familiar','familia','vitem'].includes(w)))html+='<div class="fast"><a href="#roteiro" id="matchRoute">Reunião familiar • conferir o meu caso →</a>'+quick('mw ec acom')+'</div>'
- const xiHits=xiFields.filter(row=>match(splitWords(['vitem xi econsular reuniao familiar',...row.slice(0,2)]).join(' ')))
+ const xiHits=xiFields.filter((row,i)=>match(splitWords(['vitem xi econsular reuniao familiar',...row.slice(0,2),...(data.anexos.itens[i-13]||[]),data.anexos.notes[i-13]||'']).join(' ')))
  if(xiHits.length)html+='<div class="fast"><a id="xiGo" href="#vitem">VITEM XI · '+esc(xiHits.length===31?'Conferir 31 campos':xiHits[0][0])+' →</a></div>'
  const specificCPF=terms.includes('cpf')&&hits.some(x=>owner[x.id]===owner.cpf)&&!terms.some(w=>['gov','conta','senha','consular','econsular','sismigra','pf'].includes(w))
  const grouped=new Map()

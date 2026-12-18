@@ -4,67 +4,67 @@
       "Recibo de Entrega de Requerimento (RER)",
       "Solicitante do visto",
       "Abra o formulário de visto do MRE. Use os dados do passaporte, confira o posto e revise antes de enviar o pedido real. Ao concluir, imprima o recibo, assine no campo indicado e digitalize a página inteira. Se já enviou, procure o recibo salvo ou a opção de recuperação do portal antes de iniciar outro pedido.",
-      "O RER comprova o preenchimento do formulário. Não é recibo bancário."
+      "O RER e o comprovante bancário são documentos distintos."
     ],
     [
       "Comprovante de pagamento",
       "Solicitante e chamante",
       "O chamante no Brasil localiza o fundamento da sua residência humanitária. O solicitante no Haiti confirma com o posto se há isenção e o que anexar. Se for cobrado, obtenha instrução oficial sobre valor, moeda, beneficiário, canal e identificação do pagador. Após a quitação, guarde o comprovante completo e confira a referência do pedido.",
-      "Não pague a pessoa física, não use GRU da Polícia Federal e não improvise anexo. O contorno vermelho não prova dívida."
+      "Evite depósitos em contas pessoais ou antigas da OIM. A GRU da Polícia Federal se destina a outros serviços."
     ],
     [
       "Casier judiciaire",
       "Solicitante no Haiti",
       "Confirme o emissor com o posto antes de ir ao tribunal ou à polícia. Pergunte em francês “Pour le visa brésilien, quel service délivre le casier judiciaire accepté, même si je n’ai jamais été condamné ? Quelles pièces faut-il présenter ?” Confirme validade, legalização e tradução. Confira nome, data, selo e assinatura.",
-      "A tela recusa Certificats de Bonne Vie et Mœurs. Não substitua por certificado da DCPJ sem confirmação."
+      "O posto recusa o Certificat de Bonne Vie et Mœurs."
     ],
     [
       "Carta-convite com firma reconhecida",
       "Chamante no Brasil",
       "Preencha o modelo de apoio com os fatos reais. Consulte o tabelionato de notas sobre documento de identidade, modalidade do reconhecimento e se deve assinar na presença do tabelião. Após o reconhecimento, envie ao familiar cópia legível de todas as páginas, incluindo o selo. Guarde o original.",
-      "Não declare hospedagem ou despesas que você não assumiu. A carta não substitui a certidão de parentesco."
+      "Declare apenas despesas e hospedagem que você assumiu."
     ],
     [
       "Reservas dos bilhetes aéreos",
       "Solicitante ou quem organiza a viagem",
-      "Consulte a companhia aérea ou agência regular e solicite o itinerário de uma reserva real com nome do passageiro, datas, aeroportos e referência. Confira se está válida no momento da apresentação.",
-      "Reserva não significa compra obrigatória. Evite bilhete não reembolsável antes da decisão."
+      "Peça à companhia ou à agência uma reserva válida em nome do passageiro, com datas, aeroportos e localizador.",
+      "Evite comprar passagens sem reembolso antes da decisão."
     ],
     [
       "Nome do chamante",
       "Pessoa que preenche",
-      "Digite o nome completo da pessoa no Brasil que está convidando, conforme a identificação. Compare com carta e certidões. É um campo de texto.",
-      "Não escreva o nome do viajante. Se a grafia divergir, confirme a correção antes de enviar."
+      "Copie o nome completo do documento de identidade de quem convida. Compare a grafia com a carta e as certidões.",
+      ""
     ],
     [
       "Identidade brasileira do chamante, frente e verso",
       "Chamante no Brasil",
       "Se brasileiro, prepare o documento aceito pelo posto, dos dois lados. Se haitiano residente, tenha a CRNM frente e verso disponível e pergunte se é aceita neste campo. Se o sistema aceitar um único PDF, reúna as duas faces em páginas separadas.",
-      "Não declare nacionalidade brasileira por ter residência. Não presuma que a CRNM substitui o visto."
+      "A residência no Brasil não confere nacionalidade brasileira."
     ],
     [
       "Visto do chamante não brasileiro",
       "Chamante estrangeiro",
       "Confira no passaporte a página do visto de entrada. Se não recebeu visto, se o passaporte mudou ou se a residência foi concedida no Brasil, peça ao posto a alternativa aceita. Tenha a decisão de residência e a CRNM para consulta.",
-      "O rótulo se refere ao chamante. Não anexe o visto de outra pessoa nem escolha substituto por conta própria."
+      ""
     ],
     [
       "Prova do vínculo familiar",
       "Ambos",
       "Casamento, certidão de casamento. Pais e filhos, certidão de nascimento com filiação. Irmãos, certidões de ambos demonstrando o genitor comum. Avós e netos, ligue as duas gerações. Verifique a regra de elegibilidade e a forma documental aceita antes de traduzir.",
-      "Provar o parentesco não garante elegibilidade. Confira grafias e alterações de nome."
+      "A elegibilidade depende das regras da modalidade escolhida."
     ],
     [
       "Provas de união estável de fato",
       "Casal, quando aplicável",
-      "Separe provas lícitas de convivência, como fotos comuns e trechos pertinentes de conversas com contexto e data. Confira também a prova formal de união no volume 3. Apresente somente o necessário, com respeito à privacidade.",
-      "A tela adverte que imagens íntimas serão excluídas e podem causar indeferimento imediato. Fotos isoladas não garantem comprovação."
+      "Selecione fotos do casal, e-mails ou mensagens que mostrem a convivência. Preserve a privacidade de terceiros.",
+      "Imagens íntimas serão excluídas e podem levar ao indeferimento imediato."
     ],
     [
       "Autorização de emissão de visto para menor",
       "Responsáveis legais, se aplicável",
       "Peça ao posto o formulário próprio para emissão de visto. Confira filiação, dados do menor, assinaturas e reconhecimento exigido. Se faltar um responsável, confirme a prova de guarda, óbito ou autorização judicial cabível antes de assinar.",
-      "Não use automaticamente autorização de viagem ou de passaporte no lugar da autorização de visto."
+      "A autorização de viagem ou de passaporte tem outra finalidade."
     ]
   ],
   "texts": [
@@ -191,19 +191,19 @@
   ],
   "notes": [
     "No SCI, procure a opção de visto. Salve o número de recuperação em local privado. Abra o arquivo salvo e confira se o título identifica o RER e se a página está inteira.",
-    "Sogebank · +509 2229-5000 ou +509 2815-5000. O banco informa como fazer depósitos. Só o posto pode confirmar a cobrança aplicável. A orientação antiga da OIM pedia o nome do solicitante no recibo. Isso não determina quem pode pagar hoje nem autoriza usar a conta antiga.",
+    "Sogebank · +509 2229-5000 ou +509 2815-5000. O banco explica como fazer depósitos. A orientação antiga da OIM sobre o nome no recibo não confirma quem pode pagar hoje. Aguarde instruções do posto antes de transferir dinheiro.",
     "No guia internacional, procure Police Records e Court Records. São referências para distinguir documentos. A aceitação pelo Brasil depende do posto. Não localizei emissão online confirmada para esse campo.",
-    "Escolha o tabelionato da sua cidade e pergunte se precisa abrir firma. O arquivo de apoio é editável. Substitua todos os colchetes antes de imprimir.",
-    "Use a área Minhas viagens da companhia que emitiu a reserva ou solicite o PDF à agência. A Copa é apenas um exemplo, sem rota confirmada. Não há emissor único.",
-    "Exemplo fictício — se o documento do chamante mostra Jean Exemplo, digite Jean Exemplo. Não anexe um arquivo neste campo.",
+    "Substitua os campos entre colchetes antes de imprimir.",
+    "Na área de viagens da companhia, abra a reserva e salve o itinerário em PDF. O link da Copa é um exemplo. Use a empresa que emitiu a sua reserva.",
+    "Se os documentos tiverem grafias diferentes, esclareça a divergência com o posto antes do envio.",
     "Use o cartão já emitido. O link da PF é para substituição, caso necessária. Não solicite outra carteira só para produzir a cópia.",
     "Se houve visto eletrônico, procure a mensagem original de emissão e confirme se o PDF serve. Uma decisão favorável de residência não comprova emissão do visto.",
     "Para ato brasileiro, selecione nascimento ou casamento no Registro Civil e localize o cartório de registro. Para ato haitiano, consulte Birth Certificates ou Marriage Certificates no guia e confirme se o posto pede o ato ou o extrato.",
-    "Ordene por data. Identifique o contexto de cada registro e evite expor conversas alheias. Confira no PDF final se datas e participantes estão legíveis.",
-    "Não encontrei modelo público confirmado para Porto Príncipe. Procure o anexo nas instruções do serviço autenticado. Se faltar, use a mensagem abaixo antes de reconhecer assinaturas."
+    "Organize os registros por data e identifique o contexto. Verifique se as datas e os participantes estão legíveis.",
+    "Procure o modelo nas instruções do pedido. Se o link estiver ausente, solicite o PDF ao posto antes de reconhecer as assinaturas."
   ],
   "labels": [
-    "Gerar no SCI",
+    "Recibo do formulário",
     "Confirmar antes de pagar",
     "Confirmar emissor",
     "Modelo para preencher",
@@ -215,5 +215,5 @@
     "Organizar provas pessoais",
     "Solicitar ao posto"
   ],
-  "payment": "Em reunião familiar, a PI 12/2018 exige comprovante quando aplicável. O art. 10, § 2º, da PI 60/2025 estende a isenção aos familiares chamados por beneficiários dessa portaria. Confira o ato de concessão ou decisão da PF. Se a residência é anterior, confirme a regra de transição. A PI 51/2024, art. 12, § 2º, previa extensão semelhante e foi revogada. A via eletrônica especial da PI 55/2025 também prevê isenção para seus beneficiários. Serviços pré-consulares de terceiros podem ter custo separado. Não há confirmação de banco, valor, pagador admitido ou anexo para isento nas capturas. Se for visita, não transfira a isenção de reunião familiar."
+  "payment": "Na reunião familiar, a Portaria 12/2018 exige comprovante quando houver cobrança. A isenção do art. 10, § 2º, da Portaria 60/2025 alcança familiares chamados por beneficiários dessa norma. Verifique o fundamento da residência na decisão de concessão. Para concessões anteriores, consulte o posto sobre a transição. A via eletrônica da Portaria 55/2025 tem regra própria. Serviços de terceiros podem ter custo separado. Para visto de visita, consulte a tarifa específica."
 }

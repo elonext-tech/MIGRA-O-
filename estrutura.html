@@ -13,7 +13,7 @@ button.how{font-size:13px;line-height:1.35;text-align:left;padding:9px 12px;back
 <path fill="var(--fg)" transform="translate(241 116) rotate(34)" d="M0 0l13-2-8-14h4L23-2h9q8 3 0 5h-9L9 18H5l8-15L0 2l-4 5h-2l1-7-1-6h2z"/>
 <g fill="#3265d9" stroke="#cee2ff" stroke-width="2"><circle cx="127" cy="109" r="6"/><circle cx="326" cy="222" r="6"/></g><g stroke="var(--blue)" fill="none"><path d="M34 96h58l28 12M334 224l26 15h70"/></g><g font-family="monospace" font-size="14" fill="currentColor"><text x="34" y="86">HAITI</text><text x="379" y="229">BRASIL</text></g></svg></section>
 <nav aria-label="Seções" id="tabs"></nav><div id="out"></div>
-<footer>ELONEX LAB • Pesquisa pública de 17/12/2026. Guia independente em revisão. Confirme requisitos atuais com o órgão competente. O VITEM XI foi mapeado por capturas. Instruções internas e agenda aguardam confirmação. Nenhuma solicitação é enviada aqui. Não digite dados pessoais na busca.</footer></main>
+<footer>Guia independente · 17/12/2026. Consulte o órgão responsável antes de enviar o pedido. Não inclua dados pessoais na busca.</footer></main>
 <script type="application/octet-stream" id="pdf-core">__CORE__</script><script type="application/octet-stream" id="pdf-worker">__WORKER__</script><script>
 const data=__DATA__;
 const {urls,docs,cases}=data, el=id=>document.getElementById(id),out=el('out'),q=el('q')
@@ -24,7 +24,7 @@ let mode=0,k=0,minor=0,profile=0,checks=new Set()
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const anchor=(t,u,c='')=>'<a target="_blank" rel="noopener noreferrer" class="'+c+'" href="'+esc(u)+'">'+t+' <span class="arrow">↗</span></a>'
-const ids=s=>s.split(' ').filter(Boolean)
+const ids=s=>[...new Set(s.split(' ').filter(Boolean))]
 __OPERACOES__
 const links=s=>'<div class="links">'+ids(s).map(i=>'<span class="pair">'+anchor(...urls[i])+guided(i,'Passos')+'</span>').join('')+'</div>'
 const entry=(t,p,s='')=>'<details><summary>'+esc(t)+'</summary><p>'+linked(p)+'</p>'+links(s)+'</details>'
