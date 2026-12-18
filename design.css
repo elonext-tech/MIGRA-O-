@@ -77,3 +77,5 @@ header:has(#q:focus)+#qHint{display:block}
 #jumpRead,.readingLinks a{color:var(--blue);display:inline-block;padding:8px 0;text-underline-offset:4px}
 .revision{font-size:.86rem}
 @media print{.reading,#jumpRead{display:none}}
+.staticView header,.staticView .hero .actions,.staticView #tabs,.staticView #jumpRead{display:none}
+.staticLanguages a{display:inline-block;padding:12px 4px;color:var(--blue)}

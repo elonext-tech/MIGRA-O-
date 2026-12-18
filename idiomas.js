@@ -132,9 +132,19 @@ el('jumpRead').onclick=event=>{
  target.focus({preventScroll:true})
  target.scrollIntoView()
 }
+function readLanguage(){
+ const option=[...langBox.options].find(o=>location.hash==='#read-'+o.value)
+ if(!option)return
+ langBox.value=option.value
+ languageUI()
+ document.getElementById(location.hash.slice(1)).scrollIntoView()
+}
+window.addEventListener('hashchange',readLanguage)
 langBox.onchange=languageUI
 const menuObserver=new MutationObserver(records=>{
  for(const record of records) for(const node of record.addedNodes)if(node.nodeType===1)translateMenu(node)
 })
 for(const root of [el('tabs'),out])menuObserver.observe(root,{childList:true,subtree:true})
 languageUI()
+
+readLanguage()
