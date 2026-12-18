@@ -1,5 +1,16 @@
 # Haiti Connect • Central de reunião familiar
-Abra index.html em navegador com JavaScript. O arquivo reúne os dados e todos os índices. Os subdiretórios mantêm entradas alternativas. A consulta é local, os atalhos externos exigem internet. Não há armazenamento de cadastros nem credenciais. Cada troca de perfil ou recarga limpa a marcação. Pesquisa pública de 17/12/2026, sem inspeção da área privada. Confirme qualquer ato, valor ou canal antes de executar. Simulações são fictícias. Relatos públicos DPU e ACNUR ficam em Dificuldades.
+
+[Abrir o aplicativo](https://elonext-tech.github.io/MIGRA-O-/) · [Ler os 127 guias sem JavaScript](https://elonext-tech.github.io/MIGRA-O-/leitura.html)
+
+Use a triagem para identificar o procedimento ou explore as 32 pastas por assunto. A biblioteca em português reúne 433 etapas, com orientações e links para as fontes. A introdução, a navegação e parte da triagem também estão disponíveis em crioulo haitiano e francês.
+
+O guia é independente. Confira as exigências vigentes no órgão responsável antes de pagar ou enviar documentos. Evite digitar dados pessoais na busca. As marcações são temporárias e desaparecem ao recarregar a página.
+
+## Leitura e idiomas
+
+- `leitura.py` gera a introdução em três idiomas e a biblioteca em `leitura.html`.
+- `idiomas.js` contém as traduções da interface. As etapas complementares de e-Consular e MigranteWeb ficam em `etapas.json`.
+- Depois de editar, execute `python build.py` e `python run.py`. Inclua as duas páginas HTML geradas na publicação.
 
 ## Manutenção
 Edite estrutura.html e dados.json. Rode python build.py. Somente para reimportar as fichas do laboratório completo na pasta fontes, use python prepare.py antes do build. Isso substitui dados.json. Revise fontes e estados de leitura manualmente a cada atualização. Última revisão conferiu links públicos pela busca web, sem testar submissões. Acesso a confirmar inclui páginas dinâmicas e barreiras de verificação. Os guias ou artigos de apoio são rotas alternativas.
