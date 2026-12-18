@@ -2,6 +2,7 @@ from pathlib import Path as P
 import json,base64
 def read(f):return json.loads(P(f+'.json').read_text())
 data=read('dados')
+data['anexos']=read('anexos')
 urls=data['urls']
 urls.update(registro=['Documentos para registrar o visto','https://www.gov.br/pf/pt-br/assuntos/imigracao/registrar-se-como-estrangeiro-no-brasil/registro-de-imigrante-detentor-de-visto/'],trad=['Tradução e legalização • PF','https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/e-necessaria-a-legalizacao-e'],unidade=['Localizar unidade da PF','https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem'],gru=['GRU • conferir isenção primeiro','https://servicos.pf.gov.br/gru2/gru?nac=1&rec=9'],sci55=['SCI • instruções do convite 55',urls['faq'][1]])
 urls['contamw']=['Entrar no MigranteWeb','https://migrante.mj.gov.br/login']

@@ -9,6 +9,12 @@ with sync_playwright() as w:
   t.fill('#q','casier judiciaire')
   t.click('#xiGo')
   t.wait_for_selector('#xiList input')
+  assert t.locator("#xiList .xiGuide").count()==31
+  for j in range(1,32):assert t.locator(f"#xi{j} .xiGuide a[href^=https]").count()>0
+  for j in range(14,25):t.locator(f"#xi{j} .xiGuide summary").first.click()
+  assert t.evaluate("document.body.scrollWidth<=innerWidth")
+  with t.expect_download() as dl:t.locator("#xi17 a[download]").evaluate("a=>a.click()")
+  assert "Embaixada" in dl.value.path().read_text()
   for i,n in enumerate([31,11,20,14]):
    t.click(f'[data-x="{i}"]')
    assert t.locator('#xiList input').count()==n

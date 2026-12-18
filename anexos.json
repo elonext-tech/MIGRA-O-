@@ -1,0 +1,219 @@
+{
+  "itens": [
+    [
+      "Recibo de Entrega de Requerimento (RER)",
+      "Solicitante do visto",
+      "Abra o formulário de visto do MRE. Use os dados do passaporte, confira o posto e revise antes de enviar o pedido real. Ao concluir, imprima o recibo, assine no campo indicado e digitalize a página inteira. Se já enviou, procure o recibo salvo ou a opção de recuperação do portal antes de iniciar outro pedido.",
+      "O RER comprova o preenchimento do formulário. Não é recibo bancário."
+    ],
+    [
+      "Comprovante de pagamento",
+      "Solicitante e chamante",
+      "O chamante no Brasil localiza o fundamento da sua residência humanitária. O solicitante no Haiti confirma com o posto se há isenção e o que anexar. Se for cobrado, obtenha instrução oficial sobre valor, moeda, beneficiário, canal e identificação do pagador. Após a quitação, guarde o comprovante completo e confira a referência do pedido.",
+      "Não pague a pessoa física, não use GRU da Polícia Federal e não improvise anexo. O contorno vermelho não prova dívida."
+    ],
+    [
+      "Casier judiciaire",
+      "Solicitante no Haiti",
+      "Confirme o emissor com o posto antes de ir ao tribunal ou à polícia. Pergunte em francês “Pour le visa brésilien, quel service délivre le casier judiciaire accepté, même si je n’ai jamais été condamné ? Quelles pièces faut-il présenter ?” Confirme validade, legalização e tradução. Confira nome, data, selo e assinatura.",
+      "A tela recusa Certificats de Bonne Vie et Mœurs. Não substitua por certificado da DCPJ sem confirmação."
+    ],
+    [
+      "Carta-convite com firma reconhecida",
+      "Chamante no Brasil",
+      "Preencha o modelo de apoio com os fatos reais. Consulte o tabelionato de notas sobre documento de identidade, modalidade do reconhecimento e se deve assinar na presença do tabelião. Após o reconhecimento, envie ao familiar cópia legível de todas as páginas, incluindo o selo. Guarde o original.",
+      "Não declare hospedagem ou despesas que você não assumiu. A carta não substitui a certidão de parentesco."
+    ],
+    [
+      "Reservas dos bilhetes aéreos",
+      "Solicitante ou quem organiza a viagem",
+      "Consulte a companhia aérea ou agência regular e solicite o itinerário de uma reserva real com nome do passageiro, datas, aeroportos e referência. Confira se está válida no momento da apresentação.",
+      "Reserva não significa compra obrigatória. Evite bilhete não reembolsável antes da decisão."
+    ],
+    [
+      "Nome do chamante",
+      "Pessoa que preenche",
+      "Digite o nome completo da pessoa no Brasil que está convidando, conforme a identificação. Compare com carta e certidões. É um campo de texto.",
+      "Não escreva o nome do viajante. Se a grafia divergir, confirme a correção antes de enviar."
+    ],
+    [
+      "Identidade brasileira do chamante, frente e verso",
+      "Chamante no Brasil",
+      "Se brasileiro, prepare o documento aceito pelo posto, dos dois lados. Se haitiano residente, tenha a CRNM frente e verso disponível e pergunte se é aceita neste campo. Se o sistema aceitar um único PDF, reúna as duas faces em páginas separadas.",
+      "Não declare nacionalidade brasileira por ter residência. Não presuma que a CRNM substitui o visto."
+    ],
+    [
+      "Visto do chamante não brasileiro",
+      "Chamante estrangeiro",
+      "Confira no passaporte a página do visto de entrada. Se não recebeu visto, se o passaporte mudou ou se a residência foi concedida no Brasil, peça ao posto a alternativa aceita. Tenha a decisão de residência e a CRNM para consulta.",
+      "O rótulo se refere ao chamante. Não anexe o visto de outra pessoa nem escolha substituto por conta própria."
+    ],
+    [
+      "Prova do vínculo familiar",
+      "Ambos",
+      "Casamento, certidão de casamento. Pais e filhos, certidão de nascimento com filiação. Irmãos, certidões de ambos demonstrando o genitor comum. Avós e netos, ligue as duas gerações. Verifique a regra de elegibilidade e a forma documental aceita antes de traduzir.",
+      "Provar o parentesco não garante elegibilidade. Confira grafias e alterações de nome."
+    ],
+    [
+      "Provas de união estável de fato",
+      "Casal, quando aplicável",
+      "Separe provas lícitas de convivência, como fotos comuns e trechos pertinentes de conversas com contexto e data. Confira também a prova formal de união no volume 3. Apresente somente o necessário, com respeito à privacidade.",
+      "A tela adverte que imagens íntimas serão excluídas e podem causar indeferimento imediato. Fotos isoladas não garantem comprovação."
+    ],
+    [
+      "Autorização de emissão de visto para menor",
+      "Responsáveis legais, se aplicável",
+      "Peça ao posto o formulário próprio para emissão de visto. Confira filiação, dados do menor, assinaturas e reconhecimento exigido. Se faltar um responsável, confirme a prova de guarda, óbito ou autorização judicial cabível antes de assinar.",
+      "Não use automaticamente autorização de viagem ou de passaporte no lugar da autorização de visto."
+    ]
+  ],
+  "texts": [
+    "",
+    "A situação do chamante é [descrever o fundamento da residência]. A solicitação apresenta o campo “Comprovante de pagamento”. Aplica-se a isenção para reunião familiar? Qual documento devemos anexar nesse campo e como comprovar a situação do chamante? Caso haja cobrança, é emolumento consular ou serviço de terceiro? Quem pode pagar, em nome de quem, onde, em qual moeda e por qual valor? O chamante pode pagar do Brasil? Se o depósito for na Sogebank, pode ser feito por terceiro? Qual referência deve constar no recibo?",
+    "Bonjour, pour une demande de visa brésilien en Haïti, quel organisme délivre le casier judiciaire accepté ? Quel intitulé exact, quelle durée de validité et quelles formalités de légalisation exigez-vous ?",
+    "À Embaixada do Brasil em Porto Príncipe\n\nEu, [nome completo do chamante], de nacionalidade [nacionalidade], identificado por [tipo e número do documento], residente em [endereço completo no Brasil], convido [nome completo do requerente conforme passaporte], meu/minha [vínculo], a vir ao Brasil para [finalidade verdadeira].\n\nA chegada está prevista para [data ou período]. A hospedagem prevista será em [endereço e condições reais]. As despesas serão cobertas por [descrever somente o acordo verdadeiro, se aplicável].\n\nEstou disponível para esclarecimentos pelo contato [telefone ou e-mail].\n\n[Cidade], [data].\n\n___________________________________\n[Nome completo do chamante]",
+    "Solicito o itinerário da minha reserva válida com nome completo, localizador, datas e aeroportos em PDF. Favor informar a validade da reserva e custos antes de emitir qualquer bilhete.",
+    "",
+    "O chamante é haitiano residente por acolhida humanitária. A CRNM frente e verso é aceita no campo de identidade brasileira?",
+    "Qual documento anexar no campo do visto do chamante se ele recebeu residência humanitária no Brasil sem visto no passaporte?",
+    "Para comprovar [vínculo], devo apresentar o ato de registro civil haitiano ou o extrato dos Archives Nationales? Exigem legalização ou tradução?",
+    "Quais provas formais de união estável e quais evidências complementares são aceitas neste serviço?",
+    "Solicito o link ou PDF vigente da autorização para emissão de visto de menor em Porto Príncipe. Quem deve assinar, onde reconhecer as assinaturas e quais provas apresentar se faltar um responsável?"
+  ],
+  "links": [
+    [
+      "Formulário eletrônico de visto do MRE",
+      "https://formulario-mre.serpro.gov.br/sci/pages/web/ui/#/instrucoes-iniciais-visto"
+    ],
+    [
+      "Orientações do MRE",
+      "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil"
+    ],
+    [
+      "e-Consular de Porto Príncipe",
+      "https://ec-portoprincipe.itamaraty.gov.br/"
+    ],
+    [
+      "PI 12/2018 · art. 3º, III",
+      "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/normas-migratorias-1/portarias/portarias-interministeriais/portaria_interministerial_no_12_de_14_de_junho_de_2018.pdf"
+    ],
+    [
+      "PI 60/2025 · art. 10, §§ 1º e 2º",
+      "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/normas-migratorias-1/portarias/portarias-interministeriais/portaria-interministerial-mjsp-mre-no-60-de-30-de-dezembro-de-2025.pdf"
+    ],
+    [
+      "PI 55/2025 · art. 8º",
+      "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/normas-migratorias-1/portarias/portarias-interministeriais/portaria-interministerial-mjsp-mre-no-55-de-12-de-agosto-de-2025-alterada.pdf"
+    ],
+    [
+      "Sogebank · contato, sem pagamento",
+      "https://www.sogebank.com/contactez-nous/"
+    ],
+    [
+      "Haiti · documentos civis e policiais (guia dos EUA)",
+      "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Haiti.html"
+    ],
+    [
+      "e-Notariado · buscar tabelionato",
+      "https://www.e-notariado.org.br/customer/service-providers"
+    ],
+    [
+      "PF · substituir CRNM",
+      "https://www.gov.br/pt-br/servicos/obter-carteira-de-registro-nacional-migratorio"
+    ],
+    [
+      "Registro Civil · certidões brasileiras",
+      "https://registrocivil.org.br/"
+    ],
+    [
+      "Embaixada em Porto Príncipe",
+      "https://www.gov.br/mre/pt-br/embaixada-porto-principe"
+    ],
+    [
+      "Copa · site da companhia (pode exigir verificação)",
+      "https://www.copaair.com/pt-br/"
+    ],
+    [
+      "PF · autorização de residência",
+      "https://www.gov.br/pt-br/servicos/obter-autorizacao-de-residencia-e-carteira-de-registro-migratorio"
+    ],
+    [
+      "Haiti · solicitação de passaporte",
+      "https://delidoc.gouv.ht/DemandePasseport"
+    ]
+  ],
+  "routes": [
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      4,
+      3,
+      5,
+      11
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8
+    ],
+    [
+      12
+    ],
+    [
+      2
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      7,
+      10,
+      3
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      11,
+      2
+    ]
+  ],
+  "notes": [
+    "No SCI, procure a opção de visto. Salve o número de recuperação em local privado. Abra o arquivo salvo e confira se o título identifica o RER e se a página está inteira.",
+    "Sogebank · +509 2229-5000 ou +509 2815-5000. O banco informa como fazer depósitos. Só o posto pode confirmar a cobrança aplicável. A orientação antiga da OIM pedia o nome do solicitante no recibo. Isso não determina quem pode pagar hoje nem autoriza usar a conta antiga.",
+    "No guia internacional, procure Police Records e Court Records. São referências para distinguir documentos. A aceitação pelo Brasil depende do posto. Não localizei emissão online confirmada para esse campo.",
+    "Escolha o tabelionato da sua cidade e pergunte se precisa abrir firma. O arquivo de apoio é editável. Substitua todos os colchetes antes de imprimir.",
+    "Use a área Minhas viagens da companhia que emitiu a reserva ou solicite o PDF à agência. A Copa é apenas um exemplo, sem rota confirmada. Não há emissor único.",
+    "Exemplo fictício — se o documento do chamante mostra Jean Exemplo, digite Jean Exemplo. Não anexe um arquivo neste campo.",
+    "Use o cartão já emitido. O link da PF é para substituição, caso necessária. Não solicite outra carteira só para produzir a cópia.",
+    "Se houve visto eletrônico, procure a mensagem original de emissão e confirme se o PDF serve. Uma decisão favorável de residência não comprova emissão do visto.",
+    "Para ato brasileiro, selecione nascimento ou casamento no Registro Civil e localize o cartório de registro. Para ato haitiano, consulte Birth Certificates ou Marriage Certificates no guia e confirme se o posto pede o ato ou o extrato.",
+    "Ordene por data. Identifique o contexto de cada registro e evite expor conversas alheias. Confira no PDF final se datas e participantes estão legíveis.",
+    "Não encontrei modelo público confirmado para Porto Príncipe. Procure o anexo nas instruções do serviço autenticado. Se faltar, use a mensagem abaixo antes de reconhecer assinaturas."
+  ],
+  "labels": [
+    "Gerar no SCI",
+    "Confirmar antes de pagar",
+    "Confirmar emissor",
+    "Modelo para preencher",
+    "Solicitar à companhia",
+    "Digitar no e-Consular",
+    "Digitalizar os dois lados",
+    "Localizar no passaporte",
+    "Solicitar certidões",
+    "Organizar provas pessoais",
+    "Solicitar ao posto"
+  ],
+  "payment": "Em reunião familiar, a PI 12/2018 exige comprovante quando aplicável. O art. 10, § 2º, da PI 60/2025 estende a isenção aos familiares chamados por beneficiários dessa portaria. Confira o ato de concessão ou decisão da PF. Se a residência é anterior, confirme a regra de transição. A PI 51/2024, art. 12, § 2º, previa extensão semelhante e foi revogada. A via eletrônica especial da PI 55/2025 também prevê isenção para seus beneficiários. Serviços pré-consulares de terceiros podem ter custo separado. Não há confirmação de banco, valor, pagador admitido ou anexo para isento nas capturas. Se for visita, não transfira a isenção de reunião familiar."
+}

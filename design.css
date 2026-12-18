@@ -53,3 +53,9 @@ input[type=file]{width:100%}
 @media(max-width:600px){.folder,.shelfRow{padding:16px;gap:12px}.shelfRow .links{width:100%}.shelfRow .links>*{flex:1;justify-content:center}.folder{min-height:92px}}
 #pack .task[hidden]{display:none!important}.pending{display:flex;align-items:center;gap:10px;padding:12px 0;color:var(--blue)}.pending input{width:19px;height:19px;accent-color:var(--action)}#packStatus{font-weight:500;color:var(--soft)}.note a{overflow-wrap:anywhere}
 @media print{.pending{display:none}#pack .task,.note,article{break-inside:avoid}#pack .task .links{display:none}}
+.xiGuide{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:14px 0;overflow-wrap:anywhere}
+.xiGuide a,.xiGuide summary{display:block;padding:12px;border-radius:10px;border:1px solid #6488dd88;color:inherit;cursor:pointer;font-weight:600;white-space:normal}
+.xiGuide summary:before{content:"+  "}
+.xiGuide details[open]>summary:before{content:"−  "}
+.xiGuide a:hover,.xiGuide summary:hover{background:#537aff22}
+.xiSample{white-space:pre-wrap}

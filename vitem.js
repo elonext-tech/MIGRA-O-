@@ -40,7 +40,7 @@ function xiView(){
  el('xiList').innerHTML=xiFields.map(([name,tip,links],i)=>{
  const n=i+1,d=xiText.has(n),r=xiRed.has(n)
  if(![true,d,!d,r,!xiChecked.has(n)][k])return ''
- return '<article class="box" id="xi'+n+'"><small>'+n+' / 31 · '+(d?'Dado':'Anexo')+(r?' · Borda vermelha':'')+'</small><h3><label><input type="checkbox" value="'+n+'" '+(xiChecked.has(n)?'checked':'')+'> '+esc(name)+'</label></h3><p>'+esc(tip)+'</p>'+(links?quick(links):'')+'</article>'
+ return '<article class="box" id="xi'+n+'"><small>'+n+' / 31 · '+(d?'Dado':'Anexo')+(r?' · Borda vermelha':'')+'</small><h3><label><input type="checkbox" value="'+n+'" '+(xiChecked.has(n)?'checked':'')+'> '+esc(name)+'</label></h3><p>'+esc(tip)+'</p>'+xiGuide(n)+(links?quick(links):'')+'</article>'
  }).join('')||'<p>Todos os itens foram revisados. Confira as instruções oficiais.</p>'
  count()
  }
@@ -49,4 +49,17 @@ function xiView(){
  el('xiList').onchange=e=>{const n=+e.target.value;xiChecked[e.target.checked?'add':'delete'](n);if(mode===4)filter(mode);else count()}
  el('xiReset').onclick=()=>{xiChecked.clear();filter(mode=0)}
  filter(0)
+}
+
+function xiGuide(n){
+ const a=data.anexos,i=n-14,card=a.itens[i]
+ const route=card?a.routes[i]:n===11?[14,1]:[2,3,5,7,8,12].includes(n)?[7,2]:[9,25,26].includes(n)?[3,11]:n>=27?[2]:[1,2]
+ const links=route.map(key=>{
+  const [label,url]=a.links[key]
+  return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>'
+ }).join('')
+ const txt=a.texts[i]
+ const model=txt?'<details><summary>'+(n===17?'Carta-convite editável · modelo não oficial':'Mensagem para adaptar')+'</summary><p class="xiSample">'+esc(txt)+'</p><a download="'+(n===17?'carta-convite':'consulta-'+n)+'.txt" href="data:text/plain;charset=utf-8,'+encodeURIComponent(txt)+'">Baixar texto (.txt)</a></details>':''
+ const extra=n>=27?'Use este espaço apenas para complemento pertinente. Confira a instrução do posto antes de incluir documentos pessoais.':n===25?'Descreva quem sustenta quem, desde quando e quais despesas cobre. Peça o modelo e as regras de assinatura ao posto.':n===26?'Organize remessas ou despesas comprovadas por data, pagador e beneficiário. Confirme os meios de prova aceitos.':''
+ return '<div class="xiGuide">'+(card?'<details><summary>'+esc(a.labels[i])+' · passo a passo</summary><p><b>'+esc(card[1])+'</b></p><p>'+esc(card[2])+'</p><p>'+esc(a.notes[i])+'</p><p>'+esc(card[3])+'</p>'+(n===15?'<p>'+esc(a.payment)+'</p>':'')+'</details>':extra?'<p>'+extra+'</p>':'')+model+links+'</div>'
 }
