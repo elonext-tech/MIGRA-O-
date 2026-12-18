@@ -36,7 +36,7 @@ function searchAll(value){
  const hits=[]
  for(const [id,v] of Object.entries(guides)){
   const d=registry[id],title=docName(id),name=splitWords([title,id,d?.[2],d?.[3]]).join(' '),tags=name+' '+splitWords(aliases[id]||'').join(' ')
-  const text=tags+' '+splitWords([v.slice(0,3),d?.[4],d?.[5]]).join(' ')
+  const text=tags+' '+splitWords(vocabulary.get(owner[id]?.[1])||'').join(' ')+' '+splitWords([v.slice(0,3),d?.[4],d?.[5]]).join(' ')
   if(!match(text))continue
   const score=(direct.has(id)?155:0)+(name.startsWith(terms.join(' '))?80:0)+(match(name)?50:0)+(match(tags)?35:0)+(urls[id]?4:0)+terms.filter(x=>name.includes(x)).length*5
   hits.push({id,title,score,url:urls[id]?.[1]||v[3],sub:d?d[2]+' · '+d[3]:v[0]})

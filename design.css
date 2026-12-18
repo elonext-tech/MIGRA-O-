@@ -63,3 +63,9 @@ input[type=file]{width:100%}
 #xiExtra input{margin:0;flex:none}
 #qHint{display:none;position:absolute;z-index:10;background:#191919;color:white;border-radius:8px;left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;pointer-events:none;margin:auto;padding:4px 16px;font-size:14px}
 header:has(#q:focus)+#qHint{display:block}
+#legal{font-size:.9rem;line-height:1.55;color:var(--soft);margin:15px 0;max-width:96ch}
+#language{width:auto;min-height:44px;margin:0;padding:6px 9px;font:inherit;font-size:14px}
+:focus-visible{outline:3px solid #669aff;outline-offset:3px}
+@media(max-width:950px){.brand span{display:none}}
+@media(max-width:810px){header input[type=search]{width:100%;order:4}#language{margin-left:auto}}
+@media(max-width:400px){header{gap:6px}.brand{font-size:18px;gap:4px}.brand svg{width:22px}#language,#theme{font-size:13px;padding-inline:6px}}
