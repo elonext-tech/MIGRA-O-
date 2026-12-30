@@ -1,5 +1,13 @@
 # Haiti Connect • Central de reunião familiar
 
+<!-- elonext-badges:start -->
+[![EloNext Tech](https://img.shields.io/badge/ELONEXT-TECH-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elonext-tech)
+[![Linguagem](https://img.shields.io/github/languages/top/elonext-tech/MIGRA-O-?style=for-the-badge&color=2563EB&label=Linguagem)](https://github.com/elonext-tech/MIGRA-O-/search?type=code)
+[![Último commit](https://img.shields.io/github/last-commit/elonext-tech/MIGRA-O-/main?style=for-the-badge&color=EA580C&label=%C3%9Altimo%20commit)](https://github.com/elonext-tech/MIGRA-O-/commits/main/)
+[![Tamanho](https://img.shields.io/github/repo-size/elonext-tech/MIGRA-O-?style=for-the-badge&color=111827&label=Tamanho)](https://github.com/elonext-tech/MIGRA-O-)
+<!-- elonext-badges:end -->
+
+
 [Abrir o aplicativo](https://elonext-tech.github.io/MIGRA-O-/) · [Ler os 127 guias sem JavaScript](https://elonext-tech.github.io/MIGRA-O-/leitura.html)
 
 Use a triagem para identificar o procedimento ou explore as 32 pastas por assunto. A biblioteca em português reúne 433 etapas, com orientações e links para as fontes. A introdução, a navegação e parte da triagem também estão disponíveis em crioulo haitiano e francês.
