@@ -7,6 +7,10 @@
 [![Tamanho](https://img.shields.io/github/repo-size/elonext-tech/MIGRA-O-?style=for-the-badge&color=111827&label=Tamanho)](https://github.com/elonext-tech/MIGRA-O-)
 <!-- elonext-badges:end -->
 
+<!-- elonext-navigation:start -->
+[Aplicativo](https://elonext-tech.github.io/MIGRA-O-/) · [Biblioteca](https://elonext-tech.github.io/MIGRA-O-/leitura.html) · [Manutenção](#manutenção)
+<!-- elonext-navigation:end -->
+
 
 [Abrir o aplicativo](https://elonext-tech.github.io/MIGRA-O-/) · [Ler os 127 guias sem JavaScript](https://elonext-tech.github.io/MIGRA-O-/leitura.html)
 
